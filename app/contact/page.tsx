@@ -1,73 +1,50 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import { site } from '@/lib/site'
-import { InquiryForm } from '@/components/contact/InquiryForm'
-import { PageHeader } from '@/components/shared/PageHeader'
-import { Reveal } from '@/components/shared/Reveal'
+import { EnquiryFlow } from '@/components/contact/EnquiryFlow'
+import { HeroFade } from '@/components/home/HeroTitle'
 
 export const metadata: Metadata = {
   title: 'Enquire',
-  description: 'Check availability and inquire about wedding, portrait and event photography with 9thside in Toronto.',
+  description: 'Check availability and enquire about wedding, portrait and event photography with 9thside in Toronto.',
   alternates: { canonical: '/contact' },
 }
 
 export default function ContactPage() {
   return (
-    <>
-      <PageHeader
-        eyebrow="Enquire"
-        title={
-          <>
-            Begin your <em>enquiry.</em>
-          </>
-        }
-        intro="The more you share, the better I can help — your date, your venue, and the kind of photographs you are hoping for."
-      />
+    <section className="shell flex min-h-[100svh] flex-col pb-14 pt-32 md:pt-44">
+      <HeroFade delay={0} className="text-center">
+        <p className="eyebrow text-accent">Enquire</p>
+        <p className="prose-body mx-auto mt-4 max-w-sm text-ink/55">A few short questions. It takes about a minute.</p>
+      </HeroFade>
 
-      <section className="shell grid gap-16 pb-28 md:pb-44 lg:grid-cols-[2fr_1fr] lg:gap-24">
-        <Reveal>
-          <Suspense>
-            <InquiryForm />
-          </Suspense>
-        </Reveal>
+      <HeroFade delay={0.2} className="flex-1 pt-12 md:pt-16">
+        <Suspense>
+          <EnquiryFlow />
+        </Suspense>
+      </HeroFade>
 
-        <Reveal delay={0.1}>
-          <aside className="space-y-10 border-t border-ink/15 pt-8 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
-            <div>
-              <p className="eyebrow text-ink/45">Email</p>
-              <a href={`mailto:${site.email}`} className="mt-3 block font-display text-3xl font-light hover:italic">
-                {site.email}
+      <div className="mt-20">
+        <div className="rule" />
+        <p className="pt-8 text-center text-sm leading-loose text-ink/55">
+          Prefer to talk? Call or text{' '}
+          <a href={`tel:${site.phoneHref}`} className="text-ink underline-offset-4 hover:underline">
+            {site.phone}
+          </a>{' '}
+          or email{' '}
+          <a href={`mailto:${site.email}`} className="text-ink underline-offset-4 hover:underline">
+            {site.email}
+          </a>
+          {site.clientGalleries && (
+            <>
+              <span className="mx-3 text-ink/25">·</span>
+              <a href={site.clientGalleries} target="_blank" rel="noopener noreferrer" className="text-ink underline-offset-4 hover:underline">
+                Existing client gallery
               </a>
-            </div>
-            <div>
-              <p className="eyebrow text-ink/45">Based in</p>
-              <p className="mt-3 font-display text-3xl font-light">{site.location}</p>
-              <p className="mt-2 text-sm text-ink/55">Available for travel across Ontario and beyond.</p>
-            </div>
-            {site.instagram && (
-              <div>
-                <p className="eyebrow text-ink/45">Instagram</p>
-                <a
-                  href={`https://instagram.com/${site.instagram}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-3 block font-display text-3xl font-light hover:italic"
-                >
-                  @{site.instagram}
-                </a>
-              </div>
-            )}
-            {site.clientGalleries && (
-              <div>
-                <p className="eyebrow text-ink/45">Existing clients</p>
-                <a href={site.clientGalleries} target="_blank" rel="noopener noreferrer" className="link-line mt-4">
-                  View your gallery
-                </a>
-              </div>
-            )}
-          </aside>
-        </Reveal>
-      </section>
-    </>
+            </>
+          )}
+        </p>
+      </div>
+    </section>
   )
 }
