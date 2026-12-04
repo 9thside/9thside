@@ -53,6 +53,7 @@ const jsonLd = {
   description: site.description,
   url: site.url,
   email: site.email,
+  telephone: site.phoneHref,
   image: ogImage ? `${site.url}${ogImage.src}` : undefined,
   founder: { '@type': 'Person', name: site.founder },
   address: { '@type': 'PostalAddress', addressLocality: 'Toronto', addressRegion: 'ON', addressCountry: 'CA' },

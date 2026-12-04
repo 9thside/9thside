@@ -77,9 +77,15 @@ Edit `content/highlights.json`:
 `lib/data/albums.generated.json` is rebuilt automatically before `dev` and
 `build` — do not edit it by hand.
 
-## Contact form
+## Enquiries
 
-The inquiry form currently opens a pre-filled email in the visitor's mail app
-(there is no email service connected). To send inquiries straight to an inbox,
-connect a form service such as Resend or Formspree in
-`components/contact/InquiryForm.tsx`.
+The Enquire page (`components/contact/EnquiryFlow.tsx`) asks one question at a
+time and emails the answers to the address in `lib/site.ts` through
+[FormSubmit](https://formsubmit.co), a free form-to-email service that needs no
+account. The first enquiry ever sent triggers a one-time activation email to
+that address; click the link in it and every later enquiry arrives normally.
+
+If sending fails, the visitor is shown the email address and phone number, and
+a button that opens a pre-filled email with their answers.
+
+To change the questions, edit the `STEPS` list at the top of that file.

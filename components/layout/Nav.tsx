@@ -120,6 +120,9 @@ export function Nav() {
               <a href={`mailto:${site.email}`} className="block text-ink">
                 {site.email}
               </a>
+              <a href={`tel:${site.phoneHref}`} className="block text-ink">
+                {site.phone}
+              </a>
               <p>{site.location}</p>
             </div>
           </motion.div>

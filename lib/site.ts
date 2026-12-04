@@ -1,7 +1,10 @@
 export const site = {
   name: '9thside',
   url: 'https://www.9thside.com',
-  email: 'hello@9thside.com',
+  email: 'contact9thside@gmail.com',
+  // Shown on the site and used for the call/text links.
+  phone: '647-993-4924',
+  phoneHref: '+16479934924',
   founder: 'Nabeel Rushdi',
   location: 'Toronto & the GTA',
   // Add your Instagram handle (without @) to show the link across the site.

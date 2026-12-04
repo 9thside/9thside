@@ -1,0 +1,384 @@
+'use client'
+
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { useSearchParams } from 'next/navigation'
+import { AnimatePresence, motion } from 'framer-motion'
+import { site } from '@/lib/site'
+import { EASE_EXPO } from '@/lib/motion'
+import { cn } from '@/lib/utils'
+
+type Answers = Record<string, string>
+
+interface Step {
+  id: string
+  question: (a: Answers) => string
+  hint?: string
+  kind: 'choice' | 'multi' | 'text' | 'longtext' | 'date' | 'contact'
+  options?: string[]
+  placeholder?: string
+  optional?: boolean
+  /** Only ask when this returns true. */
+  when?: (a: Answers) => boolean
+}
+
+const TYPES = ['Wedding', 'Engagement or couples', 'Portraits', 'Event', 'Commercial or brand', 'Real estate', 'Something else']
+const isWedding = (a: Answers) => a.type === 'Wedding'
+const firstName = (a: Answers) => (a.name ? a.name.trim().split(/[\s&,]+/)[0] : '')
+
+// The questions, in order. Edit this list to change the flow.
+const STEPS: Step[] = [
+  { id: 'type', kind: 'choice', question: () => 'What are you planning?', options: TYPES },
+  {
+    id: 'date',
+    kind: 'date',
+    question: (a) => (isWedding(a) ? 'When is the wedding?' : 'When is it?'),
+    hint: 'An approximate date is fine.',
+    optional: true,
+  },
+  {
+    id: 'location',
+    kind: 'text',
+    question: () => 'Where will it be?',
+    hint: 'A venue, a city, or just an idea.',
+    placeholder: 'Venue or city',
+    optional: true,
+  },
+  {
+    id: 'coverage',
+    kind: 'multi',
+    question: () => 'What would you like covered?',
+    hint: 'Choose as many as apply.',
+    options: ['The full wedding day', 'More than one day or event', 'A pre-shoot or engagement session', 'A wedding film as well'],
+    optional: true,
+    when: isWedding,
+  },
+  {
+    id: 'message',
+    kind: 'longtext',
+    question: () => 'Tell me a little about it.',
+    hint: 'What matters most to you, and the kind of photographs you love.',
+    placeholder: 'Anything you would like me to know',
+    optional: true,
+  },
+  { id: 'name', kind: 'text', question: () => 'And your name?', placeholder: 'Your name, or both of yours' },
+  {
+    id: 'contact',
+    kind: 'contact',
+    question: (a) => `Lovely${firstName(a) ? `, ${firstName(a)}` : ''}. Where can I reach you?`,
+    hint: 'I reply personally, usually within a day or two.',
+  },
+]
+
+const input =
+  'w-full border-0 border-b border-ink/25 bg-transparent px-0 py-3 font-display text-2xl font-light text-ink outline-none transition-colors placeholder:text-ink/25 focus:border-ink focus-visible:outline-none md:text-3xl'
+const option = 'border px-5 py-4 text-left font-display text-xl font-light transition-colors duration-300'
+
+export function EnquiryFlow() {
+  const requested = useSearchParams().get('type') ?? ''
+  const preset = requested
+    ? TYPES.find((t) => t.toLowerCase().startsWith(requested.toLowerCase().replace(/s$/, '')))
+    : undefined
+  const [answers, setAnswers] = useState<Answers>(preset ? { type: preset } : {})
+  const [index, setIndex] = useState(preset ? 1 : 0)
+  const [status, setStatus] = useState<'asking' | 'sending' | 'sent' | 'failed'>('asking')
+  const [error, setError] = useState('')
+  const field = useRef<HTMLInputElement & HTMLTextAreaElement>(null)
+
+  const steps = useMemo(() => STEPS.filter((s) => !s.when || s.when(answers)), [answers])
+  const step = steps[Math.min(index, steps.length - 1)]
+  const value = answers[step.id] ?? ''
+  const last = index >= steps.length - 1
+  const set = (id: string, v: string) => {
+    setError('')
+    setAnswers((a) => ({ ...a, [id]: v }))
+  }
+
+  // Put the cursor in the field on each new question (not on first load, to avoid scrolling the page).
+  const moved = useRef(false)
+  useEffect(() => {
+    if (!moved.current) return
+    const id = setTimeout(() => field.current?.focus({ preventScroll: true }), 500)
+    return () => clearTimeout(id)
+  }, [index])
+
+  function go(to: number) {
+    setError('')
+    moved.current = true
+    setIndex(Math.max(0, Math.min(to, steps.length - 1)))
+  }
+
+  function next() {
+    if (step.kind === 'contact') {
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(answers.email ?? '')) {
+        return setError('Please enter an email address so I can reply.')
+      }
+      return send()
+    }
+    if (!step.optional && !value.trim()) return setError('Please answer this one to continue.')
+    go(index + 1)
+  }
+
+  const summary = () =>
+    [
+      ['Name', answers.name],
+      ['Email', answers.email],
+      ['Phone', answers.phone],
+      ['Planning', answers.type],
+      ['Date', answers.date],
+      ['Location', answers.location],
+      ['Coverage', answers.coverage],
+      ['Details', answers.message],
+    ].filter(([, v]) => v) as [string, string][]
+
+  const subject = () => `${answers.type ?? 'New'} enquiry — ${answers.name ?? ''}`.trim()
+
+  async function send() {
+    setError('')
+    // A hidden field real visitors never see; if it is filled in, it is a bot.
+    if (answers.website) return setStatus('sent')
+    setStatus('sending')
+    try {
+      const body: Record<string, string> = {
+        _subject: subject(),
+        _template: 'table',
+        _captcha: 'false',
+        _replyto: answers.email,
+      }
+      for (const [label, v] of summary()) body[label] = v
+      const res = await fetch(`https://formsubmit.co/ajax/${site.email}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(body),
+      })
+      if (!res.ok) throw new Error(String(res.status))
+      setStatus('sent')
+    } catch {
+      setStatus('failed')
+    }
+  }
+
+  const mailto = () =>
+    `mailto:${site.email}?subject=${encodeURIComponent(subject())}&body=${encodeURIComponent(
+      summary()
+        .map(([k, v]) => `${k}: ${v}`)
+        .join('\n')
+    )}`
+
+  if (status === 'sent' || status === 'failed') {
+    const sent = status === 'sent'
+    return (
+      <div className="mx-auto max-w-2xl py-10 text-center" role="status">
+        <p className="eyebrow text-accent">{sent ? 'Received' : 'One more step'}</p>
+        <h2 className="display mt-6 text-[clamp(2.25rem,5vw,4rem)]">
+          {sent ? (
+            <>
+              Thank you{firstName(answers) ? `, ${firstName(answers)}` : ''}. <em>I&rsquo;ll be in touch.</em>
+            </>
+          ) : (
+            <>
+              That didn&rsquo;t <em>send.</em>
+            </>
+          )}
+        </h2>
+        {sent ? (
+          <p className="prose-body mx-auto mt-6 max-w-sm text-ink/60">
+            Your enquiry is on its way to me. You will hear back personally, usually within a day or two.
+          </p>
+        ) : (
+          <>
+            <p className="prose-body mx-auto mt-6 max-w-sm text-ink/60">
+              Something went wrong on the way. Your answers are not lost — send them by email, or call or text me
+              directly.
+            </p>
+            <div className="mt-8 flex flex-col items-center gap-5">
+              <a href={mailto()} className="btn-dark">
+                Send by email
+              </a>
+              <a href={`tel:${site.phoneHref}`} className="text-sm text-ink/60 hover:text-ink">
+                {site.phone}
+              </a>
+            </div>
+          </>
+        )}
+      </div>
+    )
+  }
+
+  const chosen = value ? value.split('; ') : []
+
+  return (
+    <form
+      noValidate
+      onSubmit={(e) => {
+        e.preventDefault()
+        next()
+      }}
+      className="mx-auto flex min-h-[27rem] max-w-2xl flex-col"
+    >
+      {/* Progress */}
+      <div className="flex items-center gap-4">
+        <span className="eyebrow tabular-nums text-ink/45">
+          {String(index + 1).padStart(2, '0')} / {String(steps.length).padStart(2, '0')}
+        </span>
+        <span className="h-px flex-1 bg-ink/10">
+          <span
+            className="block h-px bg-ink transition-[width] duration-700 ease-expo"
+            style={{ width: `${((index + 1) / steps.length) * 100}%` }}
+          />
+        </span>
+      </div>
+
+      <AnimatePresence mode="wait" initial={false}>
+        <motion.div
+          key={step.id}
+          className="flex-1 pt-10 md:pt-14"
+          initial={{ opacity: 0, y: 18 }}
+          animate={{ opacity: 1, y: 0 }}
+          exit={{ opacity: 0, y: -12 }}
+          transition={{ duration: 0.4, ease: EASE_EXPO }}
+        >
+          <label htmlFor={`q-${step.id}`} className="display block text-[clamp(2rem,4.6vw,3.5rem)]">
+            {step.question(answers)}
+          </label>
+          {step.hint && <p className="prose-body mt-3 text-ink/55">{step.hint}</p>}
+
+          <div className="mt-8">
+            {step.kind === 'choice' && (
+              <div className="grid gap-2 sm:grid-cols-2">
+                {step.options!.map((o) => (
+                  <button
+                    key={o}
+                    type="button"
+                    onClick={() => {
+                      set(step.id, o)
+                      go(index + 1)
+                    }}
+                    className={cn(option, value === o ? 'border-ink bg-ink text-paper' : 'border-ink/20 hover:border-ink')}
+                  >
+                    {o}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {step.kind === 'multi' && (
+              <div className="grid gap-2">
+                {step.options!.map((o) => {
+                  const on = chosen.includes(o)
+                  return (
+                    <button
+                      key={o}
+                      type="button"
+                      aria-pressed={on}
+                      onClick={() => set(step.id, (on ? chosen.filter((c) => c !== o) : [...chosen, o]).join('; '))}
+                      className={cn(
+                        option,
+                        'flex items-center justify-between',
+                        on ? 'border-ink bg-ink text-paper' : 'border-ink/20 hover:border-ink'
+                      )}
+                    >
+                      {o}
+                      <span aria-hidden className="text-sm">
+                        {on ? '✓' : ''}
+                      </span>
+                    </button>
+                  )
+                })}
+              </div>
+            )}
+
+            {(step.kind === 'text' || step.kind === 'date') && (
+              <input
+                id={`q-${step.id}`}
+                ref={field}
+                type={step.kind === 'date' ? 'date' : 'text'}
+                value={value}
+                onChange={(e) => set(step.id, e.target.value)}
+                placeholder={step.placeholder}
+                autoComplete={step.id === 'name' ? 'name' : 'off'}
+                className={input}
+              />
+            )}
+
+            {step.kind === 'longtext' && (
+              <textarea
+                id={`q-${step.id}`}
+                ref={field}
+                rows={4}
+                value={value}
+                onChange={(e) => set(step.id, e.target.value)}
+                placeholder={step.placeholder}
+                className={`${input} resize-none`}
+              />
+            )}
+
+            {step.kind === 'contact' && (
+              <div className="grid gap-6">
+                <input
+                  id={`q-${step.id}`}
+                  ref={field}
+                  type="email"
+                  inputMode="email"
+                  autoComplete="email"
+                  value={answers.email ?? ''}
+                  onChange={(e) => set('email', e.target.value)}
+                  placeholder="Email address"
+                  aria-label="Email address"
+                  className={input}
+                />
+                <input
+                  type="tel"
+                  inputMode="tel"
+                  autoComplete="tel"
+                  value={answers.phone ?? ''}
+                  onChange={(e) => set('phone', e.target.value)}
+                  placeholder="Phone (optional)"
+                  aria-label="Phone, optional"
+                  className={input}
+                />
+                {/* Honeypot: hidden from people, tempting to bots. */}
+                <input
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden
+                  value={answers.website ?? ''}
+                  onChange={(e) => set('website', e.target.value)}
+                  className="absolute -left-[9999px] h-0 w-0 opacity-0"
+                />
+              </div>
+            )}
+          </div>
+
+          {error && (
+            <p className="mt-4 text-sm text-[#a03a2c]" role="alert">
+              {error}
+            </p>
+          )}
+        </motion.div>
+      </AnimatePresence>
+
+      {/* Controls */}
+      <div className="mt-10 flex items-center justify-between">
+        <button
+          type="button"
+          onClick={() => go(index - 1)}
+          className={cn('eyebrow py-3 text-ink/55 transition-colors hover:text-ink', index === 0 && 'invisible')}
+        >
+          ← Back
+        </button>
+        {step.kind !== 'choice' && (
+          <div className="flex items-center gap-6">
+            {step.optional && !value && (
+              <button type="button" onClick={next} className="eyebrow py-3 text-ink/55 transition-colors hover:text-ink">
+                Skip
+              </button>
+            )}
+            <button type="submit" disabled={status === 'sending'} className="btn-dark disabled:opacity-50">
+              {status === 'sending' ? 'Sending…' : last ? 'Send enquiry' : 'Continue'}
+            </button>
+          </div>
+        )}
+      </div>
+    </form>
+  )
+}

@@ -31,9 +31,15 @@ export function InquiryBand({
             <Link href={href} className="btn-dark">
               Enquire
             </Link>
-            <a href={`mailto:${site.email}`} className="text-sm text-ink/55 transition-colors duration-500 hover:text-accent">
-              {site.email}
-            </a>
+            <p className="text-sm text-ink/55">
+              <a href={`mailto:${site.email}`} className="transition-colors duration-500 hover:text-accent">
+                {site.email}
+              </a>
+              <span className="mx-3 text-ink/25">·</span>
+              <a href={`tel:${site.phoneHref}`} className="transition-colors duration-500 hover:text-accent">
+                {site.phone}
+              </a>
+            </p>
           </div>
         </Reveal>
       </div>
