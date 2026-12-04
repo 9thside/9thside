@@ -69,6 +69,8 @@ const STEPS: Step[] = [
   },
 ]
 
+const SEND_TIMEOUT_MS = 12000
+
 const input =
   'w-full border-0 border-b border-ink/25 bg-transparent px-0 py-3 font-display text-2xl font-light text-ink outline-none transition-colors placeholder:text-ink/25 focus:border-ink focus-visible:outline-none md:text-3xl'
 const option = 'border px-5 py-4 text-left font-display text-xl font-light transition-colors duration-300'
@@ -149,6 +151,8 @@ export function EnquiryFlow() {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
         body: JSON.stringify(body),
+        // The mail service can stall; give up after a few seconds and offer the fallback instead.
+        signal: AbortSignal.timeout(SEND_TIMEOUT_MS),
       })
       if (!res.ok) throw new Error(String(res.status))
       setStatus('sent')
