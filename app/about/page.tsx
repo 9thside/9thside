@@ -8,7 +8,7 @@ import { Reveal } from '@/components/shared/Reveal'
 import { InquiryBand } from '@/components/shared/InquiryBand'
 
 export const metadata: Metadata = {
-  title: 'About',
+  title: { absolute: 'About Nabeel Rushdi — Toronto Wedding Photographer | 9thside' },
   description: `${site.founder} is the photographer behind 9thside — photographing weddings, couples and portraits across Toronto since 2016.`,
   alternates: { canonical: '/about' },
 }
@@ -25,7 +25,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
-        eyebrow="About"
+        eyebrow="About · Toronto wedding photographer"
         title={
           <>
             Nabeel <em>Rushdi.</em>

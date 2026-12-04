@@ -14,7 +14,7 @@ export default function ContactPage() {
   return (
     <section className="shell flex min-h-[100svh] flex-col pb-14 pt-32 md:pt-44">
       <HeroFade delay={0} className="text-center">
-        <p className="eyebrow text-accent">Enquire</p>
+        <h1 className="eyebrow text-accent">Enquire about wedding &amp; portrait photography</h1>
         <p className="prose-body mx-auto mt-4 max-w-sm text-ink/55">A few short questions. It takes about a minute.</p>
       </HeroFade>
 

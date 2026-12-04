@@ -1,12 +1,22 @@
+import type { Metadata } from 'next'
 import Link from 'next/link'
 import { albums, findPhoto, getAlbum, highlights } from '@/lib/albums'
 import { site, verticals } from '@/lib/site'
+import { areasServed } from '@/lib/services'
+import { posts } from '@/lib/journal'
 import picks from '@/content/highlights.json'
 import { HeroBackdrop } from '@/components/home/HeroBackdrop'
 import { HeroFade, HeroTitle } from '@/components/home/HeroTitle'
 import { Photo } from '@/components/shared/Photo'
 import { Reveal } from '@/components/shared/Reveal'
 import { InquiryBand } from '@/components/shared/InquiryBand'
+
+export const metadata: Metadata = {
+  title: { absolute: 'Toronto Wedding & Portrait Photographer | 9thside' },
+  description:
+    'Wedding, engagement and portrait photographer in Toronto and the GTA. Nikkah, mehndi and multi-day wedding photography by Nabeel Rushdi. Now taking enquiries.',
+  alternates: { canonical: '/' },
+}
 
 export default function HomePage() {
   // Wide photographs fill the screen on computers, tall ones on phones.
@@ -24,11 +34,10 @@ export default function HomePage() {
         <HeroBackdrop wide={wide} tall={tall} />
         <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/25" />
         <div className="shell relative pb-10 pt-40 md:pb-16">
-          <HeroFade delay={0.1}>
-            <p className="eyebrow text-cream/85">{site.tagline}</p>
-          </HeroFade>
           <HeroTitle
-            className="display mt-4 text-[clamp(2.6rem,6.2vw,5.75rem)]"
+            kicker="Toronto wedding & portrait photographer"
+            kickerClassName="text-cream/85"
+            className="display text-[clamp(2.6rem,6.2vw,5.75rem)]"
             lines={[<>Once, <em>beautifully.</em></>]}
           />
           <HeroFade delay={0.5}>
@@ -102,7 +111,7 @@ export default function HomePage() {
             <li key={v.id}>
               <Reveal delay={(i % 3) * 0.06}>
                 <Link
-                  href={v.href ?? `/services#${v.id}`}
+                  href={v.href}
                   className="group flex items-baseline justify-between gap-6 border-b border-ink/15 py-6 sm:mr-8"
                 >
                   <span className="font-display text-2xl font-light transition-colors duration-500 group-hover:text-accent">
@@ -116,6 +125,48 @@ export default function HomePage() {
             </li>
           ))}
         </ul>
+      </section>
+
+      {/* Where and what, in plain words: useful to visitors and to search engines */}
+      <section className="shell grid gap-12 pb-24 md:pb-36 lg:grid-cols-2 lg:gap-20">
+        <Reveal>
+          <h2 className="eyebrow border-b border-ink/15 pb-5 text-accent">Wedding photographer in Toronto &amp; the GTA</h2>
+          <p className="prose-body mt-6 text-ink/65">
+            9thside is the wedding and portrait photography studio of {site.founder}, based in Toronto. I photograph
+            weddings of every tradition, with particular experience in{' '}
+            <Link href="/services/south-asian-wedding-photography" className="text-ink underline decoration-accent underline-offset-4">
+              South Asian and Muslim weddings
+            </Link>{' '}
+            — nikkahs, mehndis and walimas — alongside{' '}
+            <Link href="/services/engagement-photography" className="text-ink underline decoration-accent underline-offset-4">
+              engagement sessions
+            </Link>
+            ,{' '}
+            <Link href="/services/portrait-photography" className="text-ink underline decoration-accent underline-offset-4">
+              family portraits
+            </Link>{' '}
+            and events.
+          </p>
+          <p className="prose-body mt-4 text-ink/65">Serving {areasServed.slice(0, 10).join(', ')} and the wider GTA.</p>
+        </Reveal>
+        <Reveal delay={0.1}>
+          <div className="flex items-end justify-between border-b border-ink/15 pb-5">
+            <h2 className="eyebrow text-accent">From the journal</h2>
+            <Link href="/journal" className="eyebrow text-ink/60 transition-colors duration-500 hover:text-accent">
+              All articles
+            </Link>
+          </div>
+          <ul>
+            {posts.slice(0, 3).map((post) => (
+              <li key={post.slug}>
+                <Link href={`/journal/${post.slug}`} className="group flex items-baseline justify-between gap-6 border-b border-ink/15 py-5">
+                  <span className="font-display text-xl font-light transition-colors duration-500 group-hover:text-accent">{post.title}</span>
+                  <span aria-hidden className="text-ink/35 transition-all duration-500 group-hover:translate-x-1 group-hover:text-accent">→</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
       </section>
 
       <InquiryBand />

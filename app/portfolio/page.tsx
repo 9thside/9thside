@@ -5,8 +5,9 @@ import { PageHeader } from '@/components/shared/PageHeader'
 import { InquiryBand } from '@/components/shared/InquiryBand'
 
 export const metadata: Metadata = {
-  title: 'Portfolio',
-  description: 'Wedding, couples, portrait and event photography albums by 9thside — Toronto and the GTA.',
+  title: { absolute: 'Wedding Photography Portfolio — Toronto & the GTA | 9thside' },
+  description:
+    'Wedding, engagement and portrait photography portfolio by 9thside. Complete galleries from weddings and couples sessions across Toronto and the GTA.',
   alternates: { canonical: '/portfolio' },
 }
 
@@ -14,7 +15,7 @@ export default function PortfolioPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Portfolio"
+        eyebrow="Wedding & portrait photography portfolio · Toronto"
         title={
           <>
             Selected <em>commissions.</em>

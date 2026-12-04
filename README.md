@@ -77,6 +77,18 @@ Edit `content/highlights.json`:
 `lib/data/albums.generated.json` is rebuilt automatically before `dev` and
 `build` — do not edit it by hand.
 
+## Search (SEO)
+
+- **Service pages** live in `lib/services.ts`; each entry becomes a page at
+  `/services/<slug>` with its own title, description, copy and questions.
+- **Journal articles** live in `lib/journal.ts`; each entry becomes a page at
+  `/journal/<slug>`. Add an entry to publish a new article.
+- **Areas served** is one list in `lib/services.ts`, used on pages and in the
+  business details search engines read.
+- Titles should stay under about 60 characters and descriptions under 160.
+- The sitemap at `/sitemap.xml` updates itself from the albums, services and
+  articles.
+
 ## Enquiries
 
 The Enquire page (`components/contact/EnquiryFlow.tsx`) asks one question at a
