@@ -14,5 +14,9 @@
     "12.jpg",
     "14.jpg"
   ],
-  "order": 9
+  "order": 9,
+  "shows": [
+    "nikkah",
+    "pre-shoot"
+  ]
 }

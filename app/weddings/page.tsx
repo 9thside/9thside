@@ -6,11 +6,14 @@ import { Photo } from '@/components/shared/Photo'
 import { Reveal } from '@/components/shared/Reveal'
 import { Faq, type FaqItem } from '@/components/shared/Faq'
 import { InquiryBand } from '@/components/shared/InquiryBand'
+import { JsonLd, breadcrumbs, faqSchema } from '@/components/shared/JsonLd'
+import { areasServed } from '@/lib/services'
+import { site } from '@/lib/site'
 
 export const metadata: Metadata = {
-  title: 'Wedding Photography in Toronto & the GTA',
+  title: { absolute: 'Wedding Photography in Toronto & the GTA | 9thside' },
   description:
-    'Wedding photography by 9thside — full-day coverage, pre-shoots and engagement sessions across Toronto, Mississauga and the GTA. Now taking inquiries.',
+    'Toronto wedding photographer covering full wedding days, nikkahs, mehndis, walimas and pre-shoots across Toronto, Mississauga, Brampton and the GTA. Now taking enquiries.',
   alternates: { canonical: '/weddings' },
 }
 
@@ -57,12 +60,27 @@ export default function WeddingsPage() {
 
   return (
     <>
+      <JsonLd
+        data={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Service',
+            name: 'Wedding photography',
+            serviceType: 'Wedding photography',
+            url: `${site.url}/weddings`,
+            provider: { '@id': `${site.url}/#studio` },
+            areaServed: areasServed.map((name) => ({ '@type': 'City', name })),
+          },
+          faqSchema(faq),
+          breadcrumbs(site.url, [['Home', '/'], ['Wedding photography', '/weddings']]),
+        ]}
+      />
       <section className="relative min-h-[100svh] overflow-hidden bg-night text-cream">
         {lead && <Photo photo={lead} fill priority quality={85} sizes="100vw" className="kenburns object-[50%_35%]" />}
         <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/10 to-black/35" />
         <div className="shell relative flex min-h-[100svh] flex-col justify-end pb-16 pt-40 md:pb-24">
-          <p className="eyebrow text-cream/70">Weddings</p>
-          <h1 className="display mt-6 max-w-6xl text-[clamp(2.75rem,7vw,6.5rem)]">
+          <h1 className="display max-w-6xl text-[clamp(2.75rem,7vw,6.5rem)]">
+            <span className="eyebrow mb-6 block text-cream/80">Toronto wedding photographer</span>
             Your wedding, <em>beautifully kept.</em>
           </h1>
           <div className="mt-10 flex flex-wrap gap-4">
@@ -149,6 +167,24 @@ export default function WeddingsPage() {
         </Reveal>
         <Reveal delay={0.1}>
           <Faq items={faq} />
+        </Reveal>
+      </section>
+
+      <section className="shell pb-24 md:pb-32">
+        <Reveal className="border-t border-ink/15 pt-8">
+          <h2 className="eyebrow text-accent">Wedding photography across the GTA</h2>
+          <p className="prose-body mt-4 max-w-3xl text-ink/65">
+            I photograph weddings in {areasServed.join(', ')} and the wider Greater Toronto Area, and travel further
+            on request. Planning a nikkah, mehndi or walima?{' '}
+            <Link href="/services/south-asian-wedding-photography" className="text-ink underline decoration-accent underline-offset-4">
+              Read about South Asian and Muslim wedding photography
+            </Link>
+            , or see{' '}
+            <Link href="/services/engagement-photography" className="text-ink underline decoration-accent underline-offset-4">
+              engagement and pre-shoot sessions
+            </Link>
+            .
+          </p>
         </Reveal>
       </section>
 

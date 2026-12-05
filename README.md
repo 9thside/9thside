@@ -77,6 +77,41 @@ Edit `content/highlights.json`:
 `lib/data/albums.generated.json` is rebuilt automatically before `dev` and
 `build` — do not edit it by hand.
 
+## Search (SEO, AEO, GEO, SXO)
+
+The site has about 330 pages. Most are generated from content files, so text is
+edited in one place and every page that uses it updates.
+
+| Pages | Address | Content lives in |
+| --- | --- | --- |
+| Main services (6) | `/services/<slug>` | `lib/services.ts` |
+| Events and sessions (36) | `/photography/<slug>` | `content/seo/events-1.json`, `events-2.json` |
+| Communities and traditions (16) | `/photography/<slug>` | `content/seo/communities.json` |
+| Cities (24) | `/locations/<city>` | `content/seo/cities-1.json`, `cities-2.json` |
+| Each service in each city (216) | `/locations/<city>/<service>` | the city files plus `lib/cityServices.ts` |
+| Journal articles | `/journal/<slug>` | one file each in `content/journal/` |
+
+- To remove a page, delete its entry (or file). To stop offering a service in
+  every city, delete it from `lib/cityServices.ts`.
+- Every generated page opens with a short "In short" answer, has questions and
+  answers, names the author, and links to its parent pages.
+- `content/WRITING-GUIDE.md` is the standard all content follows.
+- **Photographs** are chosen automatically from the whole portfolio so pages do
+  not repeat the same few. Each album's `shows` list in `album.json` (for
+  example `nikkah`, `mehndi`, `proposal`) decides which pages may use it, so a
+  page about one ceremony never shows another. Where no album matches, the page
+  shows general work with a caption that says so.
+- `/sitemap.xml` lists every page and updates itself. `/llms.txt` is the same
+  guide in plain text for AI assistants.
+- To verify the site with Google Search Console, paste the verification code
+  into `googleVerification` in `lib/site.ts`.
+
+### Daily articles
+
+`content/journal-topics.md` is the backlog. A scheduled task takes the next
+topic each day, writes it to `content/journal/` following the writing guide,
+and ticks it off.
+
 ## Enquiries
 
 The Enquire page (`components/contact/EnquiryFlow.tsx`) asks one question at a

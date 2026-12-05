@@ -6,8 +6,19 @@ import { Gallery } from '@/components/gallery/Gallery'
 import { Photo } from '@/components/shared/Photo'
 import { Reveal } from '@/components/shared/Reveal'
 import { InquiryBand } from '@/components/shared/InquiryBand'
+import { JsonLd, breadcrumbs } from '@/components/shared/JsonLd'
+import { site } from '@/lib/site'
 
 type Props = { params: Promise<{ slug: string }> }
+
+const SEO_LABEL: Record<string, string> = {
+  wedding: 'Wedding Photography',
+  couples: 'Engagement & Couples Photography',
+  portrait: 'Portrait & Family Photography',
+  event: 'Event Photography',
+  commercial: 'Commercial Photography',
+  'real-estate': 'Real Estate Photography',
+}
 
 export const dynamicParams = false
 export const generateStaticParams = () => albums.map((a) => ({ slug: a.slug }))
@@ -15,9 +26,12 @@ export const generateStaticParams = () => albums.map((a) => ({ slug: a.slug }))
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const album = getAlbum((await params).slug)
   if (!album) return {}
-  const description = album.description || `${album.title} — ${album.categoryLabel.toLowerCase()} photography by 9thside.`
+  const label = (SEO_LABEL[album.category] ?? 'Photography').toLowerCase()
+  const full = `${album.title}: ${label} in Toronto by 9thside. ${album.description}`.trim()
+  // Search results cut descriptions at roughly 160 characters; end on a whole word.
+  const description = full.length > 158 ? `${full.slice(0, 157).replace(/\s+\S*$/, '')}…` : full
   return {
-    title: `${album.title} — ${album.categoryLabel}`,
+    title: { absolute: `${album.title} — ${SEO_LABEL[album.category] ?? 'Photography'} in Toronto | 9thside` },
     description,
     alternates: { canonical: `/portfolio/${album.slug}` },
     openGraph: {
@@ -41,11 +55,37 @@ export default async function AlbumPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'ImageGallery',
+            name: `${album.title} — ${SEO_LABEL[album.category] ?? 'Photography'}`,
+            description: album.description,
+            url: `${site.url}/portfolio/${album.slug}`,
+            creator: { '@id': `${site.url}/#studio` },
+            image: album.photos.slice(0, 12).map((p) => ({
+              '@type': 'ImageObject',
+              contentUrl: `${site.url}${p.src}`,
+              width: p.width,
+              height: p.height,
+              creator: { '@type': 'Person', name: site.founder },
+              creditText: site.name,
+              copyrightNotice: `© ${site.name}`,
+            })),
+          },
+          breadcrumbs(site.url, [
+            ['Home', '/'],
+            ['Portfolio', '/portfolio'],
+            [album.title, `/portfolio/${album.slug}`],
+          ]),
+        ]}
+      />
       <section className="relative flex min-h-[92svh] items-end overflow-hidden bg-night text-cream">
         <Photo photo={album.cover} fill priority quality={85} sizes="100vw" className="kenburns" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/5 to-black/35" />
         <div className="shell relative pb-14 pt-40 md:pb-20">
-          <p className="eyebrow text-accent">{album.categoryLabel}</p>
+          <p className="eyebrow text-cream/80">{SEO_LABEL[album.category] ?? album.categoryLabel} · Toronto &amp; the GTA</p>
           <h1 className="display mt-5 text-[clamp(2.25rem,6vw,5.5rem)] uppercase tracking-[0.06em]">{album.title}</h1>
         </div>
       </section>

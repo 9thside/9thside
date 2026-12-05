@@ -7,19 +7,22 @@ export const site = {
   phoneHref: '+16479934924',
   founder: 'Nabeel Rushdi',
   location: 'Toronto & the GTA',
+  // Paste the code from Google Search Console's "HTML tag" verification here (just the content value).
+  googleVerification: '',
   // Add your Instagram handle (without @) to show the link across the site.
   instagram: '',
   // Client proofing galleries on Pixieset. Leave empty to hide the link.
   clientGalleries: 'https://9thside.pixieset.com',
   tagline: 'Wedding & portrait photography',
   description:
-    'Wedding, couples and portrait photography in Toronto and the GTA by Nabeel Rushdi. Honest, cinematic photographs of the people and days that matter.',
+    'Wedding, engagement and portrait photographer in Toronto and the GTA. Nikkah, mehndi and multi-day wedding photography by Nabeel Rushdi.',
 }
 
 export const navLinks = [
   { href: '/portfolio', label: 'Portfolio' },
   { href: '/weddings', label: 'Weddings' },
   { href: '/services', label: 'Services' },
+  { href: '/journal', label: 'Journal' },
   { href: '/about', label: 'About' },
 ]
 
@@ -30,7 +33,8 @@ export interface Vertical {
   line: string
   body: string
   includes: string[]
-  href?: string
+  /** The page that describes this service in full. */
+  href: string
 }
 
 export const verticals: Vertical[] = [
@@ -50,6 +54,7 @@ export const verticals: Vertical[] = [
     line: 'An hour or two, just the two of you.',
     body: 'Relaxed sessions somewhere that means something to you. A good way to get comfortable in front of the camera before the wedding — or simply to have photographs of this chapter.',
     includes: ['Location scouting', 'Golden-hour sessions', 'Proposal coverage', 'Save-the-date ready images'],
+    href: '/services/engagement-photography',
   },
   {
     id: 'portraits',
@@ -58,6 +63,7 @@ export const verticals: Vertical[] = [
     line: 'People as they actually are.',
     body: 'Individual, family, graduation and editorial portraits. Natural light where possible, shaped light where needed, and enough time that nobody feels rushed.',
     includes: ['Individual and family sessions', 'Headshots and personal branding', 'Graduation portraits', 'Studio or on location'],
+    href: '/services/portrait-photography',
   },
   {
     id: 'events',
@@ -66,6 +72,7 @@ export const verticals: Vertical[] = [
     line: 'The room, the energy, the details.',
     body: 'Milestone birthdays, galas, corporate events and brand activations. Candid coverage of the people in the room and the work that went into it.',
     includes: ['Candid and group coverage', 'Speaker and stage photography', 'Venue and detail shots', 'Fast-turnaround selects'],
+    href: '/services/event-photography',
   },
   {
     id: 'commercial',
@@ -74,6 +81,7 @@ export const verticals: Vertical[] = [
     line: 'Images that work as hard as you do.',
     body: 'Photography for founders, teams and products — a consistent library of images for your site, your socials and your campaigns, with full commercial usage.',
     includes: ['Brand and team photography', 'Product and lifestyle', 'Campaign and editorial', 'Commercial usage rights'],
+    href: '/services/commercial-photography',
   },
   {
     id: 'real-estate',
@@ -82,5 +90,6 @@ export const verticals: Vertical[] = [
     line: 'Spaces shown at their best.',
     body: 'Interior and exterior photography for listings, developers and designers across the GTA. Clean lines, true colour, and light that sells the room.',
     includes: ['Interiors and exteriors', 'Listing-ready delivery', 'Twilight photography', 'Video walkthroughs on request'],
+    href: '/services/real-estate-photography',
   },
 ]

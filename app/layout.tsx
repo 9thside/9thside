@@ -9,6 +9,7 @@ import { Analytics } from '@vercel/analytics/next'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import { site } from '@/lib/site'
 import { highlights } from '@/lib/albums'
+import { areasServed, servicePages } from '@/lib/services'
 
 const serif = Cormorant_Garamond({
   subsets: ['latin'],
@@ -24,8 +25,8 @@ const body = Inter({
   display: 'swap',
 })
 
-const title = `${site.name} — Wedding & Portrait Photographer, Toronto`
-const ogImage = highlights.hero[0]
+const title = `Toronto Wedding & Portrait Photographer | ${site.name}`
+const ogImage = highlights.selected[0] ?? highlights.hero[0]
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -41,29 +42,52 @@ export const metadata: Metadata = {
     images: ogImage ? [{ url: ogImage.src, width: ogImage.width, height: ogImage.height }] : undefined,
   },
   twitter: { card: 'summary_large_image', title, description: site.description },
+  verification: site.googleVerification ? { google: site.googleVerification } : undefined,
+  robots: { index: true, follow: true, googleBot: { 'max-image-preview': 'large', 'max-snippet': -1 } },
 }
 
 export const viewport: Viewport = { themeColor: '#fbfaf8' }
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'ProfessionalService',
-  '@id': `${site.url}/#studio`,
-  name: site.name,
-  description: site.description,
-  url: site.url,
-  email: site.email,
-  telephone: site.phoneHref,
-  image: ogImage ? `${site.url}${ogImage.src}` : undefined,
-  founder: { '@type': 'Person', name: site.founder },
-  address: { '@type': 'PostalAddress', addressLocality: 'Toronto', addressRegion: 'ON', addressCountry: 'CA' },
-  areaServed: ['Toronto', 'Mississauga', 'Greater Toronto Area', 'Ontario'],
-  knowsAbout: ['Wedding photography', 'Engagement photography', 'Portrait photography', 'Event photography'],
-}
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': ['LocalBusiness', 'ProfessionalService'],
+    '@id': `${site.url}/#studio`,
+    name: site.name,
+    alternateName: `${site.name} Photography`,
+    description: site.description,
+    url: site.url,
+    email: site.email,
+    telephone: site.phoneHref,
+    logo: `${site.url}/media/logo-black-full-trim.png`,
+    image: ogImage ? `${site.url}${ogImage.src}` : undefined,
+    founder: { '@type': 'Person', name: site.founder, jobTitle: 'Photographer' },
+    address: { '@type': 'PostalAddress', addressLocality: 'Toronto', addressRegion: 'ON', addressCountry: 'CA' },
+    areaServed: areasServed.map((name) => ({ '@type': 'City', name })),
+    sameAs: site.instagram ? [`https://instagram.com/${site.instagram}`] : undefined,
+    knowsAbout: [
+      'Wedding photography',
+      'South Asian wedding photography',
+      'Nikkah photography',
+      'Engagement photography',
+      'Portrait photography',
+      'Event photography',
+    ],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Photography services',
+      itemListElement: [
+        { name: 'Wedding photography', url: `${site.url}/weddings` },
+        ...servicePages.map((s) => ({ name: s.name, url: `${site.url}/services/${s.slug}` })),
+      ].map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.name, url: s.url } })),
+    },
+  },
+  { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${site.url}/#website`, url: site.url, name: site.name, inLanguage: 'en-CA' },
+]
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${serif.variable} ${body.variable}`}>
+    <html lang="en-CA" className={`${serif.variable} ${body.variable}`}>
       <body>
         <Intro>
           <SmoothScroll>

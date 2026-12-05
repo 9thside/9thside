@@ -18,6 +18,15 @@ const CATEGORIES = {
   commercial: 'Commercial & Brand',
   'real-estate': 'Real Estate',
 }
+// Lead-in for each photo's alt text, by album category.
+const ALT = {
+  wedding: 'Wedding photography',
+  couples: 'Engagement and couples photography',
+  portrait: 'Portrait and family photography',
+  event: 'Event photography',
+  commercial: 'Commercial photography',
+  'real-estate': 'Real estate photography',
+}
 const natural = new Intl.Collator('en', { numeric: true, sensitivity: 'base' })
 
 const titleFromSlug = (slug) =>
@@ -32,7 +41,7 @@ async function readJson(file, fallback) {
   }
 }
 
-async function describePhoto(slug, file, title, index) {
+async function describePhoto(slug, file, title, index, category) {
   const abs = path.join(photosDir, slug, file)
   const image = sharp(abs)
   const meta = await image.metadata()
@@ -47,7 +56,7 @@ async function describePhoto(slug, file, title, index) {
     width,
     height,
     blur: `data:image/webp;base64,${blur.toString('base64')}`,
-    alt: `${title} — photograph ${index + 1}`,
+    alt: `${ALT[category] ?? 'Photography'} in Toronto by 9thside — ${title}, photograph ${index + 1}`,
   }
 }
 
@@ -62,7 +71,7 @@ async function buildAlbum(slug) {
   if (meta.category && !(meta.category in CATEGORIES)) {
     console.warn(`  ! ${slug}: unknown category "${meta.category}", using "wedding". Options: ${Object.keys(CATEGORIES).join(', ')}`)
   }
-  const photos = await Promise.all(files.map((f, i) => describePhoto(slug, f, title, i)))
+  const photos = await Promise.all(files.map((f, i) => describePhoto(slug, f, title, i, category)))
   const byFile = new Map(photos.map((p) => [p.file, p]))
   const pick = (name, fallback) => {
     if (name && !byFile.has(name)) console.warn(`  ! ${slug}: "${name}" not found in the album folder`)
@@ -82,6 +91,8 @@ async function buildAlbum(slug) {
     location: meta.location ?? '',
     description: meta.description ?? '',
     order: meta.order ?? 0,
+    // What the album shows (e.g. nikkah, mehndi, proposal): used to match photos to pages.
+    shows: meta.shows ?? [],
     cover,
     hero,
     featured: featured.length ? featured : photos.slice(0, 8),

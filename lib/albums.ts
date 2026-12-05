@@ -24,6 +24,8 @@ export interface Album {
   cover: Photo
   hero: Photo
   featured: Photo[]
+  /** The kinds of event the album shows, e.g. "nikkah" or "proposal". */
+  shows?: string[]
   photos: Photo[]
 }
 

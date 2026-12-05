@@ -8,7 +8,7 @@ import { Reveal } from '@/components/shared/Reveal'
 import { InquiryBand } from '@/components/shared/InquiryBand'
 
 export const metadata: Metadata = {
-  title: 'Photography Services',
+  title: { absolute: 'Photography Services in Toronto & the GTA | 9thside' },
   description:
     'Wedding, engagement, portrait, event, commercial and real estate photography in Toronto and the GTA by 9thside.',
   alternates: { canonical: '/services' },
@@ -18,7 +18,7 @@ export default function ServicesPage() {
   return (
     <>
       <PageHeader
-        eyebrow="Services"
+        eyebrow="Photography services · Toronto & the GTA"
         title={
           <>
             Commissions, <em>by appointment.</em>
@@ -45,11 +45,9 @@ export default function ServicesPage() {
                     <Link href={`/contact?type=${encodeURIComponent(v.title)}`} className="btn-dark">
                       Enquire
                     </Link>
-                    {v.href && (
-                      <Link href={v.href} className="btn-ghost-dark">
-                        More on weddings
-                      </Link>
-                    )}
+                    <Link href={v.href} className="btn-ghost-dark">
+                      Learn more
+                    </Link>
                   </div>
                 </div>
                 <div>

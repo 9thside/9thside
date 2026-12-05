@@ -14,5 +14,8 @@
     "13.jpg",
     "14.jpg"
   ],
-  "order": 8
+  "order": 8,
+  "shows": [
+    "proposal"
+  ]
 }

@@ -14,5 +14,8 @@
     "16.jpg",
     "17.jpg"
   ],
-  "order": 13
+  "order": 13,
+  "shows": [
+    "family"
+  ]
 }

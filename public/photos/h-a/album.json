@@ -14,5 +14,9 @@
     "20.jpg",
     "25.jpg"
   ],
-  "order": 3
+  "order": 3,
+  "shows": [
+    "proposal",
+    "couples"
+  ]
 }

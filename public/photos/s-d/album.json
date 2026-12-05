@@ -14,5 +14,9 @@
     "19.jpg",
     "21.jpg"
   ],
-  "order": 5
+  "order": 5,
+  "shows": [
+    "hindu-ceremony",
+    "pre-shoot"
+  ]
 }

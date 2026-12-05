@@ -14,5 +14,10 @@
     "20.jpg",
     "24.jpg"
   ],
-  "order": 4
+  "order": 4,
+  "shows": [
+    "proposal",
+    "nikkah",
+    "walima"
+  ]
 }

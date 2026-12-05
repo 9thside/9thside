@@ -1,0 +1,50 @@
+{
+  "slug": "wedding-photography-timeline",
+  "title": "How much time to leave for photos on your wedding day",
+  "description": "A realistic wedding photography timeline: how long to allow for getting ready, couple portraits, family photos and golden hour, and where days usually run late.",
+  "date": "2026-12-04",
+  "category": "Planning",
+  "blocks": [
+    {
+      "p": "Most wedding days run late, and when they do, photography time is what gets squeezed. Building a little slack into the right places protects the photographs you care about most."
+    },
+    {
+      "h": "A realistic guide"
+    },
+    {
+      "list": [
+        "Getting ready and details: 45 to 60 minutes",
+        "First look, if you are having one: 15 minutes",
+        "Couple portraits: 30 to 45 minutes",
+        "Wedding party: 20 to 30 minutes",
+        "Family photographs: about 3 minutes per grouping",
+        "A second short session near sunset: 15 minutes"
+      ]
+    },
+    {
+      "h": "Where the time goes"
+    },
+    {
+      "p": "Hair and makeup finishing late is the most common reason a day slips. The second is travel between locations, especially across the GTA on a weekend. Add fifteen minutes to both and you will rarely need it all."
+    },
+    {
+      "h": "Keep the family list short"
+    },
+    {
+      "p": "Ten groupings is half an hour. Twenty-five is over an hour of standing in formal outfits. Decide which combinations you will actually print, and photograph the rest informally during the reception."
+    },
+    {
+      "h": "Use the light"
+    },
+    {
+      "p": "If your ceremony is at midday, the sun will be overhead and harsh. A short portrait session in open shade then, and fifteen minutes in the hour before sunset, gives you two very different sets of photographs for very little time."
+    },
+    {
+      "link": {
+        "href": "/weddings",
+        "label": "Wedding photography",
+        "lead": "I help every couple build their timeline. Here is what else is included:"
+      }
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { navLinks, site } from '@/lib/site'
+import { servicePages } from '@/lib/services'
 
 export function Footer() {
   const year = new Date().getFullYear()
@@ -30,6 +31,30 @@ export function Footer() {
                   {l.label}
                 </Link>
               )}
+            </li>
+          ))}
+        </ul>
+        <ul className="flex max-w-3xl flex-wrap justify-center gap-x-6 gap-y-2 text-xs text-ink/50">
+          <li>
+            <Link href="/weddings" className="transition-colors duration-500 hover:text-accent">
+              Toronto wedding photography
+            </Link>
+          </li>
+          <li>
+            <Link href="/photography" className="transition-colors duration-500 hover:text-accent">
+              Every kind of photography
+            </Link>
+          </li>
+          <li>
+            <Link href="/locations" className="transition-colors duration-500 hover:text-accent">
+              Areas served
+            </Link>
+          </li>
+          {servicePages.map((s) => (
+            <li key={s.slug}>
+              <Link href={`/services/${s.slug}`} className="transition-colors duration-500 hover:text-accent">
+                {s.name}
+              </Link>
             </li>
           ))}
         </ul>
