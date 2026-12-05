@@ -51,6 +51,8 @@ Categories: `wedding`, `couples`, `portrait`, `event`, `commercial`, `real-estat
 - `hero` — portrait photo used where a tall crop is needed.
 - `featured` — the album's best frames (used on the homepage feature).
 - `hide` — files kept in the folder but left out of the gallery grid.
+- `listed` — set to `false` for a folder of loose photographs that should be
+  usable on the homepage and across the site but have no album page.
 - `order` — lower numbers appear first in the portfolio (ties sort by title).
 
 All fields are optional; sensible defaults are used when they are missing.

@@ -26,16 +26,21 @@ export interface Album {
   featured: Photo[]
   /** The kinds of event the album shows, e.g. "nikkah" or "proposal". */
   shows?: string[]
+  /** False for a folder of loose photographs that has no album page of its own. */
+  listed?: boolean
   photos: Photo[]
 }
 
-export const albums = data.albums as Album[]
+/** Every folder of photographs, including ones without an album page. */
+export const allAlbums = data.albums as Album[]
+/** Albums shown in the portfolio. */
+export const albums = allAlbums.filter((a) => a.listed !== false)
 export const highlights = data.highlights as { hero: HighlightPhoto[]; selected: HighlightPhoto[] }
 
 /** Looks up a photo by its "album-folder/filename" reference. */
 export const findPhoto = (ref: string): HighlightPhoto | undefined => {
   const [slug, file] = ref.split('/')
-  const album = albums.find((a) => a.slug === slug)
+  const album = allAlbums.find((a) => a.slug === slug)
   const photo = album?.photos.find((p) => p.file === file)
   return album && photo ? { ...photo, album: album.slug, albumTitle: album.title } : undefined
 }

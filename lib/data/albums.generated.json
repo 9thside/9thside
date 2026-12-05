@@ -13,6 +13,7 @@
     "walima",
     "wedding-portraits"
    ],
+   "listed": true,
    "cover": {
     "file": "30.jpg",
     "src": "/photos/m-r/30.jpg",
@@ -358,6 +359,7 @@
     "pre-shoot",
     "reception"
    ],
+   "listed": true,
    "cover": {
     "file": "13.jpg",
     "src": "/photos/t-z/13.jpg",
@@ -647,6 +649,7 @@
     "wedding-portraits",
     "couples"
    ],
+   "listed": true,
    "cover": {
     "file": "22.jpg",
     "src": "/photos/s-s/22.jpg",
@@ -976,6 +979,7 @@
     "proposal",
     "couples"
    ],
+   "listed": true,
    "cover": {
     "file": "17.jpg",
     "src": "/photos/h-a/17.jpg",
@@ -1290,6 +1294,7 @@
     "nikkah",
     "walima"
    ],
+   "listed": true,
    "cover": {
     "file": "15.jpg",
     "src": "/photos/o-h/15.jpg",
@@ -1611,6 +1616,7 @@
     "hindu-ceremony",
     "pre-shoot"
    ],
+   "listed": true,
    "cover": {
     "file": "25.jpg",
     "src": "/photos/s-d/25.jpg",
@@ -1907,6 +1913,7 @@
    "shows": [
     "wedding-portraits"
    ],
+   "listed": true,
    "cover": {
     "file": "09.jpg",
     "src": "/photos/n-h/09.jpg",
@@ -2171,6 +2178,7 @@
    "shows": [
     "mehndi"
    ],
+   "listed": true,
    "cover": {
     "file": "19.jpg",
     "src": "/photos/s/19.jpg",
@@ -2427,6 +2435,7 @@
    "shows": [
     "proposal"
    ],
+   "listed": true,
    "cover": {
     "file": "04.jpg",
     "src": "/photos/m-v/04.jpg",
@@ -2644,6 +2653,7 @@
     "nikkah",
     "pre-shoot"
    ],
+   "listed": true,
    "cover": {
     "file": "11.jpg",
     "src": "/photos/h-z/11.jpg",
@@ -2853,6 +2863,7 @@
     "mehndi",
     "wedding-portraits"
    ],
+   "listed": true,
    "cover": {
     "file": "14.jpg",
     "src": "/photos/h-f/14.jpg",
@@ -3150,6 +3161,7 @@
     "nikkah",
     "wedding-portraits"
    ],
+   "listed": true,
    "cover": {
     "file": "01.jpg",
     "src": "/photos/y-s/01.jpg",
@@ -3399,6 +3411,7 @@
     "nikkah",
     "walima"
    ],
+   "listed": true,
    "cover": {
     "file": "07.jpg",
     "src": "/photos/s-u/07.jpg",
@@ -3639,6 +3652,7 @@
    "shows": [
     "family"
    ],
+   "listed": true,
    "cover": {
     "file": "17.jpg",
     "src": "/photos/the-a-family/17.jpg",
@@ -3880,6 +3894,7 @@
     "haldi",
     "mehndi"
    ],
+   "listed": true,
    "cover": {
     "file": "12.jpg",
     "src": "/photos/a-e/12.jpg",
@@ -4168,6 +4183,7 @@
    "shows": [
     "nikkah"
    ],
+   "listed": true,
    "cover": {
     "file": "06.jpg",
     "src": "/photos/m-a/06.jpg",
@@ -4392,6 +4408,7 @@
    "shows": [
     "nikkah"
    ],
+   "listed": true,
    "cover": {
     "file": "12.jpg",
     "src": "/photos/j-w/12.jpg",
@@ -4576,6 +4593,7 @@
    "shows": [
     "nikkah"
    ],
+   "listed": true,
    "cover": {
     "file": "07.jpg",
     "src": "/photos/a-s/07.jpg",
@@ -4732,6 +4750,71 @@
      "alt": "Wedding photography in Toronto by 9thside — A & S, photograph 11"
     }
    ]
+  },
+  {
+   "slug": "couples-extras",
+   "title": "Couples",
+   "category": "couples",
+   "categoryLabel": "Couples & Engagements",
+   "location": "",
+   "description": "",
+   "order": 99,
+   "shows": [
+    "couples"
+   ],
+   "listed": false,
+   "cover": {
+    "file": "01.jpg",
+    "src": "/photos/couples-extras/01.jpg",
+    "width": 2000,
+    "height": 1333,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJZQCdAELzmjMs4AA/ubyLLBprNkBfDpMXV3KLknpdT8ssbiEndY85jmVYPP2LuqhroWZkxA8hxt+DwVahj2Uk4yVX+iOyBkCItYiwAA=",
+    "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 1"
+   },
+   "hero": {
+    "file": "02.jpg",
+    "src": "/photos/couples-extras/02.jpg",
+    "width": 1600,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoNABAAA4BaJYwC7AECpqrhLcopzHAA/vOCuQTX9FM/obYc0YbX7o83c9Kg6Tyt2lLQl+DtYKUuX0CUltu3POjj/F8bXq8iYEQ7x0LE0QW5nNK5V5RERw+z+aiWGgAA",
+    "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 2"
+   },
+   "featured": [
+    {
+     "file": "01.jpg",
+     "src": "/photos/couples-extras/01.jpg",
+     "width": 2000,
+     "height": 1333,
+     "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJZQCdAELzmjMs4AA/ubyLLBprNkBfDpMXV3KLknpdT8ssbiEndY85jmVYPP2LuqhroWZkxA8hxt+DwVahj2Uk4yVX+iOyBkCItYiwAA=",
+     "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 1"
+    },
+    {
+     "file": "02.jpg",
+     "src": "/photos/couples-extras/02.jpg",
+     "width": 1600,
+     "height": 2000,
+     "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoNABAAA4BaJYwC7AECpqrhLcopzHAA/vOCuQTX9FM/obYc0YbX7o83c9Kg6Tyt2lLQl+DtYKUuX0CUltu3POjj/F8bXq8iYEQ7x0LE0QW5nNK5V5RERw+z+aiWGgAA",
+     "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 2"
+    }
+   ],
+   "photos": [
+    {
+     "file": "01.jpg",
+     "src": "/photos/couples-extras/01.jpg",
+     "width": 2000,
+     "height": 1333,
+     "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJZQCdAELzmjMs4AA/ubyLLBprNkBfDpMXV3KLknpdT8ssbiEndY85jmVYPP2LuqhroWZkxA8hxt+DwVahj2Uk4yVX+iOyBkCItYiwAA=",
+     "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 1"
+    },
+    {
+     "file": "02.jpg",
+     "src": "/photos/couples-extras/02.jpg",
+     "width": 1600,
+     "height": 2000,
+     "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoNABAAA4BaJYwC7AECpqrhLcopzHAA/vOCuQTX9FM/obYc0YbX7o83c9Kg6Tyt2lLQl+DtYKUuX0CUltu3POjj/F8bXq8iYEQ7x0LE0QW5nNK5V5RERw+z+aiWGgAA",
+     "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 2"
+    }
+   ]
   }
  ],
  "highlights": {
@@ -4765,6 +4848,16 @@
     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 23",
     "album": "s-s",
     "albumTitle": "S & S"
+   },
+   {
+    "file": "02.jpg",
+    "src": "/photos/couples-extras/02.jpg",
+    "width": 1600,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoNABAAA4BaJYwC7AECpqrhLcopzHAA/vOCuQTX9FM/obYc0YbX7o83c9Kg6Tyt2lLQl+DtYKUuX0CUltu3POjj/F8bXq8iYEQ7x0LE0QW5nNK5V5RERw+z+aiWGgAA",
+    "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 2",
+    "album": "couples-extras",
+    "albumTitle": "Couples"
    },
    {
     "file": "20.jpg",
