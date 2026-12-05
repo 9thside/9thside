@@ -32,7 +32,7 @@ export default function HomePage() {
       {/* Hero */}
       <section className="relative flex min-h-[100svh] items-end overflow-hidden bg-night text-cream">
         <HeroBackdrop wide={wide} tall={tall} />
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/25" />
+        <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-black/40" />
         <div className="shell relative pb-10 pt-40 md:pb-16">
           <HeroTitle
             kicker="Toronto wedding & portrait photographer"
