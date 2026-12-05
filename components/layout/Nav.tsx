@@ -23,7 +23,8 @@ export function Nav() {
   }, [])
 
   // Pages that open on a full-bleed photograph get a white nav until you scroll.
-  const overPhoto = pathname === '/' || pathname === '/weddings' || pathname.startsWith('/portfolio/')
+  const overPhoto =
+    pathname === '/' || pathname === '/weddings' || pathname === '/contact/thank-you' || pathname.startsWith('/portfolio/')
   const solid = scrolled && !open
   const light = overPhoto && !scrolled && !open
 
