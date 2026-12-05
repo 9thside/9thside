@@ -10,6 +10,8 @@ import { Reveal } from '@/components/shared/Reveal'
 import { Faq } from '@/components/shared/Faq'
 import { InquiryBand } from '@/components/shared/InquiryBand'
 import { JsonLd, breadcrumbs, faqSchema } from '@/components/shared/JsonLd'
+import { PhotoRow } from '@/components/seo/blocks'
+import { pickPhotos } from '@/lib/photos'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -33,6 +35,7 @@ export default async function ServiceLandingPage({ params }: Props) {
 
   const work = albums.filter((a) => a.category === page.category).slice(0, 4)
   const others = servicePages.filter((s) => s.slug !== page.slug)
+  const row = pickPhotos(`service/${page.slug}`, 4, { categories: page.category ? [page.category] : undefined, orientation: 'portrait' })
 
   return (
     <>
@@ -75,6 +78,8 @@ export default async function ServiceLandingPage({ params }: Props) {
           </Reveal>
         ))}
       </section>
+
+      <PhotoRow photos={row} />
 
       <section className="bg-paper-deep">
         <div className="shell grid gap-12 py-24 md:py-32 lg:grid-cols-[1fr_1.4fr]">

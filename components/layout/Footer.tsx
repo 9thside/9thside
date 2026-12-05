@@ -40,6 +40,16 @@ export function Footer() {
               Toronto wedding photography
             </Link>
           </li>
+          <li>
+            <Link href="/photography" className="transition-colors duration-500 hover:text-accent">
+              Every kind of photography
+            </Link>
+          </li>
+          <li>
+            <Link href="/locations" className="transition-colors duration-500 hover:text-accent">
+              Areas served
+            </Link>
+          </li>
           {servicePages.map((s) => (
             <li key={s.slug}>
               <Link href={`/services/${s.slug}`} className="transition-colors duration-500 hover:text-accent">

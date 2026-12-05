@@ -1,13 +1,15 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { getAlbum } from '@/lib/albums'
-import { formatDate, getPost, posts } from '@/lib/journal'
+import { formatDate, getPost, postPhoto, posts } from '@/lib/journal'
+import { pickPhotos } from '@/lib/photos'
 import { site } from '@/lib/site'
 import { Photo } from '@/components/shared/Photo'
 import { PageHeader } from '@/components/shared/PageHeader'
 import { InquiryBand } from '@/components/shared/InquiryBand'
-import { JsonLd, breadcrumbs } from '@/components/shared/JsonLd'
+import { JsonLd, breadcrumbs, faqSchema } from '@/components/shared/JsonLd'
+import { Faq } from '@/components/shared/Faq'
+import { AnswerCapsule, PhotoRow } from '@/components/seo/blocks'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -17,7 +19,7 @@ export const generateStaticParams = () => posts.map((p) => ({ slug: p.slug }))
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getPost((await params).slug)
   if (!post) return {}
-  const cover = getAlbum(post.album)?.cover
+  const cover = postPhoto(post)
   return {
     title: { absolute: `${post.title} | ${site.name}` },
     description: post.description,
@@ -36,7 +38,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function PostPage({ params }: Props) {
   const post = getPost((await params).slug)
   if (!post) notFound()
-  const cover = getAlbum(post.album)?.cover
+  const cover = postPhoto(post)
+  const row = pickPhotos(`journal/${post.slug}/row`, 4, { orientation: 'portrait' })
   const more = posts.filter((p) => p.slug !== post.slug).slice(0, 3)
 
   return (
@@ -55,6 +58,7 @@ export default async function PostPage({ params }: Props) {
             publisher: { '@id': `${site.url}/#studio` },
             mainEntityOfPage: `${site.url}/journal/${post.slug}`,
           },
+          ...(post.faqs?.length ? [faqSchema(post.faqs)] : []),
           breadcrumbs(site.url, [
             ['Home', '/'],
             ['Journal', '/journal'],
@@ -65,6 +69,12 @@ export default async function PostPage({ params }: Props) {
 
       <article>
         <PageHeader eyebrow={post.category} title={post.title} intro={`By ${site.founder} · ${formatDate(post.date)}`} />
+
+        {post.answer && (
+          <div className="answer-capsule pb-14">
+            <AnswerCapsule>{post.answer}</AnswerCapsule>
+          </div>
+        )}
 
         {cover && (
           <div className="shell">
@@ -111,7 +121,17 @@ export default async function PostPage({ params }: Props) {
             })}
           </div>
         </div>
+        {post.faqs && post.faqs.length > 0 && (
+          <div className="shell pb-16">
+            <div className="mx-auto max-w-2xl">
+              <h2 className="mb-6 font-display text-3xl font-light md:text-4xl">Common questions</h2>
+              <Faq items={post.faqs} />
+            </div>
+          </div>
+        )}
       </article>
+
+      <PhotoRow photos={row} />
 
       <section className="shell pb-24 md:pb-32">
         <p className="eyebrow border-t border-ink/15 pt-8 text-accent">Keep reading</p>

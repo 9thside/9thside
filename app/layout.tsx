@@ -42,6 +42,7 @@ export const metadata: Metadata = {
     images: ogImage ? [{ url: ogImage.src, width: ogImage.width, height: ogImage.height }] : undefined,
   },
   twitter: { card: 'summary_large_image', title, description: site.description },
+  verification: site.googleVerification ? { google: site.googleVerification } : undefined,
   robots: { index: true, follow: true, googleBot: { 'max-image-preview': 'large', 'max-snippet': -1 } },
 }
 
