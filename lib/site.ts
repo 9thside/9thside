@@ -8,7 +8,7 @@ export const site = {
   founder: 'Nabeel Rushdi',
   location: 'Toronto & the GTA',
   // Paste the code from Google Search Console's "HTML tag" verification here (just the content value).
-  googleVerification: '',
+  googleVerification: 'QavjgGpTZBNeyLXMkeGtEI_t4P2wwHheam0rX-uqswA',
   // Add your Instagram handle (without @) to show the link across the site.
   instagram: '',
   // Client proofing galleries on Pixieset. Leave empty to hide the link.
