@@ -6,6 +6,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { site } from '@/lib/site'
 import { EASE_EXPO } from '@/lib/motion'
 import { cn } from '@/lib/utils'
+import { rememberLead } from '@/lib/track'
 import type { Photo as PhotoData } from '@/lib/albums'
 import { Photo } from '@/components/shared/Photo'
 import { DatePicker, formatLongDate } from './DatePicker'
@@ -178,6 +179,7 @@ export function EnquiryFlow({ photos, places }: EnquiryFlowProps) {
       })
       if (!res.ok) throw new Error(String(res.status))
       // A page of its own, so the visit can be counted as a completed enquiry.
+      rememberLead({ type: answers.type ?? '', email: answers.email, phone: answers.phone })
       router.push(`/contact/thank-you${firstName(answers) ? `?name=${encodeURIComponent(firstName(answers))}` : ''}`)
     } catch {
       setStatus('failed')
