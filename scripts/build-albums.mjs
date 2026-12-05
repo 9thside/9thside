@@ -93,6 +93,8 @@ async function buildAlbum(slug) {
     order: meta.order ?? 0,
     // What the album shows (e.g. nikkah, mehndi, proposal): used to match photos to pages.
     shows: meta.shows ?? [],
+    // listed: false keeps a folder of loose photographs available to the site without giving it an album page.
+    listed: meta.listed !== false,
     cover,
     hero,
     featured: featured.length ? featured : photos.slice(0, 8),

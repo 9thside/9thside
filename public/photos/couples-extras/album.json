@@ -1,0 +1,11 @@
+{
+  "title": "Couples",
+  "category": "couples",
+  "description": "",
+  "cover": "01.jpg",
+  "hero": "02.jpg",
+  "featured": ["01.jpg", "02.jpg"],
+  "shows": ["couples"],
+  "listed": false,
+  "order": 99
+}

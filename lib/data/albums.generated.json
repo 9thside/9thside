@@ -13,6 +13,7 @@
     "walima",
     "wedding-portraits"
    ],
+   "listed": true,
    "cover": {
     "file": "30.jpg",
     "src": "/photos/m-r/30.jpg",
@@ -358,6 +359,7 @@
     "pre-shoot",
     "reception"
    ],
+   "listed": true,
    "cover": {
     "file": "13.jpg",
     "src": "/photos/t-z/13.jpg",
@@ -636,6 +638,336 @@
    ]
   },
   {
+   "slug": "s-s",
+   "title": "S & S",
+   "category": "wedding",
+   "categoryLabel": "Weddings",
+   "location": "",
+   "description": "Bright window light through white curtains, deep maroon and gold against navy, then warm low sun on a wooden bridge.",
+   "order": 2.5,
+   "shows": [
+    "wedding-portraits",
+    "couples"
+   ],
+   "listed": true,
+   "cover": {
+    "file": "22.jpg",
+    "src": "/photos/s-s/22.jpg",
+    "width": 2048,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAQCdASoQAAoAA4BaJQBdgB04qQzQKogA/vfwF19vw/u7bC3vCBu7alVsIkzjzn9SPTHjfqsqGvAhX+QySyv8FKR0C8r5Ulkd/iAoU8k4BI/ftRhk0IZDJS+mvGg5cZVs3psAAAA=",
+    "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 22"
+   },
+   "hero": {
+    "file": "23.jpg",
+    "src": "/photos/s-s/23.jpg",
+    "width": 1638,
+    "height": 2048,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQAgCdASoNABAAA4BaJZAC7AYu5v6/YD91bAAA/vZCOYsTiBCAYqd9gpMKrRnBfqL+3TVPT7BSk6u7sxQKZjVE2xN+9A/40RTmwoZnk0uQauuAfBbFTR29+yJnkaPrW5W7YmWzUNnviqEhBz5kfTLFM8xmwAAA",
+    "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 23"
+   },
+   "featured": [
+    {
+     "file": "03.jpg",
+     "src": "/photos/s-s/03.jpg",
+     "width": 1463,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoLABAAA4BaJQAB8mWtVpJ30R5GAAD+sjPuxD4iG7cBZc38GbB0E2+vbTx1J5iLdX7xAJeurBzl0KwTAsKILDWXlFEZ6zoJg5fx+4PKiaSVUJz9B7h6EAaSH74BLfwdEAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 3"
+    },
+    {
+     "file": "07.jpg",
+     "src": "/photos/s-s/07.jpg",
+     "width": 2048,
+     "height": 1168,
+     "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAkAA4BaJZQAAq86aWyTViAA/vKH22uxzpFItXr+/yJLX2/nD+yKl9dyfAZiyATrHo6CmAG1+Q6+lv/ujVZyeWImsrDP/gqAAA==",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 7"
+    },
+    {
+     "file": "10.jpg",
+     "src": "/photos/s-s/10.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwAgCdASoNABAAA4BaJYwC7AYvhTC9btXiMAD+CtcDaWQyUhFyFq0yh4hOFf7G6pnL3m4KLyyHl29tHYYe1JC4pL0Dq9wyq4YNUys5h7SKgKhFm845SODBvAC5j+ga1UL+jXA2TWJtAasCGqXKUkqAAAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 10"
+    },
+    {
+     "file": "11.jpg",
+     "src": "/photos/s-s/11.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAQCdASoNABAAA4BaJQAAP+O4y9wAAP7STMk2JXlmxvnitJ04UiPh9oXIfNG1ZvUsw6xL9d6l8V+gaztMrTz6lxt30oqUX3JXfmFK8fUJma50zRx47fcZkrfPWJAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 11"
+    },
+    {
+     "file": "17.jpg",
+     "src": "/photos/s-s/17.jpg",
+     "width": 2048,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQAgCdASoQABAAA4BaJagCdAYyepfUIlWYAP7qxE7piq7QadXpo7DBWDwxmgL1w4DwaG+HPHWIm1m5nIikoirX1JVXucpBOEeNkRSCC1PGPUySXi9X7ZGIIcOdXNE3in+NfaxXc6Ue3ny8YclrOUAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 17"
+    },
+    {
+     "file": "22.jpg",
+     "src": "/photos/s-s/22.jpg",
+     "width": 2048,
+     "height": 1280,
+     "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAQCdASoQAAoAA4BaJQBdgB04qQzQKogA/vfwF19vw/u7bC3vCBu7alVsIkzjzn9SPTHjfqsqGvAhX+QySyv8FKR0C8r5Ulkd/iAoU8k4BI/ftRhk0IZDJS+mvGg5cZVs3psAAAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 22"
+    },
+    {
+     "file": "23.jpg",
+     "src": "/photos/s-s/23.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQAgCdASoNABAAA4BaJZAC7AYu5v6/YD91bAAA/vZCOYsTiBCAYqd9gpMKrRnBfqL+3TVPT7BSk6u7sxQKZjVE2xN+9A/40RTmwoZnk0uQauuAfBbFTR29+yJnkaPrW5W7YmWzUNnviqEhBz5kfTLFM8xmwAAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 23"
+    },
+    {
+     "file": "25.jpg",
+     "src": "/photos/s-s/25.jpg",
+     "width": 2048,
+     "height": 1024,
+     "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAwAgCdASoQAAgAA4BaJQBOj+AC+PO8bScsQAD+9ku6K5cC9vvMW+vQYMsKkzcURSuTP6qMVmpiX/rX2MF2AAAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 25"
+    }
+   ],
+   "photos": [
+    {
+     "file": "01.jpg",
+     "src": "/photos/s-s/01.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAQCdASoNABAAA4BaJQBdgMXw2da7IAAA/rHFQDtVXK1ji8Hijxh8pKF8X3yO93JmFMWVybeyJDtd3QJwBhe92buUGNpFTh4WHQoxvzab3DMQtwXaqEiDJLyW5rQi4EWQUYAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 1"
+    },
+    {
+     "file": "02.jpg",
+     "src": "/photos/s-s/02.jpg",
+     "width": 2048,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABQAgCdASoQABAAA4BaJYgCdAYv1GDhjL9atgAA/u1mlayWhb4PYgfUXBwMNiXtdZ+XzqCpyFcmBTwwh4GyMXJdokCYdgkVsFNpJOKtPCj71hdaFVQ7UO2QM2edKY9oiKH8Enf8hFRmvIhi64JXzLpwAAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 2"
+    },
+    {
+     "file": "03.jpg",
+     "src": "/photos/s-s/03.jpg",
+     "width": 1463,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwAgCdASoLABAAA4BaJQAB8mWtVpJ30R5GAAD+sjPuxD4iG7cBZc38GbB0E2+vbTx1J5iLdX7xAJeurBzl0KwTAsKILDWXlFEZ6zoJg5fx+4PKiaSVUJz9B7h6EAaSH74BLfwdEAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 3"
+    },
+    {
+     "file": "04.jpg",
+     "src": "/photos/s-s/04.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoNABAAA4BaJQBdgCBS4wuISXGAAP7EZ0RoGNbl7lpoARNMXm1Qr21t87F1sIdTT6BVEoOdpCLAW8Z5ZBoVHOTIX0Eu9/P0bVG4MGrqdlFCivPTpTPOoyj1vAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 4"
+    },
+    {
+     "file": "05.jpg",
+     "src": "/photos/s-s/05.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQAgCdASoNABAAA4BaJQAB8cmrQCJlH/QAAP7YU40PZ9jQYVtz6I2Ih5tOdgwvKP1O05Ytr+WXEetRRwNl3N0xNEIVum0YRosLl+9Km/iJwyFjLWEbMcOXDrD8B64Z5riR/WMEj+o4rq4aBNr44AAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 5"
+    },
+    {
+     "file": "06.jpg",
+     "src": "/photos/s-s/06.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoNABAAA4BaJZAC7ADwV/uJUPGAAP6cKMV+abN5amRkXeyJbe7L/ujj67B+MuXA8fko7/CkVQk2sr/JsSaOXeg8QPh1l9fMHtWSEWyT/9a3UAAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 6"
+    },
+    {
+     "file": "07.jpg",
+     "src": "/photos/s-s/07.jpg",
+     "width": 2048,
+     "height": 1168,
+     "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAkAA4BaJZQAAq86aWyTViAA/vKH22uxzpFItXr+/yJLX2/nD+yKl9dyfAZiyATrHo6CmAG1+Q6+lv/ujVZyeWImsrDP/gqAAA==",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 7"
+    },
+    {
+     "file": "08.jpg",
+     "src": "/photos/s-s/08.jpg",
+     "width": 2080,
+     "height": 2600,
+     "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADQAQCdASoNABAAA4BaJQAAWLG8vNAAAAD+9N/aricn/Uy8674PEzXh35/vOm9GIKGPsv5nKzjnbEJhaVa4rtMDtT29Uv4INU4H4YTdVo8SgLuVI7EVKboYPbepZqsT7aTdmK1Nj64LIaAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 8"
+    },
+    {
+     "file": "09.jpg",
+     "src": "/photos/s-s/09.jpg",
+     "width": 1857,
+     "height": 2600,
+     "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACQAgCdASoLABAAA4BaJYwCdH8AgnSbLaf1xYFQQAD+9QUBSbI8lP35p8h1jnxI6+WjxG87xNN0tdPaGm5C55ZDiOY1eqvJzByFNmV1PlyO5tlsNTds9/bHphbgiV4HGrHLLIyo7KZVKm45JAHu3GAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 9"
+    },
+    {
+     "file": "10.jpg",
+     "src": "/photos/s-s/10.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwAgCdASoNABAAA4BaJYwC7AYvhTC9btXiMAD+CtcDaWQyUhFyFq0yh4hOFf7G6pnL3m4KLyyHl29tHYYe1JC4pL0Dq9wyq4YNUys5h7SKgKhFm845SODBvAC5j+ga1UL+jXA2TWJtAasCGqXKUkqAAAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 10"
+    },
+    {
+     "file": "11.jpg",
+     "src": "/photos/s-s/11.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACwAQCdASoNABAAA4BaJQAAP+O4y9wAAP7STMk2JXlmxvnitJ04UiPh9oXIfNG1ZvUsw6xL9d6l8V+gaztMrTz6lxt30oqUX3JXfmFK8fUJma50zRx47fcZkrfPWJAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 11"
+    },
+    {
+     "file": "12.jpg",
+     "src": "/photos/s-s/12.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoNABAAA4BaJQAB8e4FTPD2MmgA/vIDsOYMX96LJzx3iCU+diIlOdLkJ+RbBhDCm7T004fKIyi0afPbGiKdvwBk0FWh0AXivrs+MpnBQ3+nCrPSm/CFXgAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 12"
+    },
+    {
+     "file": "13.jpg",
+     "src": "/photos/s-s/13.jpg",
+     "width": 2048,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwAgCdASoQABAAA4BaJQAB8h4tdxj/OuZAAAD+9wyeHhN/4ZvcIfN9is3YlBT4NzU5KcLPj3IM58gUu1oTKKguhQ/kvNg4cwd7+FlcdjBC/x3u1R/d163cIqrrcQ2BjEkvAAAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 13"
+    },
+    {
+     "file": "14.jpg",
+     "src": "/photos/s-s/14.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoNABAAA4BaJZACdH8ADmuhqtP4AP7ogE0AwLxmxvRA2nESFPKRzv3vw7bXBUJJq7TFRwbFzKqeByeV4HJh4O++ph2P/M8GZIttWTssl804ZY+39AKVPsRv4uzhWAAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 14"
+    },
+    {
+     "file": "15.jpg",
+     "src": "/photos/s-s/15.jpg",
+     "width": 2048,
+     "height": 1024,
+     "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAgAA4BaJQBOj+ACKncbOcAA/q+uAaH+iEZBXxW4cD6Fo67D4PyhanmRNEJu/Jy+Wb3hdO43nbrUAmnp4Zde2rOAAA==",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 15"
+    },
+    {
+     "file": "16.jpg",
+     "src": "/photos/s-s/16.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoNABAAA4BaJYgC7AEClpTGqnUAAP7E/vQuK3wi3ECBbDMJxhNAQt8NpO2IuPNKPuNK2vIVmCt2ZIlGZmNYudZJ86jyKQRQgk1N4keHYo/O9JVC9g+OYWDO/gAAAA==",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 16"
+    },
+    {
+     "file": "17.jpg",
+     "src": "/photos/s-s/17.jpg",
+     "width": 2048,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQAgCdASoQABAAA4BaJagCdAYyepfUIlWYAP7qxE7piq7QadXpo7DBWDwxmgL1w4DwaG+HPHWIm1m5nIikoirX1JVXucpBOEeNkRSCC1PGPUySXi9X7ZGIIcOdXNE3in+NfaxXc6Ue3ny8YclrOUAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 17"
+    },
+    {
+     "file": "18.jpg",
+     "src": "/photos/s-s/18.jpg",
+     "width": 2048,
+     "height": 1242,
+     "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAoAA4BaJbACdAEXU6RdyOQA/ufuGTQOGzgn+uZTTgkxx5Lr/CVQVfhnYQ61i9041ijTvec3wNyYL0CtMiQ97TlNwF0jsoN8EMEGkX8tfHRdn88GsAAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 18"
+    },
+    {
+     "file": "19.jpg",
+     "src": "/photos/s-s/19.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADQAQCdASoNABAAA4BaJZAAAl24J/aAgAD+9hKy+8J9macxAzmfp1DVDsYLM9y/iFOhS5lCvdNAzp5hH3Wwn+JveKk44+Gj78NFW7TLxqX+GLz19OKPme9k6xct0AAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 19"
+    },
+    {
+     "file": "20.jpg",
+     "src": "/photos/s-s/20.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwAgCdASoNABAAA4BaJQBdgMXw4T/BE00uGDlYAP72EXGURb2dPbMINe2NbFj4GfnjWNHpMNIreNNzTPiAHWGtTguroNwxyQ3HbNB8U8kD9kJcPyhvxA7f1gVE77mDEz+MDb6CP6Q68cAQAAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 20"
+    },
+    {
+     "file": "21.jpg",
+     "src": "/photos/s-s/21.jpg",
+     "width": 2048,
+     "height": 1107,
+     "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAkAA4BaJZQCsAD5M+Er4wAA/vTxkHMmLFF9KwMHRbvZK9m3TjmlMda76NKhCxoZYgsji61/dckd3OzG5gb1ifNWMds3bmUQr+QA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 21"
+    },
+    {
+     "file": "22.jpg",
+     "src": "/photos/s-s/22.jpg",
+     "width": 2048,
+     "height": 1280,
+     "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAQCdASoQAAoAA4BaJQBdgB04qQzQKogA/vfwF19vw/u7bC3vCBu7alVsIkzjzn9SPTHjfqsqGvAhX+QySyv8FKR0C8r5Ulkd/iAoU8k4BI/ftRhk0IZDJS+mvGg5cZVs3psAAAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 22"
+    },
+    {
+     "file": "23.jpg",
+     "src": "/photos/s-s/23.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQAgCdASoNABAAA4BaJZAC7AYu5v6/YD91bAAA/vZCOYsTiBCAYqd9gpMKrRnBfqL+3TVPT7BSk6u7sxQKZjVE2xN+9A/40RTmwoZnk0uQauuAfBbFTR29+yJnkaPrW5W7YmWzUNnviqEhBz5kfTLFM8xmwAAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 23"
+    },
+    {
+     "file": "24.jpg",
+     "src": "/photos/s-s/24.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABwAgCdASoNABAAA4BaJZACxC8AgrzACL8dqpNQAP74sxyku02fQ3sVJ6MPPzPDFX71pl5rSJdSuSgtK1C68/d68IBnnGZ2VU0zQmwrBNX+awqsPFHZ5FcW6bTX6wv78aBMy660MAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 24"
+    },
+    {
+     "file": "25.jpg",
+     "src": "/photos/s-s/25.jpg",
+     "width": 2048,
+     "height": 1024,
+     "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAwAgCdASoQAAgAA4BaJQBOj+AC+PO8bScsQAD+9ku6K5cC9vvMW+vQYMsKkzcURSuTP6qMVmpiX/rX2MF2AAAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 25"
+    },
+    {
+     "file": "26.jpg",
+     "src": "/photos/s-s/26.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoNABAAA4BaJZQAAuY0XtoUugAA/vfpE9d5P10YuNLNuZSP+Vq3URV+NtKCl6pH69Ycnzdhv/XoBaH0WvSrlkJoCIJycusAAAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 26"
+    },
+    {
+     "file": "27.jpg",
+     "src": "/photos/s-s/27.jpg",
+     "width": 1638,
+     "height": 2048,
+     "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQAgCdASoNABAAA4BaJaACdAYuHQysvaaZyAAA/vHnXnnOB3niwvoJ46e4+4dxhVCYJUhVLpkhEqrilJMfC+6F0uNQjyZh9AXhtOPADbliqgL0qQMRz/lmvWOw+zEpuOxt9WzlY7X5iHq9sjr86+xy5hcTZAAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 27"
+    },
+    {
+     "file": "28.jpg",
+     "src": "/photos/s-s/28.jpg",
+     "width": 2048,
+     "height": 1024,
+     "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAgAA4BaJZgCdAChntORgAD+6ihBDfMxAWsRahF6+TZk9Nq445Hxs/089DmXym1ncU5kfWEx3ma6zuze1Mpp7xQzpwNdi10JMrk21yIHIAAA",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 28"
+    },
+    {
+     "file": "29.jpg",
+     "src": "/photos/s-s/29.jpg",
+     "width": 2048,
+     "height": 1544,
+     "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoQAAwAA4BaJaACdACz0jSCgD3AAP7SbHxPkcL8ZXGf5MXMcMBjmfOxZT0/TXZwXOV51RQuPdNs7B6HbJ4017PX1YSLTVE6nlIMnnAFT41lMxNlx9KnviZccOEqIqRIeAA=",
+     "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 29"
+    }
+   ]
+  },
+  {
    "slug": "h-a",
    "title": "H & A",
    "category": "couples",
@@ -647,6 +979,7 @@
     "proposal",
     "couples"
    ],
+   "listed": true,
    "cover": {
     "file": "17.jpg",
     "src": "/photos/h-a/17.jpg",
@@ -961,6 +1294,7 @@
     "nikkah",
     "walima"
    ],
+   "listed": true,
    "cover": {
     "file": "15.jpg",
     "src": "/photos/o-h/15.jpg",
@@ -1282,6 +1616,7 @@
     "hindu-ceremony",
     "pre-shoot"
    ],
+   "listed": true,
    "cover": {
     "file": "25.jpg",
     "src": "/photos/s-d/25.jpg",
@@ -1578,6 +1913,7 @@
    "shows": [
     "wedding-portraits"
    ],
+   "listed": true,
    "cover": {
     "file": "09.jpg",
     "src": "/photos/n-h/09.jpg",
@@ -1842,6 +2178,7 @@
    "shows": [
     "mehndi"
    ],
+   "listed": true,
    "cover": {
     "file": "19.jpg",
     "src": "/photos/s/19.jpg",
@@ -2098,6 +2435,7 @@
    "shows": [
     "proposal"
    ],
+   "listed": true,
    "cover": {
     "file": "04.jpg",
     "src": "/photos/m-v/04.jpg",
@@ -2315,6 +2653,7 @@
     "nikkah",
     "pre-shoot"
    ],
+   "listed": true,
    "cover": {
     "file": "11.jpg",
     "src": "/photos/h-z/11.jpg",
@@ -2524,6 +2863,7 @@
     "mehndi",
     "wedding-portraits"
    ],
+   "listed": true,
    "cover": {
     "file": "14.jpg",
     "src": "/photos/h-f/14.jpg",
@@ -2821,6 +3161,7 @@
     "nikkah",
     "wedding-portraits"
    ],
+   "listed": true,
    "cover": {
     "file": "01.jpg",
     "src": "/photos/y-s/01.jpg",
@@ -3070,6 +3411,7 @@
     "nikkah",
     "walima"
    ],
+   "listed": true,
    "cover": {
     "file": "07.jpg",
     "src": "/photos/s-u/07.jpg",
@@ -3310,6 +3652,7 @@
    "shows": [
     "family"
    ],
+   "listed": true,
    "cover": {
     "file": "17.jpg",
     "src": "/photos/the-a-family/17.jpg",
@@ -3551,6 +3894,7 @@
     "haldi",
     "mehndi"
    ],
+   "listed": true,
    "cover": {
     "file": "12.jpg",
     "src": "/photos/a-e/12.jpg",
@@ -3839,6 +4183,7 @@
    "shows": [
     "nikkah"
    ],
+   "listed": true,
    "cover": {
     "file": "06.jpg",
     "src": "/photos/m-a/06.jpg",
@@ -4063,6 +4408,7 @@
    "shows": [
     "nikkah"
    ],
+   "listed": true,
    "cover": {
     "file": "12.jpg",
     "src": "/photos/j-w/12.jpg",
@@ -4247,6 +4593,7 @@
    "shows": [
     "nikkah"
    ],
+   "listed": true,
    "cover": {
     "file": "07.jpg",
     "src": "/photos/a-s/07.jpg",
@@ -4403,6 +4750,71 @@
      "alt": "Wedding photography in Toronto by 9thside — A & S, photograph 11"
     }
    ]
+  },
+  {
+   "slug": "couples-extras",
+   "title": "Couples",
+   "category": "couples",
+   "categoryLabel": "Couples & Engagements",
+   "location": "",
+   "description": "",
+   "order": 99,
+   "shows": [
+    "couples"
+   ],
+   "listed": false,
+   "cover": {
+    "file": "01.jpg",
+    "src": "/photos/couples-extras/01.jpg",
+    "width": 2000,
+    "height": 1333,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJZQCdAELzmjMs4AA/ubyLLBprNkBfDpMXV3KLknpdT8ssbiEndY85jmVYPP2LuqhroWZkxA8hxt+DwVahj2Uk4yVX+iOyBkCItYiwAA=",
+    "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 1"
+   },
+   "hero": {
+    "file": "02.jpg",
+    "src": "/photos/couples-extras/02.jpg",
+    "width": 1600,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoNABAAA4BaJYwC7AECpqrhLcopzHAA/vOCuQTX9FM/obYc0YbX7o83c9Kg6Tyt2lLQl+DtYKUuX0CUltu3POjj/F8bXq8iYEQ7x0LE0QW5nNK5V5RERw+z+aiWGgAA",
+    "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 2"
+   },
+   "featured": [
+    {
+     "file": "01.jpg",
+     "src": "/photos/couples-extras/01.jpg",
+     "width": 2000,
+     "height": 1333,
+     "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJZQCdAELzmjMs4AA/ubyLLBprNkBfDpMXV3KLknpdT8ssbiEndY85jmVYPP2LuqhroWZkxA8hxt+DwVahj2Uk4yVX+iOyBkCItYiwAA=",
+     "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 1"
+    },
+    {
+     "file": "02.jpg",
+     "src": "/photos/couples-extras/02.jpg",
+     "width": 1600,
+     "height": 2000,
+     "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoNABAAA4BaJYwC7AECpqrhLcopzHAA/vOCuQTX9FM/obYc0YbX7o83c9Kg6Tyt2lLQl+DtYKUuX0CUltu3POjj/F8bXq8iYEQ7x0LE0QW5nNK5V5RERw+z+aiWGgAA",
+     "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 2"
+    }
+   ],
+   "photos": [
+    {
+     "file": "01.jpg",
+     "src": "/photos/couples-extras/01.jpg",
+     "width": 2000,
+     "height": 1333,
+     "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJZQCdAELzmjMs4AA/ubyLLBprNkBfDpMXV3KLknpdT8ssbiEndY85jmVYPP2LuqhroWZkxA8hxt+DwVahj2Uk4yVX+iOyBkCItYiwAA=",
+     "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 1"
+    },
+    {
+     "file": "02.jpg",
+     "src": "/photos/couples-extras/02.jpg",
+     "width": 1600,
+     "height": 2000,
+     "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoNABAAA4BaJYwC7AECpqrhLcopzHAA/vOCuQTX9FM/obYc0YbX7o83c9Kg6Tyt2lLQl+DtYKUuX0CUltu3POjj/F8bXq8iYEQ7x0LE0QW5nNK5V5RERw+z+aiWGgAA",
+     "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 2"
+    }
+   ]
   }
  ],
  "highlights": {
@@ -4416,6 +4828,36 @@
     "alt": "Wedding photography in Toronto by 9thside — T & Z, photograph 22",
     "album": "t-z",
     "albumTitle": "T & Z"
+   },
+   {
+    "file": "05.jpg",
+    "src": "/photos/s-s/05.jpg",
+    "width": 1638,
+    "height": 2048,
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQAgCdASoNABAAA4BaJQAB8cmrQCJlH/QAAP7YU40PZ9jQYVtz6I2Ih5tOdgwvKP1O05Ytr+WXEetRRwNl3N0xNEIVum0YRosLl+9Km/iJwyFjLWEbMcOXDrD8B64Z5riR/WMEj+o4rq4aBNr44AAA",
+    "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 5",
+    "album": "s-s",
+    "albumTitle": "S & S"
+   },
+   {
+    "file": "23.jpg",
+    "src": "/photos/s-s/23.jpg",
+    "width": 1638,
+    "height": 2048,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQAgCdASoNABAAA4BaJZAC7AYu5v6/YD91bAAA/vZCOYsTiBCAYqd9gpMKrRnBfqL+3TVPT7BSk6u7sxQKZjVE2xN+9A/40RTmwoZnk0uQauuAfBbFTR29+yJnkaPrW5W7YmWzUNnviqEhBz5kfTLFM8xmwAAA",
+    "alt": "Wedding photography in Toronto by 9thside — S & S, photograph 23",
+    "album": "s-s",
+    "albumTitle": "S & S"
+   },
+   {
+    "file": "02.jpg",
+    "src": "/photos/couples-extras/02.jpg",
+    "width": 1600,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoNABAAA4BaJYwC7AECpqrhLcopzHAA/vOCuQTX9FM/obYc0YbX7o83c9Kg6Tyt2lLQl+DtYKUuX0CUltu3POjj/F8bXq8iYEQ7x0LE0QW5nNK5V5RERw+z+aiWGgAA",
+    "alt": "Engagement and couples photography in Toronto by 9thside — Couples, photograph 2",
+    "album": "couples-extras",
+    "albumTitle": "Couples"
    },
    {
     "file": "20.jpg",

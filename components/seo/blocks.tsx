@@ -37,7 +37,7 @@ export function PhotoRow({ photos, caption }: { photos: HighlightPhoto[]; captio
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-5">
         {photos.map((photo, i) => (
           <Reveal key={photo.src} delay={i * 0.06} className={i % 2 === 1 ? 'md:mt-12' : ''}>
-            <Link href={`/portfolio/${photo.album}`} className="group relative block aspect-[4/5] overflow-hidden bg-paper-deep">
+            <Link href={photo.album ? `/portfolio/${photo.album}` : '/portfolio'} className="group relative block aspect-[4/5] overflow-hidden bg-paper-deep">
               <Photo
                 photo={photo}
                 fill

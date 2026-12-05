@@ -1,4 +1,4 @@
-import { albums, type HighlightPhoto } from './albums'
+import { allAlbums, type HighlightPhoto } from './albums'
 
 interface PickOptions {
   /** Album categories to draw from. */
@@ -12,8 +12,15 @@ interface PickOptions {
 
 type PoolPhoto = HighlightPhoto & { category: string; shows: string[] }
 
-const pool: PoolPhoto[] = albums.flatMap((a) =>
-  a.photos.map((p) => ({ ...p, album: a.slug, albumTitle: a.title, category: a.category, shows: a.shows ?? [] }))
+// Loose photographs (no album page) carry an empty album so nothing links to a page that does not exist.
+const pool: PoolPhoto[] = allAlbums.flatMap((a) =>
+  a.photos.map((p) => ({
+    ...p,
+    album: a.listed === false ? '' : a.slug,
+    albumTitle: a.title,
+    category: a.category,
+    shows: a.shows ?? [],
+  }))
 )
 
 function hash(text: string) {
