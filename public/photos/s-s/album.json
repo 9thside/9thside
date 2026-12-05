@@ -1,0 +1,22 @@
+{
+  "title": "S & S",
+  "category": "wedding",
+  "description": "Bright window light through white curtains, deep maroon and gold against navy, then warm low sun on a wooden bridge.",
+  "cover": "22.jpg",
+  "hero": "23.jpg",
+  "featured": [
+    "03.jpg",
+    "07.jpg",
+    "10.jpg",
+    "11.jpg",
+    "17.jpg",
+    "22.jpg",
+    "23.jpg",
+    "25.jpg"
+  ],
+  "order": 2.5,
+  "shows": [
+    "wedding-portraits",
+    "couples"
+  ]
+}
