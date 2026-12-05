@@ -124,3 +124,8 @@ If sending fails, the visitor is shown the email address and phone number, and
 a button that opens a pre-filled email with their answers.
 
 To change the questions, edit the `STEPS` list at the top of that file.
+
+After a successful send the visitor lands on `/contact/thank-you`, a page of
+its own so advertising and analytics tools can count completed enquiries. It is
+hidden from search results. Location suggestions come from the list in
+`app/contact/page.tsx`; the calendar is `components/contact/DatePicker.tsx`.

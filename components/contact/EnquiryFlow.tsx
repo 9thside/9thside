@@ -1,11 +1,15 @@
 'use client'
 
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useSearchParams } from 'next/navigation'
+import { useRouter, useSearchParams } from 'next/navigation'
 import { AnimatePresence, motion } from 'framer-motion'
 import { site } from '@/lib/site'
 import { EASE_EXPO } from '@/lib/motion'
 import { cn } from '@/lib/utils'
+import type { Photo as PhotoData } from '@/lib/albums'
+import { Photo } from '@/components/shared/Photo'
+import { DatePicker, formatLongDate } from './DatePicker'
+import { LocationInput } from './LocationInput'
 
 type Answers = Record<string, string>
 
@@ -13,7 +17,9 @@ interface Step {
   id: string
   question: (a: Answers) => string
   hint?: string
-  kind: 'choice' | 'multi' | 'text' | 'longtext' | 'date' | 'contact'
+  kind: 'choice' | 'multi' | 'text' | 'longtext' | 'date' | 'place' | 'contact'
+  /** A short reassurance shown beside the question. Only say things that are true. */
+  note: string
   options?: string[]
   placeholder?: string
   optional?: boolean
@@ -27,17 +33,21 @@ const firstName = (a: Answers) => (a.name ? a.name.trim().split(/[\s&,]+/)[0] : 
 
 // The questions, in order. Edit this list to change the flow.
 const STEPS: Step[] = [
-  { id: 'type', kind: 'choice', question: () => 'What are you planning?', options: TYPES },
+  {
+    id: 'type',
+    note: 'Photographing weddings, couples and families across the Greater Toronto Area since 2016.', kind: 'choice', question: () => 'What are you planning?', options: TYPES },
   {
     id: 'date',
+    note: 'I take one wedding per day, so your date is yours alone.',
     kind: 'date',
     question: (a) => (isWedding(a) ? 'When is the wedding?' : 'When is it?'),
-    hint: 'An approximate date is fine.',
+    hint: 'An approximate date is fine. Skip this if you have not chosen one.',
     optional: true,
   },
   {
     id: 'location',
-    kind: 'text',
+    note: 'Based in Toronto and working across the GTA, with travel further on request.',
+    kind: 'place',
     question: () => 'Where will it be?',
     hint: 'A venue, a city, or just an idea.',
     placeholder: 'Venue or city',
@@ -45,6 +55,7 @@ const STEPS: Step[] = [
   },
   {
     id: 'coverage',
+    note: 'Nikkahs, mehndis, walimas and multi-day weddings, photographed as one story.',
     kind: 'multi',
     question: () => 'What would you like covered?',
     hint: 'Choose as many as apply.',
@@ -54,15 +65,18 @@ const STEPS: Step[] = [
   },
   {
     id: 'message',
+    note: 'Every enquiry is read and answered by me personally.',
     kind: 'longtext',
     question: () => 'Tell me a little about it.',
     hint: 'What matters most to you, and the kind of photographs you love.',
     placeholder: 'Anything you would like me to know',
     optional: true,
   },
-  { id: 'name', kind: 'text', question: () => 'And your name?', placeholder: 'Your name, or both of yours' },
+  { id: 'name',
+    note: 'Your photographs arrive in a private online gallery to keep and share.', kind: 'text', question: () => 'And your name?', placeholder: 'Your name, or both of yours' },
   {
     id: 'contact',
+    note: 'No mailing lists. Your details are only used to reply to you.',
     kind: 'contact',
     question: (a) => `Lovely${firstName(a) ? `, ${firstName(a)}` : ''}. Where can I reach you?`,
     hint: 'I reply personally, usually within a day or two.',
@@ -75,14 +89,22 @@ const input =
   'w-full border-0 border-b border-ink/25 bg-transparent px-0 py-3 font-display text-2xl font-light text-ink outline-none transition-colors placeholder:text-ink/25 focus:border-ink focus-visible:outline-none md:text-3xl'
 const option = 'border px-5 py-4 text-left font-display text-xl font-light transition-colors duration-300'
 
-export function EnquiryFlow() {
+interface EnquiryFlowProps {
+  /** Tall photographs shown beside the questions, one per step. */
+  photos: PhotoData[]
+  /** Places suggested as the visitor types a location. */
+  places: string[]
+}
+
+export function EnquiryFlow({ photos, places }: EnquiryFlowProps) {
+  const router = useRouter()
   const requested = useSearchParams().get('type') ?? ''
   const preset = requested
     ? TYPES.find((t) => t.toLowerCase().startsWith(requested.toLowerCase().replace(/s$/, '')))
     : undefined
   const [answers, setAnswers] = useState<Answers>(preset ? { type: preset } : {})
   const [index, setIndex] = useState(preset ? 1 : 0)
-  const [status, setStatus] = useState<'asking' | 'sending' | 'sent' | 'failed'>('asking')
+  const [status, setStatus] = useState<'asking' | 'sending' | 'failed'>('asking')
   const [error, setError] = useState('')
   const field = useRef<HTMLInputElement & HTMLTextAreaElement>(null)
 
@@ -126,7 +148,7 @@ export function EnquiryFlow() {
       ['Email', answers.email],
       ['Phone', answers.phone],
       ['Planning', answers.type],
-      ['Date', answers.date],
+      ['Date', answers.date ? formatLongDate(answers.date) : ''],
       ['Location', answers.location],
       ['Coverage', answers.coverage],
       ['Details', answers.message],
@@ -137,7 +159,7 @@ export function EnquiryFlow() {
   async function send() {
     setError('')
     // A hidden field real visitors never see; if it is filled in, it is a bot.
-    if (answers.website) return setStatus('sent')
+    if (answers.website) return router.push('/contact/thank-you')
     setStatus('sending')
     try {
       const body: Record<string, string> = {
@@ -155,7 +177,8 @@ export function EnquiryFlow() {
         signal: AbortSignal.timeout(SEND_TIMEOUT_MS),
       })
       if (!res.ok) throw new Error(String(res.status))
-      setStatus('sent')
+      // A page of its own, so the visit can be counted as a completed enquiry.
+      router.push(`/contact/thank-you${firstName(answers) ? `?name=${encodeURIComponent(firstName(answers))}` : ''}`)
     } catch {
       setStatus('failed')
     }
@@ -168,56 +191,40 @@ export function EnquiryFlow() {
         .join('\n')
     )}`
 
-  if (status === 'sent' || status === 'failed') {
-    const sent = status === 'sent'
+  if (status === 'failed') {
     return (
       <div className="mx-auto max-w-2xl py-10 text-center" role="status">
-        <p className="eyebrow text-accent">{sent ? 'Received' : 'One more step'}</p>
+        <p className="eyebrow text-accent">One more step</p>
         <h2 className="display mt-6 text-[clamp(2.25rem,5vw,4rem)]">
-          {sent ? (
-            <>
-              Thank you{firstName(answers) ? `, ${firstName(answers)}` : ''}. <em>I&rsquo;ll be in touch.</em>
-            </>
-          ) : (
-            <>
-              That didn&rsquo;t <em>send.</em>
-            </>
-          )}
+          That didn&rsquo;t <em>send.</em>
         </h2>
-        {sent ? (
-          <p className="prose-body mx-auto mt-6 max-w-sm text-ink/60">
-            Your enquiry is on its way to me. You will hear back personally, usually within a day or two.
-          </p>
-        ) : (
-          <>
-            <p className="prose-body mx-auto mt-6 max-w-sm text-ink/60">
-              Something went wrong on the way. Your answers are not lost — send them by email, or call or text me
-              directly.
-            </p>
-            <div className="mt-8 flex flex-col items-center gap-5">
-              <a href={mailto()} className="btn-dark">
-                Send by email
-              </a>
-              <a href={`tel:${site.phoneHref}`} className="text-sm text-ink/60 hover:text-ink">
-                {site.phone}
-              </a>
-            </div>
-          </>
-        )}
+        <p className="prose-body mx-auto mt-6 max-w-sm text-ink/60">
+          Something went wrong on the way. Your answers are not lost: send them by email, or call or text me directly.
+        </p>
+        <div className="mt-8 flex flex-col items-center gap-5">
+          <a href={mailto()} className="btn-dark">
+            Send by email
+          </a>
+          <a href={`tel:${site.phoneHref}`} className="text-sm text-ink/60 hover:text-ink">
+            {site.phone}
+          </a>
+        </div>
       </div>
     )
   }
 
   const chosen = value ? value.split('; ') : []
+  const panel = photos.length ? photos[Math.min(index, steps.length - 1) % photos.length] : undefined
 
   return (
+    <div className="grid gap-12 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-20">
     <form
       noValidate
       onSubmit={(e) => {
         e.preventDefault()
         next()
       }}
-      className="mx-auto flex min-h-[27rem] max-w-2xl flex-col"
+      className="flex min-h-[27rem] w-full max-w-2xl flex-col lg:py-6"
     >
       {/* Progress */}
       <div className="flex items-center gap-4">
@@ -245,6 +252,8 @@ export function EnquiryFlow() {
             {step.question(answers)}
           </label>
           {step.hint && <p className="prose-body mt-3 text-ink/55">{step.hint}</p>}
+          {/* On phones the photograph is hidden, so the reassurance sits with the question. */}
+          <p className="mt-3 border-l border-accent pl-3 text-sm leading-relaxed text-ink/55 lg:hidden">{step.note}</p>
 
           <div className="mt-8">
             {step.kind === 'choice' && (
@@ -291,11 +300,25 @@ export function EnquiryFlow() {
               </div>
             )}
 
-            {(step.kind === 'text' || step.kind === 'date') && (
+            {step.kind === 'date' && <DatePicker value={value} onChange={(v) => set(step.id, v)} />}
+
+            {step.kind === 'place' && (
+              <LocationInput
+                id={`q-${step.id}`}
+                ref={field}
+                value={value}
+                onChange={(v) => set(step.id, v)}
+                suggestions={places}
+                placeholder={step.placeholder}
+                className={input}
+              />
+            )}
+
+            {step.kind === 'text' && (
               <input
                 id={`q-${step.id}`}
                 ref={field}
-                type={step.kind === 'date' ? 'date' : 'text'}
+                type="text"
                 value={value}
                 onChange={(e) => set(step.id, e.target.value)}
                 placeholder={step.placeholder}
@@ -384,5 +407,42 @@ export function EnquiryFlow() {
         )}
       </div>
     </form>
+
+    {/* Photograph and reassurance beside the question, changing with each step */}
+    {panel && (
+      <aside className="relative hidden lg:block" aria-hidden>
+        <div className="sticky top-28">
+          <div className="relative aspect-[4/5] overflow-hidden bg-paper-deep">
+            <AnimatePresence initial={false}>
+              <motion.div
+                key={panel.src}
+                className="absolute inset-0"
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.9, ease: 'easeInOut' }}
+              >
+                <Photo photo={panel} fill quality={85} sizes="40vw" className="kenburns" />
+              </motion.div>
+            </AnimatePresence>
+            <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-black/0" />
+            <AnimatePresence mode="wait" initial={false}>
+              <motion.p
+                key={step.id}
+                className="statement absolute inset-x-0 bottom-0 p-8 text-[1.45rem] leading-snug text-cream"
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0 }}
+                transition={{ duration: 0.5 }}
+              >
+                {step.note}
+              </motion.p>
+            </AnimatePresence>
+          </div>
+          <p className="eyebrow mt-4 text-ink/40">{site.founder} · {site.name}</p>
+        </div>
+      </aside>
+    )}
+    </div>
   )
 }
