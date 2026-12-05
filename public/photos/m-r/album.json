@@ -15,5 +15,10 @@
     "23.jpg",
     "26.jpg"
   ],
-  "order": 1
+  "order": 1,
+  "shows": [
+    "mehndi",
+    "walima",
+    "wedding-portraits"
+  ]
 }

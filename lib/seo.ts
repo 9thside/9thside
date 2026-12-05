@@ -60,11 +60,65 @@ export function topicGroups() {
   return [...groups].map(([name, items]) => ({ name, items }))
 }
 
-/** Album categories whose photographs suit a topic. */
-export function topicCategories(topic: Topic) {
-  if (topic.kind === 'community' || topic.group.startsWith('Wedding')) return ['wedding']
-  if (topic.group.startsWith('Couples')) return ['couples', 'wedding']
-  return ['portrait', 'couples']
+export interface PhotoPlan {
+  /** Whether to lead the page with a large photograph. */
+  lead: boolean
+  categories?: string[]
+  shows?: string[]
+  strict?: boolean
+  /** Caption shown with the photographs, so nobody is mislabelled. */
+  caption: string
+}
+
+// Pages about a specific ceremony only show albums of that ceremony. Where the portfolio has no
+// matching album, the page shows general work with a caption that says so, and no lead photograph.
+const SHOWS: Record<string, string[]> = {
+  'nikkah-photography': ['nikkah'],
+  'walima-photography': ['walima', 'nikkah'],
+  'muslim-wedding-photography': ['nikkah', 'walima'],
+  'mehndi-photography': ['mehndi', 'haldi'],
+  'haldi-ceremony-photography': ['haldi', 'mehndi'],
+  'dholki-photography': ['mehndi', 'haldi'],
+  'hindu-wedding-photography': ['hindu-ceremony'],
+  'proposal-photography': ['proposal'],
+  'pre-wedding-shoot': ['pre-shoot', 'wedding-portraits'],
+  'save-the-date-photos': ['proposal', 'couples', 'pre-shoot'],
+  'anniversary-photography': ['proposal', 'couples'],
+  'eid-family-portraits': ['nikkah', 'walima'],
+}
+const NO_MATCHING_ALBUM = new Set([
+  'sikh-wedding-photography',
+  'church-wedding-photography',
+  'sri-lankan-wedding-photography',
+  'tamil-wedding-photography',
+  'gujarati-wedding-photography',
+  'afghan-wedding-photography',
+  'arab-wedding-photography',
+  'persian-wedding-photography',
+  'somali-wedding-photography',
+  'nigerian-wedding-photography',
+  'caribbean-wedding-photography',
+  'filipino-wedding-photography',
+  'interfaith-and-fusion-wedding-photography',
+])
+const SOUTH_ASIAN = new Set([
+  'pakistani-wedding-photography',
+  'indian-wedding-photography',
+  'bangladeshi-wedding-photography',
+  'punjabi-wedding-photography',
+  'baraat-photography',
+  'sangeet-photography',
+])
+
+/** Which photographs a topic page may show, and how they are captioned. */
+export function photoPlan(topic: Topic): PhotoPlan {
+  if (NO_MATCHING_ALBUM.has(topic.slug))
+    return { lead: false, categories: ['wedding'], caption: 'Recent weddings from the portfolio, from a range of traditions' }
+  if (SOUTH_ASIAN.has(topic.slug)) return { lead: true, categories: ['wedding'], caption: 'South Asian weddings from the portfolio' }
+  if (SHOWS[topic.slug]) return { lead: true, shows: SHOWS[topic.slug], strict: true, caption: 'From the portfolio' }
+  if (topic.kind === 'community' || topic.group.startsWith('Wedding')) return { lead: true, categories: ['wedding'], caption: 'From the portfolio' }
+  if (topic.group.startsWith('Couples')) return { lead: true, categories: ['couples'], strict: true, caption: 'From the portfolio' }
+  return { lead: true, categories: ['portrait', 'couples'], strict: true, caption: 'From the portfolio' }
 }
 
 /** Date shown as "last updated" on generated pages. Change when the content is revised. */

@@ -1,1275 +1,1275 @@
 [
-  {
-    "slug": "toronto",
-    "name": "Toronto",
-    "region": "City of Toronto",
-    "answer": "Yes. I'm Nabeel Rushdi of 9thside, a wedding and portrait photographer based in Toronto, and I cover the whole city. Good places for photos include High Park, the Toronto Islands, the Distillery District, Riverdale Park East for the skyline, Trillium Park on the waterfront and Allan Gardens when the weather turns.",
-    "intro": "Toronto gives you a lot of different looks inside a short drive. There is the lake and the island ferry, glass towers and old brick, ravines that feel like forest, and neighbourhood streets lined with Victorian houses. I like planning a session around two contrasting spots that sit close together, such as a cobblestone lane and a waterfront park, so the photographs have variety without anyone spending the afternoon in traffic. The city is my home base for work across the GTA.",
-    "locations": [
-      {
-        "name": "High Park",
-        "type": "park",
-        "note": "Mature oaks, Grenadier Pond and winding paths. Cherry trees bloom briefly in spring and draw crowds, so weekday mornings are calmer.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity",
-          "graduation"
-        ]
-      },
-      {
-        "name": "Toronto Islands",
-        "type": "waterfront",
-        "note": "A short ferry ride gives you beaches, boardwalk, willow trees and the full skyline across the harbour. Allow extra time for the crossing.",
-        "goodFor": [
-          "engagement",
-          "wedding",
-          "proposal",
-          "family"
-        ]
-      },
-      {
-        "name": "Distillery District",
-        "type": "historic",
-        "note": "Red brick Victorian industrial buildings and cobblestone lanes that look good in any weather. It is privately managed, so check whether a photography permit is needed.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "proposal"
-        ]
-      },
-      {
-        "name": "Riverdale Park East",
-        "type": "park",
-        "note": "A wide grassy hill facing west toward the downtown towers. The skyline glows at sunset and the slope gives clean, open backgrounds.",
-        "goodFor": [
-          "engagement",
-          "proposal",
-          "family",
-          "graduation"
-        ]
-      },
-      {
-        "name": "Trillium Park",
-        "type": "waterfront",
-        "note": "A newer lakefront park beside Ontario Place with granite boulders, pines and a long open view over the water toward the city.",
-        "goodFor": [
-          "engagement",
-          "proposal",
-          "maternity",
-          "family"
-        ]
-      },
-      {
-        "name": "Allan Gardens",
-        "type": "garden",
-        "note": "A historic glass conservatory filled with palms and tropical plants. Soft, even light and indoor warmth make it useful in the winter months.",
-        "goodFor": [
-          "maternity",
-          "engagement",
-          "family"
-        ]
-      },
-      {
-        "name": "Nathan Phillips Square",
-        "type": "urban",
-        "note": "The curved towers of City Hall, the arches over the pool and the Toronto sign. A natural stop after a civil ceremony.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "graduation"
-        ]
-      },
-      {
-        "name": "Evergreen Brick Works",
-        "type": "urban",
-        "note": "A former brick factory in the Don Valley with weathered kilns, steel beams and ponds, backed by ravine trails and tall trees.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "family"
-        ]
-      }
-    ],
-    "seasons": "Spring starts late and moves fast, with blossom in the parks for a short window. Summer brings full green canopy, long evenings and busy waterfront paths. Autumn is the easiest season to like, when the ravines and High Park turn gold and rust. Winter days are short and often grey, which suits the brick lanes, the conservatory and snowy skyline views.",
-    "light": "For skyline views from the east side, plan the hour before sunset. Downtown streets fall into building shade early, so mid afternoon works better there. On the islands and the waterfront, early morning is quiet and the light over the harbour is gentle.",
-    "nearby": [
-      "north-york",
-      "etobicoke",
-      "scarborough"
-    ],
-    "faqs": [
-      {
-        "q": "Where can we take wedding photos near Toronto City Hall?",
-        "a": "Nathan Phillips Square is right outside, with the arches and the curved towers. Osgoode Hall and the streets around Queen and University are a few minutes on foot. I suggest keeping it walkable after a civil ceremony so the time goes to photographs, not parking."
-      },
-      {
-        "q": "Do we need a permit for photos in Toronto parks?",
-        "a": "It depends on the location and the type of session. Rules differ between city parks, the conservatory, privately managed districts and the islands, and they change. Once we pick a spot, check with the city or the site manager whether a photography permit is needed, and I will plan around the answer."
-      },
-      {
-        "q": "Can we fit two Toronto locations into one engagement session?",
-        "a": "Yes, if they are close together. Pairs such as the Distillery District with the waterfront, or Riverdale Park East with a nearby neighbourhood street, keep travel short. I plan the order around the light so the second location lands closer to sunset."
-      }
+ {
+  "slug": "toronto",
+  "name": "Toronto",
+  "region": "City of Toronto",
+  "answer": "Yes. I'm Nabeel Rushdi of 9thside, a wedding and portrait photographer based in Toronto, and I cover the whole city. Good places for photos include High Park, the Toronto Islands, the Distillery District, Riverdale Park East for the skyline, Trillium Park on the waterfront and Allan Gardens when the weather turns.",
+  "intro": "Toronto gives you a lot of different looks inside a short drive. There is the lake and the island ferry, glass towers and old brick, ravines that feel like forest, and neighbourhood streets lined with Victorian houses. I like planning a session around two contrasting spots that sit close together, such as a cobblestone lane and a waterfront park, so the photographs have variety without anyone spending the afternoon in traffic. The city is my home base for work across the GTA.",
+  "locations": [
+   {
+    "name": "High Park",
+    "type": "park",
+    "note": "Mature oaks, Grenadier Pond and winding paths. Cherry trees bloom briefly in spring and draw crowds, so weekday mornings are calmer.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity",
+     "graduation"
     ]
-  },
-  {
-    "slug": "mississauga",
-    "name": "Mississauga",
-    "region": "Peel Region",
-    "answer": "Mississauga is well within the area I cover. I'm Nabeel Rushdi, the Toronto photographer behind 9thside, and I photograph weddings, couples and families here. Popular photo spots include the Port Credit waterfront, Kariya Park, Rattray Marsh, Jack Darling Memorial Park, Riverwood and the old village streets of Streetsville.",
-    "intro": "Mississauga stretches from Lake Ontario up toward the countryside, and its best backdrops follow the water. Port Credit has a working harbour, a lighthouse and a main street with a village feel. The Credit River cuts a green valley through the middle of the city, and the lakefront parks offer open shoreline with a distant view of the Toronto skyline on a clear day. Add the towers around the city centre and you have nature and modern architecture within a few minutes of each other.",
-    "locations": [
-      {
-        "name": "Port Credit waterfront",
-        "type": "waterfront",
-        "note": "Harbour, lighthouse and boardwalk at the mouth of the Credit River. Boats and warm evening light give it a relaxed lakeside look.",
-        "goodFor": [
-          "engagement",
-          "proposal",
-          "family",
-          "wedding"
-        ]
-      },
-      {
-        "name": "Kariya Park",
-        "type": "garden",
-        "note": "A small Japanese garden near the city centre with a pond, pavilion and cherry trees. Tidy, quiet and at its best in spring and autumn.",
-        "goodFor": [
-          "engagement",
-          "wedding",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Rattray Marsh Conservation Area",
-        "type": "trail",
-        "note": "Raised boardwalks through wetland and forest leading to a pebble beach. Soft filtered light and a wild feel close to the lake.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Jack Darling Memorial Park",
-        "type": "waterfront",
-        "note": "Open lawns, willow trees and a long shoreline with a clear view along the lake. Plenty of room for big family groups.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity",
-          "wedding"
-        ]
-      },
-      {
-        "name": "Riverwood Conservancy",
-        "type": "garden",
-        "note": "Woodland trails, gardens and heritage buildings above the Credit River. Dappled shade in summer and strong colour in October.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity",
-          "wedding"
-        ]
-      },
-      {
-        "name": "Streetsville",
-        "type": "historic",
-        "note": "A historic village main street with brick storefronts and the Credit River close by. Well suited to a relaxed walking session.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "headshot"
-        ]
-      },
-      {
-        "name": "Celebration Square",
-        "type": "urban",
-        "note": "The civic plaza beside City Hall, with its clock tower, fountains and the high-rise towers of the city centre for a modern look.",
-        "goodFor": [
-          "graduation",
-          "headshot",
-          "engagement"
-        ]
-      },
-      {
-        "name": "Erindale Park",
-        "type": "park",
-        "note": "A large river valley park with tall trees, open meadows and paths beside the Credit River. Spacious and forgiving for groups.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "wedding"
-        ]
-      }
-    ],
-    "seasons": "Cherry blossom at Kariya Park is brief and popular in spring. Summer evenings on the lakefront are long and breezy, and the marsh is at its greenest. The Credit River valley is the place to be in October, when maples along the banks turn. In winter the shoreline can freeze into dramatic ice shapes, and the parks are quiet and open.",
-    "light": "The lakefront here faces roughly south and east, so sunrise comes up over the water and the evening sun arrives from inland, low and warm. In the river valley, the trees block low sun early, so start a little sooner than you would on the shore.",
-    "nearby": [
-      "etobicoke",
-      "oakville",
-      "brampton"
-    ],
-    "faqs": [
-      {
-        "q": "Where are the best spots for engagement photos in Mississauga?",
-        "a": "Port Credit is the favourite for a reason, with the harbour, lighthouse and main street all walkable. For something quieter, Rattray Marsh and Riverwood offer forest and boardwalk. Kariya Park suits couples who want a neat garden setting close to the city centre."
-      },
-      {
-        "q": "Can you photograph a wedding at a Mississauga banquet hall and still get outdoor portraits?",
-        "a": "Yes. I plan a portrait window before the reception at a park near your venue, so you are not crossing the city in formal clothes. The Credit River valley and the lakefront parks give us green space close to most parts of Mississauga."
-      },
-      {
-        "q": "Is Port Credit too busy on summer weekends?",
-        "a": "It can be crowded on warm weekend evenings, especially near the lighthouse and the pier. A weekday session, or an early morning start, gives us far more space. If the weekend is the only option, I pick quieter stretches of the shoreline nearby."
-      }
+   },
+   {
+    "name": "Toronto Islands",
+    "type": "waterfront",
+    "note": "A short ferry ride gives you beaches, boardwalk, willow trees and the full skyline across the harbour. Allow extra time for the crossing.",
+    "goodFor": [
+     "engagement",
+     "wedding",
+     "proposal",
+     "family"
     ]
-  },
-  {
-    "slug": "brampton",
-    "name": "Brampton",
-    "region": "Peel Region",
-    "answer": "I cover Brampton for weddings, pre-wedding shoots, family portraits and events. I'm Nabeel Rushdi, and 9thside is my Toronto-based studio. For outdoor photos, look at Gage Park downtown, Chinguacousy Park, Heart Lake Conservation Area, Professor's Lake, Eldorado Park on the Credit River and the trails at Claireville.",
-    "intro": "Brampton calls itself the Flower City, and its parks earn the name. Downtown has a compact historic core with brick buildings and Gage Park at its centre, while the neighbourhoods around it are stitched together by creek valleys, lakes and recreation trails. Many weddings held here are large celebrations spread over several days, so I think about backdrops that are quick to reach from home or the hall, with shade, parking and room for a big family group.",
-    "locations": [
-      {
-        "name": "Gage Park",
-        "type": "park",
-        "note": "The city's oldest park, with a gazebo, flower beds and mature trees beside downtown. In winter the skating trail and lights add atmosphere.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "wedding",
-          "proposal"
-        ]
-      },
-      {
-        "name": "Chinguacousy Park",
-        "type": "park",
-        "note": "A big multi-use park with gardens, a greenhouse, ponds and open hills. Lots of variety without having to move the car.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "graduation"
-        ]
-      },
-      {
-        "name": "Heart Lake Conservation Area",
-        "type": "trail",
-        "note": "Forest trails and a kettle lake in the north of the city. Tall trees give soft shade, and the shoreline opens up for wider views.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Professor's Lake",
-        "type": "waterfront",
-        "note": "A spring-fed lake with a sandy beach and a path around the water. Calm reflections on still evenings.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Eldorado Park",
-        "type": "park",
-        "note": "A wooded park on the Credit River with picnic lawns and riverbank spots. Shady, green and easygoing for family sessions.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Claireville Conservation Area",
-        "type": "trail",
-        "note": "Meadows, woodlots and long trails along the West Humber River. The open fields here glow in late evening light.",
-        "goodFor": [
-          "engagement",
-          "maternity",
-          "family"
-        ]
-      },
-      {
-        "name": "Downtown Brampton",
-        "type": "historic",
-        "note": "Heritage brick buildings, Garden Square and the old streets around Main and Queen give an urban contrast to park portraits.",
-        "goodFor": [
-          "engagement",
-          "headshot",
-          "graduation"
-        ]
-      }
-    ],
-    "seasons": "Spring and early summer are when the flower beds at Gage Park and Chinguacousy Park peak. July and August are hot, so shade and evening starts matter, especially in heavy outfits. Autumn colour arrives in the creek valleys through October. Winter brings early dusk and snow, with skating at Gage Park offering a cheerful setting for couples and families.",
-    "light": "Most Brampton parks are inland and tree lined, so the sun drops behind the canopy before the official sunset time. I start park sessions about ninety minutes before sunset, and use open spots like Claireville's meadows or the lake edge for the final warm light.",
-    "nearby": [
-      "mississauga",
-      "caledon",
-      "vaughan"
-    ],
-    "faqs": [
-      {
-        "q": "Where can we take wedding portraits near a Brampton banquet hall?",
-        "a": "It depends which part of the city the hall is in. Gage Park works for downtown, Chinguacousy Park for the east side, and Heart Lake for the north. I look at the drive times in your schedule and suggest the closest option with shade and parking."
-      },
-      {
-        "q": "Can you photograph at our home before the baraat or ceremony?",
-        "a": "Yes. Getting ready and family moments at home are an important part of many weddings here, and I plan for them. I look for window light and a clear corner of the house, and keep the family portrait list short so the morning stays on time."
-      },
-      {
-        "q": "What is a good Brampton location for a large family portrait?",
-        "a": "Chinguacousy Park and Eldorado Park both have wide lawns and room to spread out. Open shade is the priority with a large group, so everyone is evenly lit and nobody squints. Early evening tends to give the most comfortable light and temperature."
-      }
+   },
+   {
+    "name": "Distillery District",
+    "type": "historic",
+    "note": "Red brick Victorian industrial buildings and cobblestone lanes that look good in any weather. It is privately managed, so check whether a photography permit is needed.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "proposal"
     ]
-  },
-  {
-    "slug": "vaughan",
-    "name": "Vaughan",
-    "region": "York Region",
-    "answer": "Yes, Vaughan is part of the area I cover from Toronto. I'm Nabeel Rushdi of 9thside, and I photograph weddings, engagements and family portraits here. Strong outdoor options include the village of Kleinburg, the grounds of the McMichael gallery, Boyd Conservation Park, the Kortright Centre and North Maple Regional Park.",
-    "intro": "Vaughan mixes new and old in a way that works well on camera. Kleinburg is a small heritage village on a ridge above the Humber River, with old storefronts and tall pines. Below it, the river valley runs south through forest and conservation land. Further east, the towers of the Vaughan Metropolitan Centre give a clean modern skyline. The city is also home to a great many banquet halls and event venues, so it helps that green space for portraits is rarely far from the reception.",
-    "locations": [
-      {
-        "name": "Kleinburg village",
-        "type": "historic",
-        "note": "Heritage storefronts, a church spire and tree lined Islington Avenue. Small and walkable, with a quiet, old Ontario character.",
-        "goodFor": [
-          "engagement",
-          "wedding",
-          "family"
-        ]
-      },
-      {
-        "name": "McMichael Canadian Art Collection grounds",
-        "type": "trail",
-        "note": "Wooded grounds around the gallery with log and stone buildings, sculpture and paths above the Humber valley. Ask the gallery whether a photography permit is needed.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "family"
-        ]
-      },
-      {
-        "name": "Boyd Conservation Park",
-        "type": "park",
-        "note": "Riverside lawns and tall forest in the Humber valley. The open picnic areas make it practical for big groups.",
-        "goodFor": [
-          "family",
-          "wedding",
-          "engagement"
-        ]
-      },
-      {
-        "name": "Kortright Centre for Conservation",
-        "type": "trail",
-        "note": "Forest trails, meadows and boardwalks on a large conservation property. The maple woods are a rich backdrop in autumn.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "North Maple Regional Park",
-        "type": "park",
-        "note": "A newer hilltop park with open fields, a pond and wide sky. Unobstructed sunsets and very little clutter in the background.",
-        "goodFor": [
-          "engagement",
-          "maternity",
-          "family",
-          "proposal"
-        ]
-      },
-      {
-        "name": "William Granger Greenway",
-        "type": "trail",
-        "note": "A valley trail following the Humber River south from Kleinburg, with bridges, wildflower meadows and glimpses of the water.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Vaughan Metropolitan Centre",
-        "type": "urban",
-        "note": "New glass towers, wide plazas and the transit hub at the end of the subway line. Crisp lines for modern portraits.",
-        "goodFor": [
-          "headshot",
-          "engagement",
-          "graduation"
-        ]
-      }
-    ],
-    "seasons": "Autumn is the standout here, when the maple and oak woods of the Humber valley change colour through October. Late winter brings maple syrup season to the conservation areas, and fresh green follows by May. Summer foliage is dense and shady, helpful on hot wedding days. In winter, snow on the pines around Kleinburg is beautiful, though daylight ends early.",
-    "light": "The valley parks sit low, so direct sun leaves them well before sunset. I plan forest and river portraits for late afternoon, then move up to open ground such as North Maple for the last half hour of colour in the sky.",
-    "nearby": [
-      "brampton",
-      "richmond-hill",
-      "north-york"
-    ],
-    "faqs": [
-      {
-        "q": "Where should we go for portraits between our ceremony and a Vaughan reception?",
-        "a": "I look at the route between the two and pick something on the way. Boyd Conservation Park and the Humber trails suit Woodbridge venues, while Kleinburg works for the north end. Keeping the detour short matters more than chasing a famous spot."
-      },
-      {
-        "q": "Is Kleinburg good for engagement photos?",
-        "a": "Yes. The village is compact, so we can walk between the main street, side lanes and the wooded paths toward the valley in one session. Weekday evenings are quieter than weekends. It suits couples who want something classic and a little rural."
-      },
-      {
-        "q": "What happens if it rains on our session day in Vaughan?",
-        "a": "Light rain can look lovely with an umbrella under the trees, and the forest canopy gives some cover. For a portrait session, I would rather move the date than rush. On a wedding day, I plan covered backup spots at or near your venue in advance."
-      }
+   },
+   {
+    "name": "Riverdale Park East",
+    "type": "park",
+    "note": "A wide grassy hill facing west toward the downtown towers. The skyline glows at sunset and the slope gives clean, open backgrounds.",
+    "goodFor": [
+     "engagement",
+     "proposal",
+     "family",
+     "graduation"
     ]
-  },
-  {
-    "slug": "markham",
-    "name": "Markham",
-    "region": "York Region",
-    "answer": "Markham couples and families can book me for weddings, engagement sessions and portraits. I'm Nabeel Rushdi, a Toronto photographer working as 9thside. The best known photo locations are Main Street Unionville and Toogood Pond, followed by Milne Dam Conservation Park, Main Street Markham and the Markham side of Rouge National Urban Park.",
-    "intro": "Markham has two historic main streets and a surprising amount of water and woodland for a fast growing city. Unionville is the postcard: a curving street of nineteenth century buildings that leads toward Toogood Pond and its trail. Markham Village, further east, has its own brick storefronts and a slower pace. To the south and east, the Rouge River valley brings farmland, forest and open sky. The Civic Centre adds a modern note with its pond and clean architecture.",
-    "locations": [
-      {
-        "name": "Main Street Unionville",
-        "type": "historic",
-        "note": "A curving heritage street with painted wooden storefronts, a bandstand and old trees. Charming in every season and calmest on weekdays.",
-        "goodFor": [
-          "engagement",
-          "wedding",
-          "family",
-          "proposal"
-        ]
-      },
-      {
-        "name": "Toogood Pond Park",
-        "type": "park",
-        "note": "A pond circled by a walking trail, with reeds, willows and footbridges. Reflections are strongest on calm mornings.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity",
-          "wedding"
-        ]
-      },
-      {
-        "name": "Milne Dam Conservation Park",
-        "type": "park",
-        "note": "A large reservoir on the Rouge River with wooded shoreline, trails and wide lawns that suit bigger groups.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Main Street Markham",
-        "type": "historic",
-        "note": "The older village core, with brick storefronts and heritage homes on the side streets. Quieter than Unionville with a similar period look.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "headshot"
-        ]
-      },
-      {
-        "name": "Rouge National Urban Park",
-        "type": "trail",
-        "note": "Farm fields, forest and river valley on the city's eastern edge. Big skies and a real sense of countryside.",
-        "goodFor": [
-          "engagement",
-          "maternity",
-          "family"
-        ]
-      },
-      {
-        "name": "Markham Civic Centre",
-        "type": "urban",
-        "note": "Modern brick and glass architecture set beside a large pond. A formal, tidy setting close to the middle of the city.",
-        "goodFor": [
-          "wedding",
-          "graduation",
-          "headshot",
-          "engagement"
-        ]
-      },
-      {
-        "name": "Markham Museum grounds",
-        "type": "historic",
-        "note": "A village of relocated heritage buildings on open grounds, with weathered wood, old brick and quiet lanes. Confirm with the museum whether a photography permit is needed.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "family"
-        ]
-      }
-    ],
-    "seasons": "Unionville dresses up for every season, with flowers on the street in summer and lights in December. Toogood Pond is greenest in June and turns amber by mid October. The Rouge valley farmland is at its best around harvest under low autumn sun. Winter can freeze the pond, and fresh snow on Main Street looks wonderful at dusk.",
-    "light": "Main Street Unionville runs roughly north to south, so one side is shaded for much of the day, which is handy. I like to begin on the street in late afternoon and finish at the pond as the sun drops behind the trees.",
-    "nearby": [
-      "richmond-hill",
-      "scarborough",
-      "pickering"
-    ],
-    "faqs": [
-      {
-        "q": "Can we do both Main Street Unionville and Toogood Pond in one session?",
-        "a": "Yes, and it is the natural pairing. The pond is a short walk north of the main street, so there is no driving in between. I plan about half the time in each, starting wherever the light is kinder that day."
-      },
-      {
-        "q": "Where can we take photos in Markham in winter?",
-        "a": "Main Street Unionville holds up well in cold weather because the buildings give colour when the trees are bare. Short outdoor stretches with warm-up breaks keep everyone comfortable. The Civic Centre is another good option on a bright winter afternoon."
-      },
-      {
-        "q": "Is Unionville too crowded for wedding portraits on a Saturday?",
-        "a": "Summer Saturdays are busy, with shoppers, diners and often other wedding parties. It still works if we keep the group small and move quickly, or use the side streets and the path toward the pond. With a large wedding party, I would suggest a roomier park instead."
-      }
+   },
+   {
+    "name": "Trillium Park",
+    "type": "waterfront",
+    "note": "A newer lakefront park beside Ontario Place with granite boulders, pines and a long open view over the water toward the city.",
+    "goodFor": [
+     "engagement",
+     "proposal",
+     "maternity",
+     "family"
     ]
-  },
-  {
-    "slug": "scarborough",
-    "name": "Scarborough",
-    "region": "City of Toronto",
-    "answer": "Scarborough has some of the most dramatic scenery in the city, and I cover all of it. I'm Nabeel Rushdi of 9thside, a Toronto wedding and portrait photographer. Top places for photos are Bluffer's Park below the bluffs, Guild Park and Gardens, Rosetta McClain Gardens, Rouge Beach and Thomson Memorial Park.",
-    "intro": "The east end of Toronto is defined by its shoreline. The Scarborough Bluffs rise in pale cliffs above Lake Ontario, with a sand beach and marina at their base and lookout parks along the top. Inland, the Rouge and Highland Creek valleys cut deep green corridors through the suburbs. Then there is Guild Park, where stone columns and arches rescued from demolished downtown buildings stand among the trees. This corner of the city rewards a slightly longer drive.",
-    "locations": [
-      {
-        "name": "Bluffer's Park",
-        "type": "waterfront",
-        "note": "Sand beach and marina at the foot of the pale cliffs. The scale of the bluffs behind you makes simple portraits feel grand.",
-        "goodFor": [
-          "engagement",
-          "wedding",
-          "proposal",
-          "family"
-        ]
-      },
-      {
-        "name": "Guild Park and Gardens",
-        "type": "historic",
-        "note": "Salvaged stone arches, columns and a Greek style stage set in gardens above the lake. Find out ahead whether a photography permit is needed.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "graduation",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Rosetta McClain Gardens",
-        "type": "garden",
-        "note": "Formal flower beds, a rose garden, pergolas and stone paths on the bluff top, with glimpses of the lake through the trees.",
-        "goodFor": [
-          "engagement",
-          "maternity",
-          "family",
-          "proposal"
-        ]
-      },
-      {
-        "name": "Rouge Beach",
-        "type": "waterfront",
-        "note": "Where the Rouge River meets the lake inside Rouge National Urban Park. Marsh, sandbar and a railway bridge give it a wild edge.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Thomson Memorial Park",
-        "type": "park",
-        "note": "A long valley park with mature trees, open lawns and a small heritage museum village. Easy access and plenty of shade.",
-        "goodFor": [
-          "family",
-          "wedding",
-          "engagement"
-        ]
-      },
-      {
-        "name": "Morningside Park",
-        "type": "trail",
-        "note": "Deep forest along Highland Creek with trails, bridges and picnic meadows. A strong choice in the east end for fall colour.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Albert Campbell Square",
-        "type": "urban",
-        "note": "The plaza beside the Scarborough Civic Centre, with its bold white modernist architecture. Clean lines for graduation and headshot sessions.",
-        "goodFor": [
-          "graduation",
-          "headshot",
-          "wedding"
-        ]
-      }
-    ],
-    "seasons": "Summer is beach season at the bluffs, with bright blue water on clear days and big crowds on weekends. The gardens peak from June into September. October lights up Morningside and the Rouge valley. Winter is quiet and striking, with ice along the shore and bare cliffs under low sun, though the wind off the lake is sharp.",
-    "light": "The bluffs face roughly south and east, so morning sun lights the cliffs and the beach, while the cliffs can shade the sand late in the day. For sunset colour, the bluff top gardens and open parks inland are the better choice.",
-    "nearby": [
-      "toronto",
-      "markham",
-      "pickering"
-    ],
-    "faqs": [
-      {
-        "q": "Is Bluffer's Park hard to get to for a photo session?",
-        "a": "There is one road down to the beach, and parking fills quickly on warm weekends. I suggest weekday sessions or an early morning start in summer. Allow extra time to walk from the car to the beach, especially in formal clothes or heels."
-      },
-      {
-        "q": "Can we take photos at the top of the Scarborough Bluffs?",
-        "a": "Yes, from the parks along the top, where there are lookouts and gardens. I keep everyone well back from the cliff edge and behind any barriers, because the bluffs erode and are unstable. The view from below at the beach is often the stronger photograph anyway."
-      },
-      {
-        "q": "Is Guild Park good for wedding portraits?",
-        "a": "It is one of the most distinctive settings in Toronto, with carved stone fragments that feel like old ruins. It is popular, so expect other groups on Saturdays. Check ahead whether a permit is needed, and I will plan a route through the gardens."
-      }
+   },
+   {
+    "name": "Allan Gardens",
+    "type": "garden",
+    "note": "A historic glass conservatory filled with palms and tropical plants. Soft, even light and indoor warmth make it useful in the winter months.",
+    "goodFor": [
+     "maternity",
+     "engagement",
+     "family"
     ]
-  },
-  {
-    "slug": "etobicoke",
-    "name": "Etobicoke",
-    "region": "City of Toronto",
-    "answer": "Etobicoke is an easy trip for me. I'm Nabeel Rushdi of 9thside, based in Toronto, and I cover the area for weddings and portraits. Go to Humber Bay Park for the skyline, James Gardens for flowers and terraces, and Colonel Samuel Smith Park or Marie Curtis Park for quiet shoreline.",
-    "intro": "Etobicoke is where you go for the classic view of the Toronto skyline across the water. Humber Bay's parks push out into the lake on rocky points, and the white arch bridge at the river mouth is a landmark in its own right. Away from the shore, the Humber River and Mimico Creek valleys hold gardens, woods and old stone bridges. The south end has a lakeside feel in Mimico and Long Branch, while the north is greener and more residential.",
-    "locations": [
-      {
-        "name": "Humber Bay Park",
-        "type": "waterfront",
-        "note": "Rocky points, ponds and meadows reaching into the lake, with the downtown skyline lined up across the bay to the east.",
-        "goodFor": [
-          "engagement",
-          "proposal",
-          "wedding",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Humber Bay Arch Bridge",
-        "type": "urban",
-        "note": "A white steel arch footbridge over the mouth of the Humber River. Graphic shapes overhead and the lake on one side.",
-        "goodFor": [
-          "engagement",
-          "proposal",
-          "graduation"
-        ]
-      },
-      {
-        "name": "James Gardens",
-        "type": "garden",
-        "note": "Terraced flower beds, spring-fed pools, stone paths and a gazebo above the Humber. Ask the city whether a photography permit is needed here.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "maternity",
-          "family"
-        ]
-      },
-      {
-        "name": "Colonel Samuel Smith Park",
-        "type": "waterfront",
-        "note": "A quiet lakefront park with a marina, cobble beaches and wetlands, next to the handsome old brick buildings of a college campus.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "graduation"
-        ]
-      },
-      {
-        "name": "Centennial Park",
-        "type": "park",
-        "note": "A very large park with a conservatory, ponds and a hill. Its cherry trees bloom in spring, often with smaller crowds than High Park.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Marie Curtis Park",
-        "type": "waterfront",
-        "note": "Sand beach and tall trees where Etobicoke Creek meets the lake, right on the Mississauga border. Peaceful on weekdays.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Étienne Brûlé Park",
-        "type": "trail",
-        "note": "A riverside path along the Humber near the Old Mill bridge, with stone arches, small weirs and heavy tree cover.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "wedding"
-        ]
-      }
-    ],
-    "seasons": "Spring brings cherry blossom to Centennial Park and bulbs to James Gardens. Summer sunsets turn the downtown towers gold when seen from Humber Bay. In autumn, salmon run up the Humber and the valley trees change colour around the Old Mill bridge. Winter gives clear, crisp skyline views and ice on the rocks, with a cold wind at the shore.",
-    "light": "Because the skyline lies to the east of Humber Bay, the setting sun behind the camera lights the towers warmly in the last hour of the day. That is the time to book. Sunrise works too, with the sun coming up near the city for silhouettes.",
-    "nearby": [
-      "toronto",
-      "mississauga",
-      "north-york"
-    ],
-    "faqs": [
-      {
-        "q": "Where is the best Toronto skyline view for engagement photos?",
-        "a": "Humber Bay Park is my first suggestion from the west side. The towers sit across open water with rocks and grasses in the foreground. Come for the last hour before sunset, when the buildings catch the light, and stay a little after for the city lights."
-      },
-      {
-        "q": "Is James Gardens suitable for a small wedding party?",
-        "a": "It suits small groups well, with terraces, pools and paths that give several looks in a short walk. It is a popular garden in peak season, so check whether a permit is needed and consider a weekday or an earlier time."
-      },
-      {
-        "q": "Can we combine a waterfront and a garden location in Etobicoke?",
-        "a": "Yes. James Gardens and Humber Bay are a short drive apart along the Humber valley, so pairing them is realistic in one session. I would start in the garden while the sun is higher and finish at the lake for the skyline at sunset."
-      }
+   },
+   {
+    "name": "Nathan Phillips Square",
+    "type": "urban",
+    "note": "The curved towers of City Hall, the arches over the pool and the Toronto sign. A natural stop after a civil ceremony.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "graduation"
     ]
-  },
-  {
-    "slug": "north-york",
-    "name": "North York",
-    "region": "City of Toronto",
-    "answer": "Yes, I cover North York. I'm Nabeel Rushdi, and through 9thside I photograph weddings, couples, families and graduates across Toronto. In this part of the city, the best known photo locations are Edwards Gardens and the Toronto Botanical Garden, Sunnybrook Park, Aga Khan Park, Earl Bales Park and Mel Lastman Square.",
-    "intro": "North York is greener than its towers suggest. The Don River and its branches run through the area in wide ravines, and some of the city's finest gardens sit along them. Edwards Gardens steps down a valley in terraces of flowers and rockery, with the botanical garden at its gate. Yonge Street has its own skyline of condominiums and a civic square with a reflecting pool. For graduates, the university and college campuses here add brick, glass and wide lawns to the mix.",
-    "locations": [
-      {
-        "name": "Edwards Gardens",
-        "type": "garden",
-        "note": "A former estate with rock gardens, a creek, wooden bridges and sweeping lawns. Check with the city whether a photography permit is needed.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Toronto Botanical Garden",
-        "type": "garden",
-        "note": "Themed contemporary gardens beside Edwards Gardens, with clipped hedges, perennials and modern architecture for a polished look.",
-        "goodFor": [
-          "engagement",
-          "maternity",
-          "wedding"
-        ]
-      },
-      {
-        "name": "Sunnybrook Park",
-        "type": "park",
-        "note": "Broad fields and tall forest in the Don valley. Lots of room for groups and deep shade on hot days.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Aga Khan Park",
-        "type": "garden",
-        "note": "A formal garden with reflecting pools, rows of trees and pale stone between two striking buildings. Check first whether a photography permit is needed on site.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "graduation"
-        ]
-      },
-      {
-        "name": "Mel Lastman Square",
-        "type": "urban",
-        "note": "A civic square on Yonge Street with a reflecting pool and a high-rise backdrop. In winter it becomes a skating rink.",
-        "goodFor": [
-          "graduation",
-          "engagement",
-          "headshot"
-        ]
-      },
-      {
-        "name": "Earl Bales Park",
-        "type": "park",
-        "note": "Hilltop lawns and wooded slopes above the West Don River. It has a ski hill in winter, so the views are wide.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Downsview Park",
-        "type": "park",
-        "note": "A large urban park on former airfield land with a pond, young forest and long open sightlines under a big sky.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "York University Keele campus",
-        "type": "urban",
-        "note": "Modern buildings, a central common and tree lined walks. A natural choice for graduation portraits in cap and gown.",
-        "goodFor": [
-          "graduation",
-          "headshot"
-        ]
-      }
-    ],
-    "seasons": "Edwards Gardens moves through spring bulbs, rhododendrons, summer perennials and then fiery maples, so the same path looks different every month. The Don valley trails are thick and green in July. Convocation seasons in June and October fill the campuses with gowns. Winter strips things back to evergreens, stone and snow, which suits simple, quiet portraits.",
-    "light": "The ravine gardens lose direct sun early, so I aim for mid to late afternoon there, when light still reaches the terraces. Open places such as Downsview Park and Earl Bales hold the sun longer and are better for the final hour.",
-    "nearby": [
-      "toronto",
-      "vaughan",
-      "markham"
-    ],
-    "faqs": [
-      {
-        "q": "Where can we take graduation photos in North York?",
-        "a": "Your own campus comes first, for the buildings and signs that mean something to you. After that, Mel Lastman Square and Edwards Gardens add variety. I suggest a weekday outside convocation week if you want the campus mostly to yourself."
-      },
-      {
-        "q": "Is Edwards Gardens a good choice for wedding portraits?",
-        "a": "It is one of the most popular garden settings in Toronto, for good reason. Because it is in demand, find out early whether a permit is needed and what the rules are for wedding parties. Saturdays in summer are busy, so I plan a clear route and a tight portrait list."
-      },
-      {
-        "q": "Where can we go for family photos that is easy for grandparents?",
-        "a": "I look for level ground, seating and shade close to where you park. Mel Lastman Square is flat and near transit, and the upper lawns at Edwards Gardens are gentler than the valley paths. Short walking distances mean nobody is tired before we begin."
-      }
+   },
+   {
+    "name": "Evergreen Brick Works",
+    "type": "urban",
+    "note": "A former brick factory in the Don Valley with weathered kilns, steel beams and ponds, backed by ravine trails and tall trees.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "family"
     ]
-  },
-  {
-    "slug": "richmond-hill",
-    "name": "Richmond Hill",
-    "region": "York Region",
-    "answer": "Richmond Hill is one of the areas I cover north of the city. I'm Nabeel Rushdi of 9thside, a Toronto-based wedding and portrait photographer. For photos here, start with Mill Pond Park, then consider Richmond Green, Lake Wilcox Park, Phyllis Rawlinson Park and the grounds of the David Dunlap Observatory.",
-    "intro": "Richmond Hill climbs from the suburbs up onto the Oak Ridges Moraine, and the landscape changes as you go north. In the older centre, Mill Pond sits in a wooded hollow not far from the heritage storefronts on Yonge Street. Further up, kettle lakes such as Lake Wilcox and Bond Lake sit among rolling hills and forest. There are old farm fields, a historic observatory dome on a hilltop and plenty of quiet trails. It feels calmer than the city to the south.",
-    "locations": [
-      {
-        "name": "Mill Pond Park",
-        "type": "park",
-        "note": "A pond ringed by willows and maples, with paths and small bridges around the water. Compact and very pretty in autumn.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "wedding",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Richmond Green",
-        "type": "park",
-        "note": "A large park with a pond, gardens and wide lawns. Flat, accessible and well suited to big family groups.",
-        "goodFor": [
-          "family",
-          "wedding",
-          "graduation"
-        ]
-      },
-      {
-        "name": "Lake Wilcox Park",
-        "type": "waterfront",
-        "note": "A lakefront park with a boardwalk, promenade and beach on a large kettle lake. Open water views and soft colour at dusk.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "proposal",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Phyllis Rawlinson Park",
-        "type": "park",
-        "note": "Former farmland with rolling meadows, a pond and woodlots. It gives a countryside look without leaving town.",
-        "goodFor": [
-          "engagement",
-          "maternity",
-          "family"
-        ]
-      },
-      {
-        "name": "David Dunlap Observatory Park",
-        "type": "historic",
-        "note": "A white observatory dome and a stately stone administration building on a hilltop, surrounded by meadow and forest.",
-        "goodFor": [
-          "engagement",
-          "wedding",
-          "graduation"
-        ]
-      },
-      {
-        "name": "Oak Ridges Corridor Conservation Reserve",
-        "type": "trail",
-        "note": "Long trails through meadow, wetland and forest between kettle lakes. Natural, unhurried and very green in early summer.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Yonge Street village core",
-        "type": "historic",
-        "note": "The old downtown stretch of Yonge Street, with church spires and heritage brick storefronts that give a small town feel.",
-        "goodFor": [
-          "engagement",
-          "headshot",
-          "family"
-        ]
-      }
-    ],
-    "seasons": "Mill Pond is the autumn favourite, when the maples around the water turn and reflect on a still day. Late spring brings blossom and goslings. Summer evenings at Lake Wilcox are long and warm, with people out on the boardwalk. In winter the pond freezes, snow sits on the willows and the hills to the north hold their snow longer than the city.",
-    "light": "Mill Pond sits in a hollow, so the light fades there early. I schedule it first, in late afternoon, and save Lake Wilcox or an open meadow for the final stretch, where the sky stays bright for longer.",
-    "nearby": [
-      "markham",
-      "vaughan",
-      "aurora"
-    ],
-    "faqs": [
-      {
-        "q": "Is Mill Pond Park good for engagement photos?",
-        "a": "Yes, especially in October. The loop around the pond is short, so we get water, trees and bridges without much walking. It is a well loved neighbourhood park, so weekday evenings are calmer than weekend afternoons during peak colour."
-      },
-      {
-        "q": "Where can we find open, countryside style scenery in Richmond Hill?",
-        "a": "Head north. Phyllis Rawlinson Park has rolling meadows, and the Oak Ridges trails pass through fields and wetland. These spots suit relaxed sessions with space to walk. Wear shoes you can manage on grass and gravel, and bring the dress shoes along."
-      },
-      {
-        "q": "Can we take photos at the David Dunlap Observatory?",
-        "a": "The surrounding park is public and the dome makes a striking background from the lawns. Access to the buildings themselves is a separate matter. Check with the city about current hours and whether a photography permit is needed before we plan around it."
-      }
+   }
+  ],
+  "seasons": "Spring starts late and moves fast, with blossom in the parks for a short window. Summer brings full green canopy, long evenings and busy waterfront paths. Autumn is the easiest season to like, when the ravines and High Park turn gold and rust. Winter days are short and often grey, which suits the brick lanes, the conservatory and snowy skyline views.",
+  "light": "For skyline views from the east side, plan the hour before sunset. Downtown streets fall into building shade early, so mid afternoon works better there. On the islands and the waterfront, early morning is quiet and the light over the harbour is gentle.",
+  "nearby": [
+   "north-york",
+   "etobicoke",
+   "scarborough"
+  ],
+  "faqs": [
+   {
+    "q": "Where can we take wedding photos near Toronto City Hall?",
+    "a": "Nathan Phillips Square is right outside, with the arches and the curved towers. Osgoode Hall and the streets around Queen and University are a few minutes on foot. I suggest keeping it walkable after a civil ceremony so the time goes to photographs, not parking."
+   },
+   {
+    "q": "Do we need a permit for photos in Toronto parks?",
+    "a": "It depends on the location and the type of session. Rules differ between city parks, the conservatory, privately managed districts and the islands, and they change. Once we pick a spot, check with the city or the site manager whether a photography permit is needed, and I will plan around the answer."
+   },
+   {
+    "q": "Can we fit two Toronto locations into one engagement session?",
+    "a": "Yes, if they are close together. Pairs such as the Distillery District with the waterfront, or Riverdale Park East with a nearby neighbourhood street, keep travel short. I plan the order around the light so the second location lands closer to sunset."
+   }
+  ]
+ },
+ {
+  "slug": "mississauga",
+  "name": "Mississauga",
+  "region": "Peel Region",
+  "answer": "Mississauga is well within the area I cover. I'm Nabeel Rushdi, the Toronto photographer behind 9thside, and I photograph weddings, couples and families here. Popular photo spots include the Port Credit waterfront, Kariya Park, Rattray Marsh, Jack Darling Memorial Park, Riverwood and the old village streets of Streetsville.",
+  "intro": "Mississauga stretches from Lake Ontario up toward the countryside, and its best backdrops follow the water. Port Credit has a working harbour, a lighthouse and a main street with a village feel. The Credit River cuts a green valley through the middle of the city, and the lakefront parks offer open shoreline with a distant view of the Toronto skyline on a clear day. Add the towers around the city centre and you have nature and modern architecture within a few minutes of each other.",
+  "locations": [
+   {
+    "name": "Port Credit waterfront",
+    "type": "waterfront",
+    "note": "Harbour, lighthouse and boardwalk at the mouth of the Credit River. Boats and warm evening light give it a relaxed lakeside look.",
+    "goodFor": [
+     "engagement",
+     "proposal",
+     "family",
+     "wedding"
     ]
-  },
-  {
-    "slug": "oakville",
-    "name": "Oakville",
-    "region": "Halton Region",
-    "answer": "The best places for photos in Oakville are along the lake: Gairloch Gardens, Lakeside Park, the Erchless Estate grounds and Bronte Heritage Waterfront Park, with Bronte Creek Provincial Park and Lions Valley Park for forest. I'm Nabeel Rushdi of 9thside, a Toronto photographer, and I travel here for weddings, engagements and family sessions.",
-    "intro": "Oakville has kept its old lakeside town at the centre. Two harbours, one downtown and one in Bronte, bring sailboats, piers and lighthouses into the picture. Between them runs a shoreline of small parks and gardens with mature trees and stone walls. Downtown, Lakeshore Road is lined with heritage buildings, and the streets south of it hold some of the oldest houses in town. Head north and Sixteen Mile Creek has carved a steep wooded valley that feels far from any street.",
-    "locations": [
-      {
-        "name": "Gairloch Gardens",
-        "type": "garden",
-        "note": "A lakeside estate garden with rose beds, a pond, stone walls and big trees. Ask the town whether a photography permit is needed.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "maternity",
-          "family"
-        ]
-      },
-      {
-        "name": "Lakeside Park",
-        "type": "waterfront",
-        "note": "A small park beside Oakville Harbour with a bandstand, pier views and old trees. Heritage buildings sit along its edge.",
-        "goodFor": [
-          "engagement",
-          "wedding",
-          "family",
-          "proposal"
-        ]
-      },
-      {
-        "name": "Erchless Estate",
-        "type": "historic",
-        "note": "The grounds of a nineteenth century family estate above the harbour, home to the town museum, with gardens and lake views.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Bronte Heritage Waterfront Park",
-        "type": "waterfront",
-        "note": "Boardwalk, marina and a long breakwater at Bronte Harbour. Boats and open horizon give it a breezy, nautical feel.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "proposal"
-        ]
-      },
-      {
-        "name": "Bronte Creek Provincial Park",
-        "type": "trail",
-        "note": "A deep ravine, open meadows and a heritage farm on the town's western edge. The wide fields glow in the evening.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Coronation Park",
-        "type": "waterfront",
-        "note": "A broad lakefront park with a pebble shore and big lawns. There is plenty of space for large family groups.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Downtown Oakville",
-        "type": "historic",
-        "note": "Lakeshore Road and the side streets around it, with brick storefronts, church towers and tree lined residential blocks.",
-        "goodFor": [
-          "engagement",
-          "headshot",
-          "family"
-        ]
-      },
-      {
-        "name": "Lions Valley Park",
-        "type": "trail",
-        "note": "A wooded valley on Sixteen Mile Creek with a shallow rocky river, tall shale banks and trails. Lovely in October.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      }
-    ],
-    "seasons": "Summer is harbour season, with boats in the water and gardens in bloom at Gairloch. Autumn colour comes to the creek valleys first and the lakefront a little later. Spring can be cool by the water well into May, so bring a layer. Winter storms throw spray onto the piers and coat them in ice, and the downtown streets are lit for the holidays.",
-    "light": "The shoreline faces roughly southeast, so sunrise over the lake is the showpiece and worth the early alarm. In the evening the sun sets inland, and the lakefront parks get soft, shaded light with pastel skies over the water.",
-    "nearby": [
-      "burlington",
-      "mississauga",
-      "milton"
-    ],
-    "faqs": [
-      {
-        "q": "Where should we take engagement photos in Oakville?",
-        "a": "Gairloch Gardens and Lakeside Park are the two classics, and they are close enough to combine. For a harbour feel, Bronte is the better pick. For forest and river, Lions Valley Park gives a completely different look from the lakefront."
-      },
-      {
-        "q": "Is Gairloch Gardens available for wedding portraits?",
-        "a": "It is a popular spot for wedding parties, and the town manages its use. Ask the town early whether a photography permit is needed for your date and group size. If it is not available, the nearby lakefront parks offer similar trees and water views."
-      },
-      {
-        "q": "How windy is the Oakville lakefront for photos?",
-        "a": "It is often breezy, and cooler than a few blocks inland. That can add movement to a veil or dupatta, but it also means hair pins and a wrap are worth bringing. On very windy days, I move portraits to sheltered gardens or the creek valley."
-      }
+   },
+   {
+    "name": "Kariya Park",
+    "type": "garden",
+    "note": "A small Japanese garden near the city centre with a pond, pavilion and cherry trees. Tidy, quiet and at its best in spring and autumn.",
+    "goodFor": [
+     "engagement",
+     "wedding",
+     "maternity"
     ]
-  },
-  {
-    "slug": "burlington",
-    "name": "Burlington",
-    "region": "Halton Region",
-    "answer": "Burlington is within reach for 9thside, and I'm happy to travel there from Toronto for weddings, engagement sessions and family portraits. I'm Nabeel Rushdi. Well known photo locations include Spencer Smith Park and the Brant Street Pier, Royal Botanical Gardens, Paletta Lakefront Park, LaSalle Park and Mount Nemo on the escarpment.",
-    "intro": "Burlington sits where Lake Ontario meets the Niagara Escarpment, so you get two very different landscapes in one small city. Downtown, a long waterfront park and a curving pier look out over the lake. Along the north shore of the harbour are sheltered parks and one of the country's great botanical gardens. A short drive north, the land rises into limestone cliffs, cedar forest and farm country, with views back down toward the water.",
-    "locations": [
-      {
-        "name": "Spencer Smith Park",
-        "type": "waterfront",
-        "note": "The downtown waterfront promenade, with lawns, willows, a pond and a row of cherry trees that bloom in spring.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "wedding",
-          "proposal"
-        ]
-      },
-      {
-        "name": "Brant Street Pier",
-        "type": "waterfront",
-        "note": "A curving pier with a beacon tower reaching into the lake. Strong lines, open sky and water on every side.",
-        "goodFor": [
-          "engagement",
-          "proposal",
-          "wedding"
-        ]
-      },
-      {
-        "name": "Royal Botanical Gardens",
-        "type": "garden",
-        "note": "Extensive formal gardens including Hendrie Park and the Rock Garden. Check whether a photography permit or admission is needed.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "maternity",
-          "family"
-        ]
-      },
-      {
-        "name": "Paletta Lakefront Park",
-        "type": "park",
-        "note": "A restored lakeside mansion, formal gardens, a creek and woodland trails. Check whether a photography permit is needed before you plan.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "family"
-        ]
-      },
-      {
-        "name": "LaSalle Park",
-        "type": "waterfront",
-        "note": "A sheltered harbourside park with a historic pavilion, tall trees and a marina. Swans often gather here in winter.",
-        "goodFor": [
-          "wedding",
-          "family",
-          "engagement"
-        ]
-      },
-      {
-        "name": "Mount Nemo Conservation Area",
-        "type": "trail",
-        "note": "Cliff edge lookouts on the escarpment, with old cedars, rock crevices and long views over farmland.",
-        "goodFor": [
-          "engagement",
-          "proposal",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Beachway Park",
-        "type": "waterfront",
-        "note": "A long natural sand beach with dunes and grasses along the lake. Simple, open and bright, with nothing to distract.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Lowville Park",
-        "type": "park",
-        "note": "A rural park on Bronte Creek below the escarpment, with a shallow stony river and big shade trees.",
-        "goodFor": [
-          "family",
-          "engagement",
-          "maternity"
-        ]
-      }
-    ],
-    "seasons": "Cherry trees flower along Spencer Smith Park for a short spell in spring, and the botanical gardens follow with lilacs, irises and roses. Summer belongs to the beach and the pier. The escarpment is the reason to come in October, when the forest below the cliffs turns. Winter brings lights to the waterfront and swans to the harbour.",
-    "light": "The downtown waterfront looks east and south across the lake, so mornings are bright on the pier and evenings are softer, with the sun setting behind the city. Escarpment lookouts are exposed, and midday light there is harsh, so I go early or late.",
-    "nearby": [
-      "oakville",
-      "hamilton",
-      "milton"
-    ],
-    "faqs": [
-      {
-        "q": "Can we take wedding photos at Royal Botanical Gardens?",
-        "a": "The gardens set their own rules for photography sessions, so contact them directly for current details on your date. Once you have confirmation, I plan a route through the garden areas that look best that month, and keep walking distances sensible for the group."
-      },
-      {
-        "q": "Is the Brant Street Pier good for photos at night?",
-        "a": "Yes. The pier is lit after dark and the beacon makes a strong focal point, with the city lights behind. I bring lighting for portraits at dusk, which is the sweet spot, when there is still colour in the sky and the lamps are on."
-      },
-      {
-        "q": "Can we do escarpment and waterfront photos on the same day?",
-        "a": "It is possible, since Mount Nemo and downtown are a reasonable drive apart, but it needs time. For an engagement session I would allow a longer booking. On a wedding day, I recommend choosing one so the schedule stays relaxed."
-      }
+   },
+   {
+    "name": "Rattray Marsh Conservation Area",
+    "type": "trail",
+    "note": "Raised boardwalks through wetland and forest leading to a pebble beach. Soft filtered light and a wild feel close to the lake.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity"
     ]
-  },
-  {
-    "slug": "milton",
-    "name": "Milton",
-    "region": "Halton Region",
-    "answer": "For photos in Milton, the Niagara Escarpment is the draw: Rattlesnake Point, Kelso, Crawford Lake and Hilton Falls conservation areas, plus the Mill Pond and historic Main Street in town. I'm Nabeel Rushdi of 9thside, a Toronto wedding and portrait photographer, and I travel here for weddings, engagements and family sessions.",
-    "intro": "Milton lies at the foot of the Niagara Escarpment, and the cliffs are visible from much of the town. The conservation areas along the ridge offer lookouts, cedar forest, a waterfall and a deep, still lake ringed by boardwalk. Down in the old town, a mill pond and a main street of Victorian brick buildings keep a small town character, even as new neighbourhoods spread across the farmland around them. It is a strong choice for couples who want landscape more than cityscape.",
-    "locations": [
-      {
-        "name": "Rattlesnake Point Conservation Area",
-        "type": "trail",
-        "note": "Limestone cliffs with lookouts over the valley and farmland below. Twisted cedars and bare rock give a rugged feel.",
-        "goodFor": [
-          "engagement",
-          "proposal",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Kelso Conservation Area",
-        "type": "waterfront",
-        "note": "A lake and beach beneath the escarpment cliffs, with trails to the top. Water and rock face in a single frame.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Crawford Lake Conservation Area",
-        "type": "trail",
-        "note": "A still, deep lake circled by a wooden boardwalk through cedar forest. Sheltered, shaded and reflective on calm days.",
-        "goodFor": [
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Hilton Falls Conservation Area",
-        "type": "trail",
-        "note": "A forest hike to a waterfall beside old mill ruins. Best for couples comfortable walking a while in outdoor shoes.",
-        "goodFor": [
-          "engagement",
-          "proposal"
-        ]
-      },
-      {
-        "name": "Mill Pond",
-        "type": "park",
-        "note": "A pond in the old town with a gazebo, a walking loop and willows, set beside Rotary Park. Easy and central.",
-        "goodFor": [
-          "wedding",
-          "engagement",
-          "family",
-          "maternity"
-        ]
-      },
-      {
-        "name": "Main Street, downtown Milton",
-        "type": "historic",
-        "note": "Victorian brick storefronts and a traditional small town streetscape. A good contrast to the cliffs and forest nearby.",
-        "goodFor": [
-          "engagement",
-          "headshot",
-          "family"
-        ]
-      },
-      {
-        "name": "Victoria Park and Town Hall",
-        "type": "historic",
-        "note": "A leafy square beside the stone town hall, a former county courthouse. Formal, shaded and steps from Main Street.",
-        "goodFor": [
-          "wedding",
-          "graduation",
-          "family"
-        ]
-      }
-    ],
-    "seasons": "October is the busiest time on the escarpment, when the forest canopy seen from the lookouts turns red and orange. Check ahead whether a reservation is needed then. Summer is lush and good for the lake and waterfall. Spring trails are muddy but the falls run strong. Winter turns the cliffs icy and the town quiet under snow.",
-    "light": "The lookouts are open to the sky, so the hour before sunset gives warm, low light and long views. Forest locations such as Crawford Lake and Hilton Falls are dim under the canopy, and I prefer them in the brighter middle part of the afternoon.",
-    "nearby": [
-      "oakville",
-      "burlington",
-      "halton-hills"
-    ],
-    "faqs": [
-      {
-        "q": "Are the Milton escarpment lookouts safe for a session in wedding clothes?",
-        "a": "Yes, with care. I work at the fenced lookouts and on flat rock set back from the edge, never at the drop itself. Trails are uneven, so bring sturdy shoes for the walk and change at the spot. A helper to carry the dress hem is useful."
-      },
-      {
-        "q": "Do we need to book ahead to visit the conservation areas?",
-        "a": "Conservation areas set their own entry and photography rules, and these can change by season. Check the conservation authority's website for your date, including whether a reservation or a photography permit is needed. I build the timeline once access is confirmed."
-      },
-      {
-        "q": "Is there somewhere in Milton that does not involve a hike?",
-        "a": "The Mill Pond is flat and central, with water, trees and a gazebo. Main Street and Victoria Park are close by for a heritage look. Together they make a full session with very little walking, which suits families and older relatives."
-      }
+   },
+   {
+    "name": "Jack Darling Memorial Park",
+    "type": "waterfront",
+    "note": "Open lawns, willow trees and a long shoreline with a clear view along the lake. Plenty of room for big family groups.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity",
+     "wedding"
     ]
-  }
+   },
+   {
+    "name": "Riverwood Conservancy",
+    "type": "garden",
+    "note": "Woodland trails, gardens and heritage buildings above the Credit River. Dappled shade in summer and strong colour in October.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity",
+     "wedding"
+    ]
+   },
+   {
+    "name": "Streetsville",
+    "type": "historic",
+    "note": "A historic village main street with brick storefronts and the Credit River close by. Well suited to a relaxed walking session.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "headshot"
+    ]
+   },
+   {
+    "name": "Celebration Square",
+    "type": "urban",
+    "note": "The civic plaza beside City Hall, with its clock tower, fountains and the high-rise towers of the city centre for a modern look.",
+    "goodFor": [
+     "graduation",
+     "headshot",
+     "engagement"
+    ]
+   },
+   {
+    "name": "Erindale Park",
+    "type": "park",
+    "note": "A large river valley park with tall trees, open meadows and paths beside the Credit River. Spacious and forgiving for groups.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "wedding"
+    ]
+   }
+  ],
+  "seasons": "Cherry blossom at Kariya Park is brief and popular in spring. Summer evenings on the lakefront are long and breezy, and the marsh is at its greenest. The Credit River valley is the place to be in October, when maples along the banks turn. In winter the shoreline can freeze into dramatic ice shapes, and the parks are quiet and open.",
+  "light": "The lakefront here faces roughly south and east, so sunrise comes up over the water and the evening sun arrives from inland, low and warm. In the river valley, the trees block low sun early, so start a little sooner than you would on the shore.",
+  "nearby": [
+   "etobicoke",
+   "oakville",
+   "brampton"
+  ],
+  "faqs": [
+   {
+    "q": "Where are the best spots for engagement photos in Mississauga?",
+    "a": "Port Credit is the favourite for a reason, with the harbour, lighthouse and main street all walkable. For something quieter, Rattray Marsh and Riverwood offer forest and boardwalk. Kariya Park suits couples who want a neat garden setting close to the city centre."
+   },
+   {
+    "q": "Can you photograph a wedding at a Mississauga banquet hall and still get outdoor portraits?",
+    "a": "Yes. I plan a portrait window before the reception at a park near your venue, so you are not crossing the city in formal clothes. The Credit River valley and the lakefront parks give us green space close to most parts of Mississauga."
+   },
+   {
+    "q": "Is Port Credit too busy on summer weekends?",
+    "a": "It can be crowded on warm weekend evenings, especially near the lighthouse and the pier. A weekday session, or an early morning start, gives us far more space. If the weekend is the only option, I pick quieter stretches of the shoreline nearby."
+   }
+  ]
+ },
+ {
+  "slug": "brampton",
+  "name": "Brampton",
+  "region": "Peel Region",
+  "answer": "I cover Brampton for weddings, pre-wedding shoots, family portraits and events. I'm Nabeel Rushdi, and 9thside is my Toronto-based studio. For outdoor photos, look at Gage Park downtown, Chinguacousy Park, Heart Lake Conservation Area, Professor's Lake, Eldorado Park on the Credit River and the trails at Claireville.",
+  "intro": "Brampton calls itself the Flower City, and its parks earn the name. Downtown has a compact historic core with brick buildings and Gage Park at its centre, while the neighbourhoods around it are stitched together by creek valleys, lakes and recreation trails. Many weddings held here are large celebrations spread over several days, so I think about backdrops that are quick to reach from home or the hall, with shade, parking and room for a big family group.",
+  "locations": [
+   {
+    "name": "Gage Park",
+    "type": "park",
+    "note": "The city's oldest park, with a gazebo, flower beds and mature trees beside downtown. In winter the skating trail and lights add atmosphere.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "wedding",
+     "proposal"
+    ]
+   },
+   {
+    "name": "Chinguacousy Park",
+    "type": "park",
+    "note": "A big multi-use park with gardens, a greenhouse, ponds and open hills. Lots of variety without having to move the car.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "graduation"
+    ]
+   },
+   {
+    "name": "Heart Lake Conservation Area",
+    "type": "trail",
+    "note": "Forest trails and a kettle lake in the north of the city. Tall trees give soft shade, and the shoreline opens up for wider views.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Professor's Lake",
+    "type": "waterfront",
+    "note": "A spring-fed lake with a sandy beach and a path around the water. Calm reflections on still evenings.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Eldorado Park",
+    "type": "park",
+    "note": "A wooded park on the Credit River with picnic lawns and riverbank spots. Shady, green and easygoing for family sessions.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Claireville Conservation Area",
+    "type": "trail",
+    "note": "Meadows, woodlots and long trails along the West Humber River. The open fields here glow in late evening light.",
+    "goodFor": [
+     "engagement",
+     "maternity",
+     "family"
+    ]
+   },
+   {
+    "name": "Downtown Brampton",
+    "type": "historic",
+    "note": "Heritage brick buildings, Garden Square and the old streets around Main and Queen give an urban contrast to park portraits.",
+    "goodFor": [
+     "engagement",
+     "headshot",
+     "graduation"
+    ]
+   }
+  ],
+  "seasons": "Spring and early summer are when the flower beds at Gage Park and Chinguacousy Park peak. July and August are hot, so shade and evening starts matter, especially in heavy outfits. Autumn colour arrives in the creek valleys through October. Winter brings early dusk and snow, with skating at Gage Park offering a cheerful setting for couples and families.",
+  "light": "Most Brampton parks are inland and tree lined, so the sun drops behind the canopy before the official sunset time. I start park sessions about ninety minutes before sunset, and use open spots like Claireville's meadows or the lake edge for the final warm light.",
+  "nearby": [
+   "mississauga",
+   "caledon",
+   "vaughan"
+  ],
+  "faqs": [
+   {
+    "q": "Where can we take wedding portraits near a Brampton banquet hall?",
+    "a": "It depends which part of the city the hall is in. Gage Park works for downtown, Chinguacousy Park for the east side, and Heart Lake for the north. I look at the drive times in your schedule and suggest the closest option with shade and parking."
+   },
+   {
+    "q": "Can you photograph at our home before the baraat or ceremony?",
+    "a": "Yes. Getting ready and family moments at home are an important part of many weddings here, and I plan for them. I look for window light and a clear corner of the house, and keep the family portrait list short so the morning stays on time."
+   },
+   {
+    "q": "What is a good Brampton location for a large family portrait?",
+    "a": "Chinguacousy Park and Eldorado Park both have wide lawns and room to spread out. Open shade is the priority with a large group, so everyone is evenly lit and nobody squints. Early evening tends to give the most comfortable light and temperature."
+   }
+  ]
+ },
+ {
+  "slug": "vaughan",
+  "name": "Vaughan",
+  "region": "York Region",
+  "answer": "Yes, Vaughan is part of the area I cover from Toronto. I'm Nabeel Rushdi of 9thside, and I photograph weddings, engagements and family portraits here. Strong outdoor options include the village of Kleinburg, the grounds of the McMichael gallery, Boyd Conservation Park, the Kortright Centre and North Maple Regional Park.",
+  "intro": "Vaughan mixes new and old in a way that works well on camera. Kleinburg is a small heritage village on a ridge above the Humber River, with old storefronts and tall pines. Below it, the river valley runs south through forest and conservation land. Further east, the towers of the Vaughan Metropolitan Centre give a clean modern skyline. The city is also home to a great many banquet halls and event venues, so it helps that green space for portraits is rarely far from the reception.",
+  "locations": [
+   {
+    "name": "Kleinburg village",
+    "type": "historic",
+    "note": "Heritage storefronts, a church spire and tree lined Islington Avenue. Small and walkable, with a quiet, old Ontario character.",
+    "goodFor": [
+     "engagement",
+     "wedding",
+     "family"
+    ]
+   },
+   {
+    "name": "McMichael Canadian Art Collection grounds",
+    "type": "trail",
+    "note": "Wooded grounds around the gallery with log and stone buildings, sculpture and paths above the Humber valley. Ask the gallery whether a photography permit is needed.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "family"
+    ]
+   },
+   {
+    "name": "Boyd Conservation Park",
+    "type": "park",
+    "note": "Riverside lawns and tall forest in the Humber valley. The open picnic areas make it practical for big groups.",
+    "goodFor": [
+     "family",
+     "wedding",
+     "engagement"
+    ]
+   },
+   {
+    "name": "Kortright Centre for Conservation",
+    "type": "trail",
+    "note": "Forest trails, meadows and boardwalks on a large conservation property. The maple woods are a rich backdrop in autumn.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   },
+   {
+    "name": "North Maple Regional Park",
+    "type": "park",
+    "note": "A newer hilltop park with open fields, a pond and wide sky. Unobstructed sunsets and very little clutter in the background.",
+    "goodFor": [
+     "engagement",
+     "maternity",
+     "family",
+     "proposal"
+    ]
+   },
+   {
+    "name": "William Granger Greenway",
+    "type": "trail",
+    "note": "A valley trail following the Humber River south from Kleinburg, with bridges, wildflower meadows and glimpses of the water.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Vaughan Metropolitan Centre",
+    "type": "urban",
+    "note": "New glass towers, wide plazas and the transit hub at the end of the subway line. Crisp lines for modern portraits.",
+    "goodFor": [
+     "headshot",
+     "engagement",
+     "graduation"
+    ]
+   }
+  ],
+  "seasons": "Autumn is the standout here, when the maple and oak woods of the Humber valley change colour through October. Late winter brings maple syrup season to the conservation areas, and fresh green follows by May. Summer foliage is dense and shady, helpful on hot wedding days. In winter, snow on the pines around Kleinburg is beautiful, though daylight ends early.",
+  "light": "The valley parks sit low, so direct sun leaves them well before sunset. I plan forest and river portraits for late afternoon, then move up to open ground such as North Maple for the last half hour of colour in the sky.",
+  "nearby": [
+   "brampton",
+   "richmond-hill",
+   "north-york"
+  ],
+  "faqs": [
+   {
+    "q": "Where should we go for portraits between our ceremony and a Vaughan reception?",
+    "a": "I look at the route between the two and pick something on the way. Boyd Conservation Park and the Humber trails suit Woodbridge venues, while Kleinburg works for the north end. Keeping the detour short matters more than chasing a famous spot."
+   },
+   {
+    "q": "Is Kleinburg good for engagement photos?",
+    "a": "Yes. The village is compact, so we can walk between the main street, side lanes and the wooded paths toward the valley in one session. Weekday evenings are quieter than weekends. It suits couples who want something classic and a little rural."
+   },
+   {
+    "q": "What happens if it rains on our session day in Vaughan?",
+    "a": "Light rain can look lovely with an umbrella under the trees, and the forest canopy gives some cover. For a portrait session, I would rather move the date than rush. On a wedding day, I plan covered backup spots at or near your venue in advance."
+   }
+  ]
+ },
+ {
+  "slug": "markham",
+  "name": "Markham",
+  "region": "York Region",
+  "answer": "Markham couples and families can book me for weddings, engagement sessions and portraits. I'm Nabeel Rushdi, a Toronto photographer working as 9thside. The best known photo locations are Main Street Unionville and Toogood Pond, followed by Milne Dam Conservation Park, Main Street Markham and the Markham side of Rouge National Urban Park.",
+  "intro": "Markham has two historic main streets and a surprising amount of water and woodland for a fast growing city. Unionville is the postcard: a curving street of nineteenth century buildings that leads toward Toogood Pond and its trail. Markham Village, further east, has its own brick storefronts and a slower pace. To the south and east, the Rouge River valley brings farmland, forest and open sky. The Civic Centre adds a modern note with its pond and clean architecture.",
+  "locations": [
+   {
+    "name": "Main Street Unionville",
+    "type": "historic",
+    "note": "A curving heritage street with painted wooden storefronts, a bandstand and old trees. Charming in every season and calmest on weekdays.",
+    "goodFor": [
+     "engagement",
+     "wedding",
+     "family",
+     "proposal"
+    ]
+   },
+   {
+    "name": "Toogood Pond Park",
+    "type": "park",
+    "note": "A pond circled by a walking trail, with reeds, willows and footbridges. Reflections are strongest on calm mornings.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity",
+     "wedding"
+    ]
+   },
+   {
+    "name": "Milne Dam Conservation Park",
+    "type": "park",
+    "note": "A large reservoir on the Rouge River with wooded shoreline, trails and wide lawns that suit bigger groups.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Main Street Markham",
+    "type": "historic",
+    "note": "The older village core, with brick storefronts and heritage homes on the side streets. Quieter than Unionville with a similar period look.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "headshot"
+    ]
+   },
+   {
+    "name": "Rouge National Urban Park",
+    "type": "trail",
+    "note": "Farm fields, forest and river valley on the city's eastern edge. Big skies and a real sense of countryside.",
+    "goodFor": [
+     "engagement",
+     "maternity",
+     "family"
+    ]
+   },
+   {
+    "name": "Markham Civic Centre",
+    "type": "urban",
+    "note": "Modern brick and glass architecture set beside a large pond. A formal, tidy setting close to the middle of the city.",
+    "goodFor": [
+     "wedding",
+     "graduation",
+     "headshot",
+     "engagement"
+    ]
+   },
+   {
+    "name": "Markham Museum grounds",
+    "type": "historic",
+    "note": "A village of relocated heritage buildings on open grounds, with weathered wood, old brick and quiet lanes. Confirm with the museum whether a photography permit is needed.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "family"
+    ]
+   }
+  ],
+  "seasons": "Unionville dresses up for every season, with flowers on the street in summer and lights in December. Toogood Pond is greenest in June and turns amber by mid October. The Rouge valley farmland is at its best around harvest under low autumn sun. Winter can freeze the pond, and fresh snow on Main Street looks wonderful at dusk.",
+  "light": "Main Street Unionville runs roughly north to south, so one side is shaded for much of the day, which is handy. I like to begin on the street in late afternoon and finish at the pond as the sun drops behind the trees.",
+  "nearby": [
+   "richmond-hill",
+   "scarborough",
+   "pickering"
+  ],
+  "faqs": [
+   {
+    "q": "Can we do both Main Street Unionville and Toogood Pond in one session?",
+    "a": "Yes, and it is the natural pairing. The pond is a short walk north of the main street, so there is no driving in between. I plan about half the time in each, starting wherever the light is kinder that day."
+   },
+   {
+    "q": "Where can we take photos in Markham in winter?",
+    "a": "Main Street Unionville holds up well in cold weather because the buildings give colour when the trees are bare. Short outdoor stretches with warm-up breaks keep everyone comfortable. The Civic Centre is another good option on a bright winter afternoon."
+   },
+   {
+    "q": "Is Unionville too crowded for wedding portraits on a Saturday?",
+    "a": "Summer Saturdays are busy, with shoppers, diners and often other wedding parties. It still works if we keep the group small and move quickly, or use the side streets and the path toward the pond. With a large wedding party, I would suggest a roomier park instead."
+   }
+  ]
+ },
+ {
+  "slug": "scarborough",
+  "name": "Scarborough",
+  "region": "City of Toronto",
+  "answer": "Scarborough has some of the most dramatic scenery in the city, and I cover all of it. I'm Nabeel Rushdi of 9thside, a Toronto wedding and portrait photographer. Top places for photos are Bluffer's Park below the bluffs, Guild Park and Gardens, Rosetta McClain Gardens, Rouge Beach and Thomson Memorial Park.",
+  "intro": "The east end of Toronto is defined by its shoreline. The Scarborough Bluffs rise in pale cliffs above Lake Ontario, with a sand beach and marina at their base and lookout parks along the top. Inland, the Rouge and Highland Creek valleys cut deep green corridors through the suburbs. Then there is Guild Park, where stone columns and arches rescued from demolished downtown buildings stand among the trees. This corner of the city rewards a slightly longer drive.",
+  "locations": [
+   {
+    "name": "Bluffer's Park",
+    "type": "waterfront",
+    "note": "Sand beach and marina at the foot of the pale cliffs. The scale of the bluffs behind you makes simple portraits feel grand.",
+    "goodFor": [
+     "engagement",
+     "wedding",
+     "proposal",
+     "family"
+    ]
+   },
+   {
+    "name": "Guild Park and Gardens",
+    "type": "historic",
+    "note": "Salvaged stone arches, columns and a Greek style stage set in gardens above the lake. Find out ahead whether a photography permit is needed.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "graduation",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Rosetta McClain Gardens",
+    "type": "garden",
+    "note": "Formal flower beds, a rose garden, pergolas and stone paths on the bluff top, with glimpses of the lake through the trees.",
+    "goodFor": [
+     "engagement",
+     "maternity",
+     "family",
+     "proposal"
+    ]
+   },
+   {
+    "name": "Rouge Beach",
+    "type": "waterfront",
+    "note": "Where the Rouge River meets the lake inside Rouge National Urban Park. Marsh, sandbar and a railway bridge give it a wild edge.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Thomson Memorial Park",
+    "type": "park",
+    "note": "A long valley park with mature trees, open lawns and a small heritage museum village. Easy access and plenty of shade.",
+    "goodFor": [
+     "family",
+     "wedding",
+     "engagement"
+    ]
+   },
+   {
+    "name": "Morningside Park",
+    "type": "trail",
+    "note": "Deep forest along Highland Creek with trails, bridges and picnic meadows. A strong choice in the east end for fall colour.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Albert Campbell Square",
+    "type": "urban",
+    "note": "The plaza beside the Scarborough Civic Centre, with its bold white modernist architecture. Clean lines for graduation and headshot sessions.",
+    "goodFor": [
+     "graduation",
+     "headshot",
+     "wedding"
+    ]
+   }
+  ],
+  "seasons": "Summer is beach season at the bluffs, with bright blue water on clear days and big crowds on weekends. The gardens peak from June into September. October lights up Morningside and the Rouge valley. Winter is quiet and striking, with ice along the shore and bare cliffs under low sun, though the wind off the lake is sharp.",
+  "light": "The bluffs face roughly south and east, so morning sun lights the cliffs and the beach, while the cliffs can shade the sand late in the day. For sunset colour, the bluff top gardens and open parks inland are the better choice.",
+  "nearby": [
+   "toronto",
+   "markham",
+   "pickering"
+  ],
+  "faqs": [
+   {
+    "q": "Is Bluffer's Park hard to get to for a photo session?",
+    "a": "There is one road down to the beach, and parking fills quickly on warm weekends. I suggest weekday sessions or an early morning start in summer. Allow extra time to walk from the car to the beach, especially in formal clothes or heels."
+   },
+   {
+    "q": "Can we take photos at the top of the Scarborough Bluffs?",
+    "a": "Yes, from the parks along the top, where there are lookouts and gardens. I keep everyone well back from the cliff edge and behind any barriers, because the bluffs erode and are unstable. The view from below at the beach is often the stronger photograph anyway."
+   },
+   {
+    "q": "Is Guild Park good for wedding portraits?",
+    "a": "It is one of the most distinctive settings in Toronto, with carved stone fragments that feel like old ruins. It is popular, so expect other groups on Saturdays. Check ahead whether a permit is needed, and I will plan a route through the gardens."
+   }
+  ]
+ },
+ {
+  "slug": "etobicoke",
+  "name": "Etobicoke",
+  "region": "City of Toronto",
+  "answer": "Etobicoke is an easy trip for me. I'm Nabeel Rushdi of 9thside, based in Toronto, and I cover the area for weddings and portraits. Go to Humber Bay Park for the skyline, James Gardens for flowers and terraces, and Colonel Samuel Smith Park or Marie Curtis Park for quiet shoreline.",
+  "intro": "Etobicoke is where you go for the classic view of the Toronto skyline across the water. Humber Bay's parks push out into the lake on rocky points, and the white arch bridge at the river mouth is a landmark in its own right. Away from the shore, the Humber River and Mimico Creek valleys hold gardens, woods and old stone bridges. The south end has a lakeside feel in Mimico and Long Branch, while the north is greener and more residential.",
+  "locations": [
+   {
+    "name": "Humber Bay Park",
+    "type": "waterfront",
+    "note": "Rocky points, ponds and meadows reaching into the lake, with the downtown skyline lined up across the bay to the east.",
+    "goodFor": [
+     "engagement",
+     "proposal",
+     "wedding",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Humber Bay Arch Bridge",
+    "type": "urban",
+    "note": "A white steel arch footbridge over the mouth of the Humber River. Graphic shapes overhead and the lake on one side.",
+    "goodFor": [
+     "engagement",
+     "proposal",
+     "graduation"
+    ]
+   },
+   {
+    "name": "James Gardens",
+    "type": "garden",
+    "note": "Terraced flower beds, spring-fed pools, stone paths and a gazebo above the Humber. Ask the city whether a photography permit is needed here.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "maternity",
+     "family"
+    ]
+   },
+   {
+    "name": "Colonel Samuel Smith Park",
+    "type": "waterfront",
+    "note": "A quiet lakefront park with a marina, cobble beaches and wetlands, next to the handsome old brick buildings of a college campus.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "graduation"
+    ]
+   },
+   {
+    "name": "Centennial Park",
+    "type": "park",
+    "note": "A very large park with a conservatory, ponds and a hill. Its cherry trees bloom in spring, often with smaller crowds than High Park.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Marie Curtis Park",
+    "type": "waterfront",
+    "note": "Sand beach and tall trees where Etobicoke Creek meets the lake, right on the Mississauga border. Peaceful on weekdays.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Étienne Brûlé Park",
+    "type": "trail",
+    "note": "A riverside path along the Humber near the Old Mill bridge, with stone arches, small weirs and heavy tree cover.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "wedding"
+    ]
+   }
+  ],
+  "seasons": "Spring brings cherry blossom to Centennial Park and bulbs to James Gardens. Summer sunsets turn the downtown towers gold when seen from Humber Bay. In autumn, salmon run up the Humber and the valley trees change colour around the Old Mill bridge. Winter gives clear, crisp skyline views and ice on the rocks, with a cold wind at the shore.",
+  "light": "Because the skyline lies to the east of Humber Bay, the setting sun behind the camera lights the towers warmly in the last hour of the day. That is the time to book. Sunrise works too, with the sun coming up near the city for silhouettes.",
+  "nearby": [
+   "toronto",
+   "mississauga",
+   "north-york"
+  ],
+  "faqs": [
+   {
+    "q": "Where is the best Toronto skyline view for engagement photos?",
+    "a": "Humber Bay Park is my first suggestion from the west side. The towers sit across open water with rocks and grasses in the foreground. Come for the last hour before sunset, when the buildings catch the light, and stay a little after for the city lights."
+   },
+   {
+    "q": "Is James Gardens suitable for a small wedding party?",
+    "a": "It suits small groups well, with terraces, pools and paths that give several looks in a short walk. It is a popular garden in peak season, so check whether a permit is needed and consider a weekday or an earlier time."
+   },
+   {
+    "q": "Can we combine a waterfront and a garden location in Etobicoke?",
+    "a": "Yes. James Gardens and Humber Bay are a short drive apart along the Humber valley, so pairing them is realistic in one session. I would start in the garden while the sun is higher and finish at the lake for the skyline at sunset."
+   }
+  ]
+ },
+ {
+  "slug": "north-york",
+  "name": "North York",
+  "region": "City of Toronto",
+  "answer": "Yes, I cover North York. I'm Nabeel Rushdi, and through 9thside I photograph weddings, couples, families and graduates across Toronto. In this part of the city, the best known photo locations are Edwards Gardens and the Toronto Botanical Garden, Sunnybrook Park, Aga Khan Park, Earl Bales Park and Mel Lastman Square.",
+  "intro": "North York is greener than its towers suggest. The Don River and its branches run through the area in wide ravines, and some of the city's finest gardens sit along them. Edwards Gardens steps down a valley in terraces of flowers and rockery, with the botanical garden at its gate. Yonge Street has its own skyline of condominiums and a civic square with a reflecting pool. For graduates, the university and college campuses here add brick, glass and wide lawns to the mix.",
+  "locations": [
+   {
+    "name": "Edwards Gardens",
+    "type": "garden",
+    "note": "A former estate with rock gardens, a creek, wooden bridges and sweeping lawns. Check with the city whether a photography permit is needed.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Toronto Botanical Garden",
+    "type": "garden",
+    "note": "Themed contemporary gardens beside Edwards Gardens, with clipped hedges, perennials and modern architecture for a polished look.",
+    "goodFor": [
+     "engagement",
+     "maternity",
+     "wedding"
+    ]
+   },
+   {
+    "name": "Sunnybrook Park",
+    "type": "park",
+    "note": "Broad fields and tall forest in the Don valley. Lots of room for groups and deep shade on hot days.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Aga Khan Park",
+    "type": "garden",
+    "note": "A formal garden with reflecting pools, rows of trees and pale stone between two striking buildings. Check first whether a photography permit is needed on site.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "graduation"
+    ]
+   },
+   {
+    "name": "Mel Lastman Square",
+    "type": "urban",
+    "note": "A civic square on Yonge Street with a reflecting pool and a high-rise backdrop. In winter it becomes a skating rink.",
+    "goodFor": [
+     "graduation",
+     "engagement",
+     "headshot"
+    ]
+   },
+   {
+    "name": "Earl Bales Park",
+    "type": "park",
+    "note": "Hilltop lawns and wooded slopes above the West Don River. It has a ski hill in winter, so the views are wide.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Downsview Park",
+    "type": "park",
+    "note": "A large urban park on former airfield land with a pond, young forest and long open sightlines under a big sky.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   },
+   {
+    "name": "York University Keele campus",
+    "type": "urban",
+    "note": "Modern buildings, a central common and tree lined walks. A natural choice for graduation portraits in cap and gown.",
+    "goodFor": [
+     "graduation",
+     "headshot"
+    ]
+   }
+  ],
+  "seasons": "Edwards Gardens moves through spring bulbs, rhododendrons, summer perennials and then fiery maples, so the same path looks different every month. The Don valley trails are thick and green in July. Convocation seasons in June and October fill the campuses with gowns. Winter strips things back to evergreens, stone and snow, which suits simple, quiet portraits.",
+  "light": "The ravine gardens lose direct sun early, so I aim for mid to late afternoon there, when light still reaches the terraces. Open places such as Downsview Park and Earl Bales hold the sun longer and are better for the final hour.",
+  "nearby": [
+   "toronto",
+   "vaughan",
+   "markham"
+  ],
+  "faqs": [
+   {
+    "q": "Where can we take graduation photos in North York?",
+    "a": "Your own campus comes first, for the buildings and signs that mean something to you. After that, Mel Lastman Square and Edwards Gardens add variety. I suggest a weekday outside convocation week if you want the campus mostly to yourself."
+   },
+   {
+    "q": "Is Edwards Gardens a good choice for wedding portraits?",
+    "a": "It is one of the most popular garden settings in Toronto, for good reason. Because it is in demand, find out early whether a permit is needed and what the rules are for wedding parties. Saturdays in summer are busy, so I plan a clear route and a tight portrait list."
+   },
+   {
+    "q": "Where can we go for family photos that is easy for grandparents?",
+    "a": "I look for level ground, seating and shade close to where you park. Mel Lastman Square is flat and near transit, and the upper lawns at Edwards Gardens are gentler than the valley paths. Short walking distances mean nobody is tired before we begin."
+   }
+  ]
+ },
+ {
+  "slug": "richmond-hill",
+  "name": "Richmond Hill",
+  "region": "York Region",
+  "answer": "Richmond Hill is one of the areas I cover north of the city. I'm Nabeel Rushdi of 9thside, a Toronto-based wedding and portrait photographer. For photos here, start with Mill Pond Park, then consider Richmond Green, Lake Wilcox Park, Phyllis Rawlinson Park and the grounds of the David Dunlap Observatory.",
+  "intro": "Richmond Hill climbs from the suburbs up onto the Oak Ridges Moraine, and the landscape changes as you go north. In the older centre, Mill Pond sits in a wooded hollow not far from the heritage storefronts on Yonge Street. Further up, kettle lakes such as Lake Wilcox and Bond Lake sit among rolling hills and forest. There are old farm fields, a historic observatory dome on a hilltop and plenty of quiet trails. It feels calmer than the city to the south.",
+  "locations": [
+   {
+    "name": "Mill Pond Park",
+    "type": "park",
+    "note": "A pond ringed by willows and maples, with paths and small bridges around the water. Compact and very pretty in autumn.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "wedding",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Richmond Green",
+    "type": "park",
+    "note": "A large park with a pond, gardens and wide lawns. Flat, accessible and well suited to big family groups.",
+    "goodFor": [
+     "family",
+     "wedding",
+     "graduation"
+    ]
+   },
+   {
+    "name": "Lake Wilcox Park",
+    "type": "waterfront",
+    "note": "A lakefront park with a boardwalk, promenade and beach on a large kettle lake. Open water views and soft colour at dusk.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "proposal",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Phyllis Rawlinson Park",
+    "type": "park",
+    "note": "Former farmland with rolling meadows, a pond and woodlots. It gives a countryside look without leaving town.",
+    "goodFor": [
+     "engagement",
+     "maternity",
+     "family"
+    ]
+   },
+   {
+    "name": "David Dunlap Observatory Park",
+    "type": "historic",
+    "note": "A white observatory dome and a stately stone administration building on a hilltop, surrounded by meadow and forest.",
+    "goodFor": [
+     "engagement",
+     "wedding",
+     "graduation"
+    ]
+   },
+   {
+    "name": "Oak Ridges Corridor Conservation Reserve",
+    "type": "trail",
+    "note": "Long trails through meadow, wetland and forest between kettle lakes. Natural, unhurried and very green in early summer.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Yonge Street village core",
+    "type": "historic",
+    "note": "The old downtown stretch of Yonge Street, with church spires and heritage brick storefronts that give a small town feel.",
+    "goodFor": [
+     "engagement",
+     "headshot",
+     "family"
+    ]
+   }
+  ],
+  "seasons": "Mill Pond is the autumn favourite, when the maples around the water turn and reflect on a still day. Late spring brings blossom and goslings. Summer evenings at Lake Wilcox are long and warm, with people out on the boardwalk. In winter the pond freezes, snow sits on the willows and the hills to the north hold their snow longer than the city.",
+  "light": "Mill Pond sits in a hollow, so the light fades there early. I schedule it first, in late afternoon, and save Lake Wilcox or an open meadow for the final stretch, where the sky stays bright for longer.",
+  "nearby": [
+   "markham",
+   "vaughan",
+   "aurora"
+  ],
+  "faqs": [
+   {
+    "q": "Is Mill Pond Park good for engagement photos?",
+    "a": "Yes, especially in October. The loop around the pond is short, so we get water, trees and bridges without much walking. It is a well loved neighbourhood park, so weekday evenings are calmer than weekend afternoons during peak colour."
+   },
+   {
+    "q": "Where can we find open, countryside style scenery in Richmond Hill?",
+    "a": "Head north. Phyllis Rawlinson Park has rolling meadows, and the Oak Ridges trails pass through fields and wetland. These spots suit relaxed sessions with space to walk. Wear shoes you can manage on grass and gravel, and bring the dress shoes along."
+   },
+   {
+    "q": "Can we take photos at the David Dunlap Observatory?",
+    "a": "The surrounding park is public and the dome makes a striking background from the lawns. Access to the buildings themselves is a separate matter. Check with the city about current hours and whether a photography permit is needed before we plan around it."
+   }
+  ]
+ },
+ {
+  "slug": "oakville",
+  "name": "Oakville",
+  "region": "Halton Region",
+  "answer": "The best places for photos in Oakville are along the lake: Gairloch Gardens, Lakeside Park, the Erchless Estate grounds and Bronte Heritage Waterfront Park, with Bronte Creek Provincial Park and Lions Valley Park for forest. I'm Nabeel Rushdi of 9thside, a Toronto photographer, and I travel here for weddings, engagements and family sessions.",
+  "intro": "Oakville has kept its old lakeside town at the centre. Two harbours, one downtown and one in Bronte, bring sailboats, piers and lighthouses into the picture. Between them runs a shoreline of small parks and gardens with mature trees and stone walls. Downtown, Lakeshore Road is lined with heritage buildings, and the streets south of it hold some of the oldest houses in town. Head north and Sixteen Mile Creek has carved a steep wooded valley that feels far from any street.",
+  "locations": [
+   {
+    "name": "Gairloch Gardens",
+    "type": "garden",
+    "note": "A lakeside estate garden with rose beds, a pond, stone walls and big trees. Ask the town whether a photography permit is needed.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "maternity",
+     "family"
+    ]
+   },
+   {
+    "name": "Lakeside Park",
+    "type": "waterfront",
+    "note": "A small park beside Oakville Harbour with a bandstand, pier views and old trees. Heritage buildings sit along its edge.",
+    "goodFor": [
+     "engagement",
+     "wedding",
+     "family",
+     "proposal"
+    ]
+   },
+   {
+    "name": "Erchless Estate",
+    "type": "historic",
+    "note": "The grounds of a nineteenth century family estate above the harbour, home to the town museum, with gardens and lake views.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Bronte Heritage Waterfront Park",
+    "type": "waterfront",
+    "note": "Boardwalk, marina and a long breakwater at Bronte Harbour. Boats and open horizon give it a breezy, nautical feel.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "proposal"
+    ]
+   },
+   {
+    "name": "Bronte Creek Provincial Park",
+    "type": "trail",
+    "note": "A deep ravine, open meadows and a heritage farm on the town's western edge. The wide fields glow in the evening.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Coronation Park",
+    "type": "waterfront",
+    "note": "A broad lakefront park with a pebble shore and big lawns. There is plenty of space for large family groups.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Downtown Oakville",
+    "type": "historic",
+    "note": "Lakeshore Road and the side streets around it, with brick storefronts, church towers and tree lined residential blocks.",
+    "goodFor": [
+     "engagement",
+     "headshot",
+     "family"
+    ]
+   },
+   {
+    "name": "Lions Valley Park",
+    "type": "trail",
+    "note": "A wooded valley on Sixteen Mile Creek with a shallow rocky river, tall shale banks and trails. Lovely in October.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   }
+  ],
+  "seasons": "Summer is harbour season, with boats in the water and gardens in bloom at Gairloch. Autumn colour comes to the creek valleys first and the lakefront a little later. Spring can be cool by the water well into May, so bring a layer. Winter storms throw spray onto the piers and coat them in ice, and the downtown streets are lit for the holidays.",
+  "light": "The shoreline faces roughly southeast, so sunrise over the lake is the showpiece and worth the early alarm. In the evening the sun sets inland, and the lakefront parks get soft, shaded light with pastel skies over the water.",
+  "nearby": [
+   "burlington",
+   "mississauga",
+   "milton"
+  ],
+  "faqs": [
+   {
+    "q": "Where should we take engagement photos in Oakville?",
+    "a": "Gairloch Gardens and Lakeside Park are the two classics, and they are close enough to combine. For a harbour feel, Bronte is the better pick. For forest and river, Lions Valley Park gives a completely different look from the lakefront."
+   },
+   {
+    "q": "Is Gairloch Gardens available for wedding portraits?",
+    "a": "It is a popular spot for wedding parties, and the town manages its use. Ask the town early whether a photography permit is needed for your date and group size. If it is not available, the nearby lakefront parks offer similar trees and water views."
+   },
+   {
+    "q": "How windy is the Oakville lakefront for photos?",
+    "a": "It is often breezy, and cooler than a few blocks inland. That can add movement to a veil or dupatta, but it also means hair pins and a wrap are worth bringing. On very windy days, I move portraits to sheltered gardens or the creek valley."
+   }
+  ]
+ },
+ {
+  "slug": "burlington",
+  "name": "Burlington",
+  "region": "Halton Region",
+  "answer": "Burlington is within reach for 9thside, and I'm happy to travel there from Toronto for weddings, engagement sessions and family portraits. I'm Nabeel Rushdi. Well known photo locations include Spencer Smith Park and the Brant Street Pier, Royal Botanical Gardens, Paletta Lakefront Park, LaSalle Park and Mount Nemo on the escarpment.",
+  "intro": "Burlington sits where Lake Ontario meets the Niagara Escarpment, so you get two very different landscapes in one small city. Downtown, a long waterfront park and a curving pier look out over the lake. Along the north shore of the harbour are sheltered parks and one of the country's great botanical gardens. A short drive north, the land rises into limestone cliffs, cedar forest and farm country, with views back down toward the water.",
+  "locations": [
+   {
+    "name": "Spencer Smith Park",
+    "type": "waterfront",
+    "note": "The downtown waterfront promenade, with lawns, willows, a pond and a row of cherry trees that bloom in spring.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "wedding",
+     "proposal"
+    ]
+   },
+   {
+    "name": "Brant Street Pier",
+    "type": "waterfront",
+    "note": "A curving pier with a beacon tower reaching into the lake. Strong lines, open sky and water on every side.",
+    "goodFor": [
+     "engagement",
+     "proposal",
+     "wedding"
+    ]
+   },
+   {
+    "name": "Royal Botanical Gardens",
+    "type": "garden",
+    "note": "Extensive formal gardens including Hendrie Park and the Rock Garden. Check whether a photography permit or admission is needed.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "maternity",
+     "family"
+    ]
+   },
+   {
+    "name": "Paletta Lakefront Park",
+    "type": "park",
+    "note": "A restored lakeside mansion, formal gardens, a creek and woodland trails. Check whether a photography permit is needed before you plan.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "family"
+    ]
+   },
+   {
+    "name": "LaSalle Park",
+    "type": "waterfront",
+    "note": "A sheltered harbourside park with a historic pavilion, tall trees and a marina. Swans often gather here in winter.",
+    "goodFor": [
+     "wedding",
+     "family",
+     "engagement"
+    ]
+   },
+   {
+    "name": "Mount Nemo Conservation Area",
+    "type": "trail",
+    "note": "Cliff edge lookouts on the escarpment, with old cedars, rock crevices and long views over farmland.",
+    "goodFor": [
+     "engagement",
+     "proposal",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Beachway Park",
+    "type": "waterfront",
+    "note": "A long natural sand beach with dunes and grasses along the lake. Simple, open and bright, with nothing to distract.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Lowville Park",
+    "type": "park",
+    "note": "A rural park on Bronte Creek below the escarpment, with a shallow stony river and big shade trees.",
+    "goodFor": [
+     "family",
+     "engagement",
+     "maternity"
+    ]
+   }
+  ],
+  "seasons": "Cherry trees flower along Spencer Smith Park for a short spell in spring, and the botanical gardens follow with lilacs, irises and roses. Summer belongs to the beach and the pier. The escarpment is the reason to come in October, when the forest below the cliffs turns. Winter brings lights to the waterfront and swans to the harbour.",
+  "light": "The downtown waterfront looks east and south across the lake, so mornings are bright on the pier and evenings are softer, with the sun setting behind the city. Escarpment lookouts are exposed, and midday light there is harsh, so I go early or late.",
+  "nearby": [
+   "oakville",
+   "hamilton",
+   "milton"
+  ],
+  "faqs": [
+   {
+    "q": "Can we take wedding photos at Royal Botanical Gardens?",
+    "a": "The gardens set their own rules for photography sessions, so contact them directly for current details on your date. Once you have confirmation, I plan a route through the garden areas that look best that month, and keep walking distances sensible for the group."
+   },
+   {
+    "q": "Is the Brant Street Pier good for photos at night?",
+    "a": "Yes. The pier is lit after dark and the beacon makes a strong focal point, with the city lights behind. I bring lighting for portraits at dusk, which is the sweet spot, when there is still colour in the sky and the lamps are on."
+   },
+   {
+    "q": "Can we do escarpment and waterfront photos on the same day?",
+    "a": "It is possible, since Mount Nemo and downtown are a reasonable drive apart, but it needs time. For an engagement session I would allow a longer booking. On a wedding day, I recommend choosing one so the schedule stays relaxed."
+   }
+  ]
+ },
+ {
+  "slug": "milton",
+  "name": "Milton",
+  "region": "Halton Region",
+  "answer": "For photos in Milton, the Niagara Escarpment is the draw: Rattlesnake Point, Kelso, Crawford Lake and Hilton Falls conservation areas, plus the Mill Pond and historic Main Street in town. I'm Nabeel Rushdi of 9thside, a Toronto wedding and portrait photographer, and I travel here for weddings, engagements and family sessions.",
+  "intro": "Milton lies at the foot of the Niagara Escarpment, and the cliffs are visible from much of the town. The conservation areas along the ridge offer lookouts, cedar forest, a waterfall and a deep, still lake ringed by boardwalk. Down in the old town, a mill pond and a main street of Victorian brick buildings keep a small town character, even as new neighbourhoods spread across the farmland around them. It is a strong choice for couples who want landscape more than cityscape.",
+  "locations": [
+   {
+    "name": "Rattlesnake Point Conservation Area",
+    "type": "trail",
+    "note": "Limestone cliffs with lookouts over the valley and farmland below. Twisted cedars and bare rock give a rugged feel.",
+    "goodFor": [
+     "engagement",
+     "proposal",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Kelso Conservation Area",
+    "type": "waterfront",
+    "note": "A lake and beach beneath the escarpment cliffs, with trails to the top. Water and rock face in a single frame.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Crawford Lake Conservation Area",
+    "type": "trail",
+    "note": "A still, deep lake circled by a wooden boardwalk through cedar forest. Sheltered, shaded and reflective on calm days.",
+    "goodFor": [
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Hilton Falls Conservation Area",
+    "type": "trail",
+    "note": "A forest hike to a waterfall beside old mill ruins. Best for couples comfortable walking a while in outdoor shoes.",
+    "goodFor": [
+     "engagement",
+     "proposal"
+    ]
+   },
+   {
+    "name": "Mill Pond",
+    "type": "park",
+    "note": "A pond in the old town with a gazebo, a walking loop and willows, set beside Rotary Park. Easy and central.",
+    "goodFor": [
+     "wedding",
+     "engagement",
+     "family",
+     "maternity"
+    ]
+   },
+   {
+    "name": "Main Street, downtown Milton",
+    "type": "historic",
+    "note": "Victorian brick storefronts and a traditional small town streetscape. A good contrast to the cliffs and forest nearby.",
+    "goodFor": [
+     "engagement",
+     "headshot",
+     "family"
+    ]
+   },
+   {
+    "name": "Victoria Park and Town Hall",
+    "type": "historic",
+    "note": "A leafy square beside the stone town hall, a former county courthouse. Formal, shaded and steps from Main Street.",
+    "goodFor": [
+     "wedding",
+     "graduation",
+     "family"
+    ]
+   }
+  ],
+  "seasons": "October is the busiest time on the escarpment, when the forest canopy seen from the lookouts turns red and orange. Check ahead whether a reservation is needed then. Summer is lush and good for the lake and waterfall. Spring trails are muddy but the falls run strong. Winter turns the cliffs icy and the town quiet under snow.",
+  "light": "The lookouts are open to the sky, so the hour before sunset gives warm, low light and long views. Forest locations such as Crawford Lake and Hilton Falls are dim under the canopy, and I prefer them in the brighter middle part of the afternoon.",
+  "nearby": [
+   "oakville",
+   "burlington",
+   "halton-hills"
+  ],
+  "faqs": [
+   {
+    "q": "Are the Milton escarpment lookouts safe for a session in wedding clothes?",
+    "a": "Yes, with care. I work at the fenced lookouts and on flat rock set back from the edge, never at the drop itself. Trails are uneven, so bring sturdy shoes for the walk and change at the spot. A helper to carry the dress hem is useful."
+   },
+   {
+    "q": "Do we need to book ahead to visit the conservation areas?",
+    "a": "Conservation areas set their own entry and photography rules, and these can change by season. Check the conservation authority's website for your date, including whether a reservation or a photography permit is needed. I build the timeline once access is confirmed."
+   },
+   {
+    "q": "Is there somewhere in Milton that does not involve a hike?",
+    "a": "The Mill Pond is flat and central, with water, trees and a gazebo. Main Street and Victoria Park are close by for a heritage look. Together they make a full session with very little walking, which suits families and older relatives."
+   }
+  ]
+ }
 ]

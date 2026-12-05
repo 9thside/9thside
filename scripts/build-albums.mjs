@@ -91,6 +91,8 @@ async function buildAlbum(slug) {
     location: meta.location ?? '',
     description: meta.description ?? '',
     order: meta.order ?? 0,
+    // What the album shows (e.g. nikkah, mehndi, proposal): used to match photos to pages.
+    shows: meta.shows ?? [],
     cover,
     hero,
     featured: featured.length ? featured : photos.slice(0, 8),

@@ -148,6 +148,14 @@ export default function HomePage() {
             and events.
           </p>
           <p className="prose-body mt-4 text-ink/65">Serving {areasServed.slice(0, 10).join(', ')} and the wider GTA.</p>
+          <p className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
+            <Link href="/photography" className="link-line">
+              Every kind of photography
+            </Link>
+            <Link href="/locations" className="link-line">
+              Areas served
+            </Link>
+          </p>
         </Reveal>
         <Reveal delay={0.1}>
           <div className="flex items-end justify-between border-b border-ink/15 pb-5">

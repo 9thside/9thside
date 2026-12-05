@@ -84,7 +84,7 @@ export const cityServices: CityService[] = [
     noun: 'engagement photographer',
     heading: ['Just the', 'two of you.'],
     locationKey: 'engagement',
-    categories: ['couples'],
+    categories: ['couples', 'wedding'],
     enquiryType: 'Engagement',
     parent: { href: '/services/engagement-photography', label: 'Engagement & couples photography' },
     answer: (c) =>
@@ -113,7 +113,7 @@ export const cityServices: CityService[] = [
     noun: 'proposal photographer',
     heading: ['The moment,', 'unnoticed.'],
     locationKey: 'proposal',
-    categories: ['couples'],
+    categories: ['couples', 'wedding'],
     enquiryType: 'Engagement',
     parent: { href: '/photography/proposal-photography', label: 'Proposal photography' },
     answer: (c) =>

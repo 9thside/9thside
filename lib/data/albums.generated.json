@@ -8,6 +8,11 @@
    "location": "",
    "description": "Sunlit park greens, a stone mansion with formal gardens and a long reflecting pool, then bold red against pale limestone.",
    "order": 1,
+   "shows": [
+    "mehndi",
+    "walima",
+    "wedding-portraits"
+   ],
    "cover": {
     "file": "30.jpg",
     "src": "/photos/m-r/30.jpg",
@@ -349,6 +354,10 @@
    "location": "",
    "description": "Moody overcast light by a lake, deep red and gold against dark green willows, tender and quietly joyful.",
    "order": 2,
+   "shows": [
+    "pre-shoot",
+    "reception"
+   ],
    "cover": {
     "file": "13.jpg",
     "src": "/photos/t-z/13.jpg",
@@ -634,6 +643,10 @@
    "location": "",
    "description": "A park gazebo strewn with rose petals, a leafy trail, then downtown towers and brick lanes in soft daylight; relaxed and affectionate.",
    "order": 3,
+   "shows": [
+    "proposal",
+    "couples"
+   ],
    "cover": {
     "file": "17.jpg",
     "src": "/photos/h-a/17.jpg",
@@ -943,6 +956,11 @@
    "location": "",
    "description": "Bright lakeside sand, a tulip-ringed gazebo and a farm with a red barn and old tree swing, sunny and playful.",
    "order": 4,
+   "shows": [
+    "proposal",
+    "nikkah",
+    "walima"
+   ],
    "cover": {
     "file": "15.jpg",
     "src": "/photos/o-h/15.jpg",
@@ -1260,6 +1278,10 @@
    "location": "",
    "description": "Overcast lakeshore rocks and a purple sari, a graffiti tunnel, then golden backlight on a bride in yellow silk.",
    "order": 5,
+   "shows": [
+    "hindu-ceremony",
+    "pre-shoot"
+   ],
    "cover": {
     "file": "25.jpg",
     "src": "/photos/s-d/25.jpg",
@@ -1553,6 +1575,9 @@
    "location": "",
    "description": "Deep red and black velvet against garden greens, a vine-covered pergola and a rocky waterfall in soft overcast light.",
    "order": 6,
+   "shows": [
+    "wedding-portraits"
+   ],
    "cover": {
     "file": "09.jpg",
     "src": "/photos/n-h/09.jpg",
@@ -1814,6 +1839,9 @@
    "location": "",
    "description": "Soft dusk light on an old railway platform, hot pink and jewel-toned embroidery, and warm family closeness.",
    "order": 7,
+   "shows": [
+    "mehndi"
+   ],
    "cover": {
     "file": "19.jpg",
     "src": "/photos/s/19.jpg",
@@ -2067,6 +2095,9 @@
    "location": "",
    "description": "Golden evening on a country lawn, glowing marquee letters, a red carpet, then lanterns and fireworks against a deep blue dusk.",
    "order": 8,
+   "shows": [
+    "proposal"
+   ],
    "cover": {
     "file": "04.jpg",
     "src": "/photos/m-v/04.jpg",
@@ -2280,6 +2311,10 @@
    "location": "",
    "description": "Silver and emerald against summer greenery, weathered log walls and tall columns, with soft shade and close, tender portraits.",
    "order": 9,
+   "shows": [
+    "nikkah",
+    "pre-shoot"
+   ],
    "cover": {
     "file": "11.jpg",
     "src": "/photos/h-z/11.jpg",
@@ -2485,6 +2520,10 @@
    "location": "",
    "description": "Ivory and gold among stone arches and bare trees under grey skies, then vivid yellow and teal against ivy-covered walls.",
    "order": 10,
+   "shows": [
+    "mehndi",
+    "wedding-portraits"
+   ],
    "cover": {
     "file": "14.jpg",
     "src": "/photos/h-f/14.jpg",
@@ -2778,6 +2817,10 @@
    "location": "",
    "description": "Bright clear sun on a rocky lakeshore and a harbour boardwalk, deep blue and white outfits, playful and affectionate.",
    "order": 11,
+   "shows": [
+    "nikkah",
+    "wedding-portraits"
+   ],
    "cover": {
     "file": "01.jpg",
     "src": "/photos/y-s/01.jpg",
@@ -3023,6 +3066,10 @@
    "location": "",
    "description": "Warm evening sun in a small garden, lilac embroidery, a red carriage seat and easy smiles.",
    "order": 12,
+   "shows": [
+    "nikkah",
+    "walima"
+   ],
    "cover": {
     "file": "07.jpg",
     "src": "/photos/s-u/07.jpg",
@@ -3260,6 +3307,9 @@
    "location": "",
    "description": "Low golden sun through orange maples, a carpet of fallen leaves, and a family of four hugging close.",
    "order": 13,
+   "shows": [
+    "family"
+   ],
    "cover": {
     "file": "17.jpg",
     "src": "/photos/the-a-family/17.jpg",
@@ -3497,6 +3547,10 @@
    "location": "",
    "description": "A bright family home and garden full of orange, pink and marigold yellow, henna-covered hands and easy laughter.",
    "order": 14,
+   "shows": [
+    "haldi",
+    "mehndi"
+   ],
    "cover": {
     "file": "12.jpg",
     "src": "/photos/a-e/12.jpg",
@@ -3782,6 +3836,9 @@
    "location": "",
    "description": "Ivory and gold outfits against plain cream walls and carved dark wood, soft even light, quiet smiles and close embraces.",
    "order": 15,
+   "shows": [
+    "nikkah"
+   ],
    "cover": {
     "file": "06.jpg",
     "src": "/photos/m-a/06.jpg",
@@ -4003,6 +4060,9 @@
    "location": "",
    "description": "Window-lit bridal portraits in silver and ivory with deep henna, ending under umbrellas on a rainy night.",
    "order": 16,
+   "shows": [
+    "nikkah"
+   ],
    "cover": {
     "file": "12.jpg",
     "src": "/photos/j-w/12.jpg",
@@ -4184,6 +4244,9 @@
    "location": "",
    "description": "All-white outfits and a sheer veil on a staircase and marble lobby, bright even light and quiet, formal poses.",
    "order": 17,
+   "shows": [
+    "nikkah"
+   ],
    "cover": {
     "file": "07.jpg",
     "src": "/photos/a-s/07.jpg",

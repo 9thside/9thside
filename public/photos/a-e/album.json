@@ -14,5 +14,9 @@
     "19.jpg",
     "24.jpg"
   ],
-  "order": 14
+  "order": 14,
+  "shows": [
+    "haldi",
+    "mehndi"
+  ]
 }

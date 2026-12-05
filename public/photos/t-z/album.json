@@ -14,5 +14,9 @@
     "22.jpg",
     "23.jpg"
   ],
-  "order": 2
+  "order": 2,
+  "shows": [
+    "pre-shoot",
+    "reception"
+  ]
 }

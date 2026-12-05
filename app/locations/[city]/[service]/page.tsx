@@ -40,9 +40,11 @@ export default async function CityServicePage({ params }: Props) {
   if (!city || !service) notFound()
 
   const seed = `${city.slug}/${service.slug}`
-  const [lead] = pickPhotos(`${seed}/lead`, 1, { categories: service.categories, orientation: 'landscape' })
-  const row = pickPhotos(`${seed}/row`, 4, { categories: service.categories, orientation: 'portrait' })
-  const faqs = [...service.faqs(city.name), ...city.faqs]
+  const [lead] = pickPhotos(`${seed}/lead`, 1, { categories: service.categories, orientation: 'landscape', strict: true })
+  const row = pickPhotos(`${seed}/row`, 4, { categories: service.categories, orientation: 'portrait', strict: true })
+  // The city's own questions usually cover "where"; skip the service's generic version of it.
+  const cityAsksWhere = city.faqs.some((f) => /^where/i.test(f.q))
+  const faqs = [...service.faqs(city.name).filter((f) => !(cityAsksWhere && /^where are good places/i.test(f.q))), ...city.faqs]
   const nearby = city.nearby.map(getCity).filter((c) => c !== undefined)
   const path = `/locations/${city.slug}/${service.slug}`
   const what = service.noun.replace(/ photographer$/, '')

@@ -17,20 +17,20 @@ export function AnswerCapsule({ children }: { children: React.ReactNode }) {
 }
 
 /** One wide photograph, framed. */
-export function LeadPhoto({ photo }: { photo?: HighlightPhoto }) {
+export function LeadPhoto({ photo, caption = 'From the portfolio' }: { photo?: HighlightPhoto; caption?: string }) {
   if (!photo) return null
   return (
     <figure className="shell pt-14 md:pt-20">
       <div className="relative mx-auto aspect-[3/2] max-w-5xl overflow-hidden bg-paper-deep">
         <Photo photo={photo} fill priority quality={85} sizes="(min-width: 1024px) 1024px, 100vw" />
       </div>
-      <figcaption className="eyebrow mx-auto mt-3 max-w-5xl text-ink/40">From the portfolio</figcaption>
+      <figcaption className="eyebrow mx-auto mt-3 max-w-5xl text-ink/40">{caption}</figcaption>
     </figure>
   )
 }
 
 /** A row of tall photographs linking to the albums they come from. */
-export function PhotoRow({ photos }: { photos: HighlightPhoto[] }) {
+export function PhotoRow({ photos, caption }: { photos: HighlightPhoto[]; caption?: string }) {
   if (!photos.length) return null
   return (
     <section className="shell py-16 md:py-24" aria-label="Photographs from the portfolio">
@@ -48,6 +48,7 @@ export function PhotoRow({ photos }: { photos: HighlightPhoto[] }) {
           </Reveal>
         ))}
       </div>
+      {caption && <p className="eyebrow mt-4 text-ink/40">{caption}</p>}
     </section>
   )
 }

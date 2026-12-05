@@ -14,5 +14,9 @@
     "13.jpg",
     "17.jpg"
   ],
-  "order": 11
+  "order": 11,
+  "shows": [
+    "nikkah",
+    "wedding-portraits"
+  ]
 }

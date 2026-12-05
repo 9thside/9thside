@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { site } from '@/lib/site'
-import { SEO_UPDATED, cities, getTopic, topicCategories, topics } from '@/lib/seo'
+import { SEO_UPDATED, cities, getTopic, photoPlan, topics } from '@/lib/seo'
 import { pickPhotos } from '@/lib/photos'
 import { PageHeader } from '@/components/shared/PageHeader'
 import { Reveal } from '@/components/shared/Reveal'
@@ -20,7 +20,8 @@ const titleCase = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const topic = getTopic((await params).slug)
   if (!topic) return {}
-  const title = `${titleCase(topic.searchPhrase)} | ${site.name}`
+  // Named after the kind of photography (not "photographer") so it cannot collide with a city page's title.
+  const title = `${topic.name} in Toronto & the GTA | ${site.name}`
   return {
     title: { absolute: title.length > 62 ? `${topic.name} in Toronto | ${site.name}` : title },
     description: topic.answer.length > 158 ? `${topic.answer.slice(0, 157).replace(/\s+\S*$/, '')}…` : topic.answer,
@@ -33,11 +34,12 @@ export default async function TopicPage({ params }: Props) {
   const topic = getTopic((await params).slug)
   if (!topic) notFound()
 
-  const categories = topicCategories(topic)
-  const [lead] = pickPhotos(`${topic.slug}/lead`, 1, { categories, orientation: 'landscape' })
-  const row = pickPhotos(`${topic.slug}/row`, 4, { categories, orientation: 'portrait' })
+  const plan = photoPlan(topic)
+  const from = { categories: plan.categories, shows: plan.shows, strict: plan.strict }
+  const [lead] = plan.lead ? pickPhotos(`${topic.slug}/lead`, 1, { ...from, orientation: 'landscape' }) : []
+  const row = pickPhotos(`${topic.slug}/row`, 4, { ...from, orientation: 'portrait' })
   const related = topic.related.map(getTopic).filter((t) => t !== undefined)
-  const wedding = categories[0] === 'wedding'
+  const wedding = topic.kind === 'community' || topic.group.startsWith('Wedding')
   const enquiryType = wedding ? 'Wedding' : topic.group.startsWith('Couples') ? 'Engagement' : topic.group.startsWith('Professional') ? 'Commercial' : 'Portraits'
   const url = `${site.url}/photography/${topic.slug}`
 
@@ -77,7 +79,7 @@ export default async function TopicPage({ params }: Props) {
       <div className="answer-capsule">
         <AnswerCapsule>{topic.answer}</AnswerCapsule>
       </div>
-      <LeadPhoto photo={lead} />
+      <LeadPhoto photo={lead} caption={plan.caption} />
 
       <section className="shell py-16 md:py-24">
         <div className="mx-auto max-w-3xl">
@@ -118,7 +120,7 @@ export default async function TopicPage({ params }: Props) {
         )}
       </section>
 
-      <PhotoRow photos={row} />
+      <PhotoRow photos={row} caption={plan.caption} />
 
       {topic.tips && (
         <section className="bg-paper-deep">
