@@ -7,6 +7,17 @@ export const site = {
   phoneHref: '+16479934924',
   founder: 'Nabeel Rushdi',
   location: 'Toronto & the GTA',
+  // Advertising and analytics IDs. Leave any of them empty to switch that tool off.
+  tracking: {
+    // Google Ads tag, e.g. 'AW-1234567890'
+    googleAdsId: '',
+    // Google Ads conversion label for a completed enquiry, e.g. 'AW-1234567890/AbCdEfGhIjKl'
+    googleAdsLeadLabel: '',
+    // Google Analytics 4 measurement ID, e.g. 'G-ABC123XYZ'
+    ga4Id: '',
+    // Meta (Facebook and Instagram) pixel ID, e.g. '123456789012345'
+    metaPixelId: '',
+  },
   // Paste the code from Google Search Console's "HTML tag" verification here (just the content value).
   googleVerification: 'QavjgGpTZBNeyLXMkeGtEI_t4P2wwHheam0rX-uqswA',
   // Add your Instagram handle (without @) to show the link across the site.

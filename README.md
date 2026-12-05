@@ -112,6 +112,26 @@ edited in one place and every page that uses it updates.
 topic each day, writes it to `content/journal/` following the writing guide,
 and ticks it off.
 
+## Tracking (Google Ads, Analytics, Meta)
+
+Paste the IDs into `tracking` in `lib/site.ts`. An empty ID switches that tool
+off, and with all of them empty the site loads no tracking scripts.
+
+| Setting | What it turns on |
+| --- | --- |
+| `googleAdsId` | Google Ads tag on every page |
+| `googleAdsLeadLabel` | Reports a completed enquiry to Google Ads as a conversion |
+| `ga4Id` | Google Analytics 4, with `generate_lead`, `phone_click` and `email_click` events |
+| `metaPixelId` | Meta pixel: page views, `Lead` on a completed enquiry, `Contact` on phone or email taps |
+
+A completed enquiry is reported once, from `/contact/thank-you`. Refreshing
+that page or opening it directly reports nothing.
+
+**Meta Conversions API** (server-side copy of the Lead event) also needs an
+access token. In Vercel, open the project's Settings, then Environment
+Variables, add `META_CAPI_TOKEN` with the token from Meta Events Manager, and
+redeploy. Never put the token in the code. Without it, the pixel still works.
+
 ## Enquiries
 
 The Enquire page (`components/contact/EnquiryFlow.tsx`) asks one question at a

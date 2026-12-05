@@ -59,7 +59,10 @@ export function Footer() {
           ))}
         </ul>
         <p className="text-xs leading-relaxed text-ink/35">
-          © {year} {site.name} · Photography by {site.founder} · {site.location}
+          © {year} {site.name} · Photography by {site.founder} · {site.location} ·{' '}
+          <Link href="/privacy" className="underline-offset-4 hover:underline">
+            Privacy
+          </Link>
         </p>
       </div>
     </footer>

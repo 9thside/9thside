@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page('/journal', 0.7, { changeFrequency: 'daily' }),
     page('/about', 0.6),
     page('/contact', 0.6),
+    page('/privacy', 0.2),
     ...topics.map((t) => page(`/photography/${t.slug}`, 0.7, { lastModified: updated })),
     ...cities.map((c) => page(`/locations/${c.slug}`, 0.7, { lastModified: updated })),
     ...cities.flatMap((c) => cityServices.map((s) => page(`/locations/${c.slug}/${s.slug}`, 0.5, { lastModified: updated }))),

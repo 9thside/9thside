@@ -6,6 +6,7 @@ import { posts } from '@/lib/journal'
 import { site } from '@/lib/site'
 import { Photo } from '@/components/shared/Photo'
 import { ThanksHeading } from './ThanksHeading'
+import { ReportLead } from './ReportLead'
 
 export const metadata: Metadata = {
   title: 'Enquiry received',
@@ -27,6 +28,7 @@ export default function ThankYouPage() {
 
   return (
     <>
+      <ReportLead />
       <section className="relative flex min-h-[78svh] items-end overflow-hidden bg-night text-cream">
         {backdrop && <Photo photo={backdrop} fill priority quality={85} sizes="100vw" className="kenburns" />}
         <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/35" />
