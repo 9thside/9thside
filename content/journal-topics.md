@@ -7,7 +7,7 @@ new topics in the same spirit and adds them here.
 ## Planning
 - [x] How many hours of wedding photography coverage do you need
 - [x] Should you have a first look before the ceremony
-- [ ] How to plan family group photos so they take fifteen minutes
+- [x] How to plan family group photos so they take fifteen minutes
 - [ ] What to ask a wedding photographer before you book
 - [ ] Do you need a second photographer at your wedding
 - [ ] How to build a wedding day timeline around sunset
