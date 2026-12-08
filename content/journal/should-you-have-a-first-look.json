@@ -1,0 +1,39 @@
+{
+  "slug": "should-you-have-a-first-look",
+  "title": "Should you have a first look before the ceremony?",
+  "description": "What a first look is, how it changes your wedding day timeline and photographs, and how to decide whether one is right for the two of you.",
+  "date": "2026-12-05",
+  "category": "Planning",
+  "answer": "A first look is a private moment before the ceremony when you see each other for the first time that day. It frees up time for portraits and calms nerves, but it means giving up the first sight at the ceremony itself. Choose it if time and privacy matter more to you than tradition.",
+  "blocks": [
+    { "p": "A first look is one of the decisions that shapes the rest of your wedding day schedule, so it is worth making early. There is no right answer. Some couples love the quiet of seeing each other alone before everything starts. Others want that first moment to happen in front of everyone, exactly as they have always pictured it. Here is how to think it through." },
+    { "h": "What is a first look?" },
+    { "p": "A first look is a planned moment, usually an hour or two before the ceremony, when one of you waits somewhere quiet and the other walks up from behind. You turn around and see each other for the first time that day. Usually only the photographer is there, sometimes with a parent or two watching from a distance." },
+    { "h": "What does a first look change about the day?" },
+    { "p": "The biggest difference is time. Once you have seen each other, couple portraits and often wedding party photographs can happen before the ceremony. That means less to fit in between the ceremony and the reception, and more time with your guests afterwards." },
+    { "list": [
+      "Couple portraits can happen while you are fresh and unhurried",
+      "Wedding party photographs can be finished before guests arrive",
+      "You can join your guests sooner after the ceremony",
+      "Nerves often settle once you have seen each other",
+      "You get a private moment that would otherwise happen in front of a crowd"
+    ] },
+    { "link": { "lead": "If you are still working out how the day fits together, this guide covers how long each part usually takes:", "label": "How much time to leave for photos on your wedding day", "href": "/journal/wedding-photography-timeline" } },
+    { "h": "Reasons to wait for the ceremony" },
+    { "p": "Seeing each other for the first time at the ceremony is a moment many couples do not want to give up, and that is a perfectly good reason to skip a first look. Some families and traditions also prefer the couple not see each other beforehand. If that matters to your family, it matters more than any schedule. A photographer can work with either plan." },
+    { "p": "Without a first look, the portraits simply move to after the ceremony. That works well if you leave enough time for them, ideally with a short session near sunset as well." },
+    { "h": "Does a first look make the ceremony less emotional?" },
+    { "p": "It rarely does. The ceremony carries its own weight: the vows, your families, the people who travelled to be there. Seeing each other earlier does not take that away. What does change is the expression as you walk in, which tends to be calmer and more present." },
+    { "h": "Alternatives if you want something in between" },
+    { "p": "If a full first look does not feel right, there are gentler options. A first touch lets you hold hands around a corner or through a door without seeing each other. Exchanging letters before the ceremony gives you a private emotional moment. A first look with a parent or a close friend can also be lovely, and it photographs beautifully." },
+    { "link": { "lead": "Planning the timeline is part of how I work with every couple. More on what is included:", "label": "Wedding photography", "href": "/weddings" } },
+    { "h": "How to decide" },
+    { "p": "Ask yourselves two questions. Which do you want more, a quiet private moment or the reveal in front of everyone? And how much time do you have between the ceremony and the reception? If the gap is short, a first look takes a lot of pressure off. If you have plenty of time, choose whichever moment you would rather remember." },
+    { "link": { "lead": "Tell me about your plans and I will help you shape the day around the moments you care about:", "label": "Get in touch", "href": "/contact" } }
+  ],
+  "faqs": [
+    { "q": "Where is the best place for a first look?", "a": "Somewhere quiet and close to where you are getting ready, with soft light and few passers-by. A garden, a courtyard, an empty hallway or a hotel room with a large window all work well. Keep it near the ceremony venue so travel does not eat into your portrait time." },
+    { "q": "How long does a first look take?", "a": "The moment itself takes only a few minutes, but allow around fifteen minutes so neither of you feels rushed. Couple portraits usually follow straight on, so plan those as a separate block of time after the first look in your schedule." },
+    { "q": "Can parents be part of the first look?", "a": "Yes. Some couples invite parents to watch from a distance, and others plan a separate first look with a parent before or after their own. A first look with a father or mother is often one of the most emotional photographs of the morning." }
+  ]
+}
