@@ -1,0 +1,44 @@
+{
+  "slug": "how-many-hours-of-wedding-photography",
+  "title": "How many hours of wedding photography do you need?",
+  "description": "How to work out how many hours of wedding photography coverage you need, from getting ready to the last dance, and where an extra hour is worth it.",
+  "date": "2026-12-07",
+  "category": "Planning",
+  "answer": "The hours of wedding photography you need depend on which moments you want photographed, not on a standard package. List everything from getting ready to the last moment you care about, add travel and a little slack, and the span between the first and last item is your coverage. Then decide what you can trim.",
+  "blocks": [
+    { "p": "Couples often ask me how many hours of coverage to book, as if there were one right number. There isn't. A small city hall ceremony and a full day with a ceremony, portraits and a long reception need very different amounts of time. The useful question is which moments you want photographed, and how far apart they are." },
+    { "h": "Start with the moments, not the hours" },
+    { "p": "Before you think about hours, write down every part of the day you would be sorry not to have photographs of. Some couples care most about getting ready with family. Others would skip that and want the late dancing. Once the list is written, the hours almost work themselves out." },
+    { "list": [
+      "Getting ready, details, outfits and jewellery",
+      "A first look, if you are having one",
+      "The ceremony itself",
+      "Family and wedding party photographs",
+      "Couple portraits, ideally with some time near sunset",
+      "Reception entrances, speeches and the first dance",
+      "Open dancing and the end of the night"
+    ] },
+    { "h": "How do you turn that list into a number?" },
+    { "p": "Put a rough time next to each item on your list, using your planner or venue schedule if you have one. The coverage you need runs from the start of the first item to the end of the last. Add time for travel between locations and about fifteen minutes of slack where the day is most likely to run late, usually hair and makeup." },
+    { "link": { "lead": "If you have not built your schedule yet, this guide walks through how long each part of the day usually takes:", "label": "How much time to leave for photos on your wedding day", "href": "/journal/wedding-photography-timeline" } },
+    { "h": "Where you can trim coverage" },
+    { "p": "If the span looks longer than you expected, look at the ends of the day first. The final hour of open dancing often looks similar to the hour before it, so many couples end coverage after the first dance and a short stretch of the party. At the start, coverage can begin partway through getting ready." },
+    { "p": "What I would not trim is the middle. The ceremony, family photographs and couple portraits are the images most people print and frame, and squeezing them is where days feel rushed." },
+    { "h": "When an extra hour is worth it" },
+    { "p": "Some days genuinely need more time. If your ceremony and reception are at different venues across the GTA, travel alone can take a large share of the day. If your ceremony is early and sunset is late, a gap opens in the afternoon, and you will want coverage that bridges it rather than two separate visits." },
+    { "p": "Many cultural weddings include rituals and entrances that run longer than a typical schedule suggests. If your day includes a baraat or a long reception programme, plan generously." },
+    { "link": { "lead": "For weddings with several events and traditions, here is how I approach them:", "label": "South Asian wedding photography", "href": "/services/south-asian-wedding-photography" } },
+    { "h": "What about weddings over several days?" },
+    { "p": "Many weddings are spread over more than one day, with a mehndi, a nikkah or ceremony, and a walima or reception. Treat each event on its own. Make a separate moments list for each one and work out its coverage the same way. Smaller events often need less time, with fewer transitions." },
+    { "p": "I photograph one wedding per day, so whichever events you book, my full attention is on yours." },
+    { "h": "Smaller weddings need less than you think" },
+    { "p": "A city hall ceremony, an elopement or a micro wedding with close family can be covered well in a short window. There are fewer people to organise, family photographs are quick, and you can spend more of the time on relaxed portraits. If your day is small, do not book coverage you will not use." },
+    { "link": { "lead": "Planning something intimate? Here is how I photograph smaller weddings:", "label": "Micro wedding photography", "href": "/photography/micro-wedding-photography" } },
+       { "link": { "lead": "Send me your date and your list, and I will help you work out the coverage that fits:", "label": "Get in touch", "href": "/contact" } }
+  ],
+  "faqs": [
+    { "q": "Should photography coverage start before the ceremony?", "a": "Usually, yes. Getting ready photographs, details and a first look all happen before the ceremony, and arriving early gives your photographer time to see the light and the venue. If getting ready is not important to you, coverage can start shortly before the ceremony instead." },
+    { "q": "Can I add more coverage on the day if things run late?", "a": "Ask your photographer about this before the wedding rather than on the day. Find out whether extra time is possible and how it works, so that a late running schedule does not leave you choosing between cutting a moment and making a rushed decision." },
+    { "q": "Do I need coverage for the whole reception?", "a": "Not always. Entrances, speeches, the first dance and the start of the party are the parts most couples want. Later dancing tends to repeat itself, so many couples end coverage once the dance floor is busy. If a late tradition or surprise is planned, keep coverage until then." }
+  ]
+}

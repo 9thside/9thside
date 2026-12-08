@@ -5,7 +5,7 @@ Add, remove or reorder lines freely. When the list runs out, the writer proposes
 new topics in the same spirit and adds them here.
 
 ## Planning
-- [ ] How many hours of wedding photography coverage do you need
+- [x] How many hours of wedding photography coverage do you need
 - [ ] Should you have a first look before the ceremony
 - [ ] How to plan family group photos so they take fifteen minutes
 - [ ] What to ask a wedding photographer before you book
