@@ -9,6 +9,7 @@ import { InquiryBand } from '@/components/shared/InquiryBand'
 import { JsonLd, breadcrumbs, faqSchema } from '@/components/shared/JsonLd'
 import { areasServed } from '@/lib/services'
 import { site } from '@/lib/site'
+import { collections, money, showPrices } from '@/lib/pricing'
 
 export const metadata: Metadata = {
   title: { absolute: 'Wedding Photography in Toronto & the GTA | 9thside' },
@@ -49,7 +50,9 @@ const faq: FaqItem[] = [
   },
   {
     q: 'What does it cost?',
-    a: 'Every wedding is different, so collections are tailored to your day — hours of coverage, number of events and any add-ons. Send an inquiry with your date and I will reply with a full guide.',
+    a: showPrices
+      ? `Wedding collections start from ${money(collections[0].from)} for a single event, with full-day and multi-day collections above that. The pricing page lists each one, and you receive an exact quote once I know your date, hours and number of events.`
+      : 'Every wedding is different, so collections are tailored to your day — hours of coverage, number of events and any add-ons. Send an inquiry with your date and I will reply with a full guide.',
   },
 ]
 

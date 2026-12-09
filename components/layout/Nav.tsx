@@ -38,7 +38,7 @@ export function Nav() {
     <>
       <header
         className={cn(
-          'fixed inset-x-0 top-0 z-50 border-b transition-[background-color,border-color,color] duration-500',
+          'fixed inset-x-0 top-[var(--offer-h,0px)] z-50 border-b transition-[background-color,border-color,color] duration-500',
           light ? 'text-cream' : 'text-ink',
           solid ? 'border-ink/10 bg-paper/90 backdrop-blur-md' : 'border-transparent'
         )}
@@ -55,7 +55,7 @@ export function Nav() {
             />
           </Link>
 
-          <nav className="hidden items-center gap-10 md:flex" aria-label="Main">
+          <nav className="hidden items-center gap-8 lg:flex xl:gap-10" aria-label="Main">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -87,7 +87,7 @@ export function Nav() {
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
             aria-label={open ? 'Close menu' : 'Open menu'}
-            className="eyebrow -mr-2 p-2 md:hidden"
+            className="eyebrow -mr-2 p-2 lg:hidden"
           >
             {open ? 'Close' : 'Menu'}
           </button>
@@ -97,7 +97,7 @@ export function Nav() {
       <AnimatePresence>
         {open && (
           <motion.div
-            className="fixed inset-0 z-40 flex flex-col justify-between bg-paper px-6 pb-10 pt-28 text-ink md:hidden"
+            className="fixed inset-0 z-40 flex flex-col justify-between bg-paper px-6 pb-10 pt-[calc(7rem+var(--offer-h,0px))] text-ink lg:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -111,7 +111,7 @@ export function Nav() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.8, ease: EASE_EXPO, delay: 0.05 + i * 0.06 }}
                 >
-                  <Link href={link.href} className="display block py-2 text-[2.75rem]">
+                  <Link href={link.href} className="display block py-1.5 text-[2.5rem]">
                     {link.label}
                   </Link>
                 </motion.div>
