@@ -33,6 +33,7 @@ export const navLinks = [
   { href: '/portfolio', label: 'Portfolio' },
   { href: '/weddings', label: 'Weddings' },
   { href: '/services', label: 'Services' },
+  { href: '/pricing', label: 'Pricing' },
   { href: '/journal', label: 'Journal' },
   { href: '/about', label: 'About' },
 ]

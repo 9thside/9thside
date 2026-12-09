@@ -14,7 +14,7 @@ import { InquiryBand } from '@/components/shared/InquiryBand'
 export const metadata: Metadata = {
   title: { absolute: 'Toronto Wedding & Portrait Photographer | 9thside' },
   description:
-    'Wedding, engagement and portrait photographer in Toronto and the GTA. Nikkah, mehndi and multi-day wedding photography by Nabeel Rushdi. Now taking enquiries.',
+    'Wedding, engagement and portrait photographer in Toronto and the GTA. Nikkah, mehndi and multi-day wedding photography by 9thside. Now booking 2027.',
   alternates: { canonical: '/' },
 }
 
@@ -42,7 +42,7 @@ export default function HomePage() {
           />
           <HeroFade delay={0.5}>
             <p className="prose-body mt-4 hidden max-w-lg text-cream/85 md:block">
-              Photography by {site.founder}. {site.location}, by appointment.
+              {site.location}, by appointment. Now booking 2027.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-x-7 gap-y-4 md:mt-8">
               <Link href="/contact" className="btn-light">

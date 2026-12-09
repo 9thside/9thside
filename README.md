@@ -151,3 +151,11 @@ After a successful send the visitor lands on `/contact/thank-you`, a page of
 its own so advertising and analytics tools can count completed enquiries. It is
 hidden from search results. Location suggestions come from the list in
 `app/contact/page.tsx`; the calendar is `components/contact/DatePicker.tsx`.
+
+## Prices and the 2027 banner
+
+Everything lives in `lib/pricing.ts`:
+
+- `collections` and `sessions` hold the starting prices shown on `/pricing`.
+- `showPrices = false` hides every dollar figure and shows "pricing guide on request" instead.
+- `offer` controls the strip at the top of every page and the early-bird rate (`percent`, `endsAt`). It removes itself after the end date; set `enabled: false` to remove it sooner.

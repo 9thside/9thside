@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { Cormorant_Garamond, Inter } from 'next/font/google'
 import './globals.css'
 import { Nav } from '@/components/layout/Nav'
+import { OfferBar } from '@/components/layout/OfferBar'
 import { Footer } from '@/components/layout/Footer'
 import { SmoothScroll } from '@/components/shared/SmoothScroll'
 import { Intro } from '@/components/shared/Intro'
@@ -92,8 +93,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <Intro>
           <SmoothScroll>
+            <OfferBar />
             <Nav />
-            <main>{children}</main>
+            <main style={{ paddingTop: 'var(--offer-h, 0px)' }}>{children}</main>
             <Footer />
           </SmoothScroll>
         </Intro>

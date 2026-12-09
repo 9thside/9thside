@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Reveal } from './Reveal'
 import { site } from '@/lib/site'
+import { offer, offerActive } from '@/lib/pricing'
 
 interface InquiryBandProps {
   eyebrow?: string
@@ -27,6 +28,11 @@ export function InquiryBand({
           <p className="prose-body mx-auto mt-7 max-w-sm text-ink/60">
             A limited number of commissions are accepted each season. Every enquiry receives a personal reply.
           </p>
+          {offerActive() && (
+            <p className="mx-auto mt-5 max-w-sm text-xs uppercase leading-relaxed tracking-[0.16em] text-accent">
+              Now booking {offer.season} · {offer.percent}% off wedding collections reserved by {offer.endsLabel}
+            </p>
+          )}
           <div className="mt-10 flex flex-col items-center gap-6">
             <Link href={href} className="btn-dark">
               Enquire
