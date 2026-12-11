@@ -1,0 +1,40 @@
+{
+  "slug": "what-to-ask-a-wedding-photographer-before-you-book",
+  "title": "What to ask a wedding photographer before you book",
+  "description": "The questions to ask a wedding photographer before you sign: full galleries, how they plan the day, backup plans, delivery and who actually shows up.",
+  "date": "2026-12-11",
+  "category": "Planning",
+  "answer": "Before you book a wedding photographer, ask to see complete galleries, who will photograph your day, how they plan the timeline and family photos, what happens if something goes wrong, how and when you receive your photographs, and exactly what the contract includes. Their answers show how they work, not just how they shoot.",
+  "blocks": [
+    { "p": "A portfolio tells you whether you like a photographer's style. It does not tell you how they will handle your day. That part comes out in conversation, and most couples only find out what they should have asked once the wedding is over. A good consultation should feel like planning, not a sales pitch. These are the questions I would want answered before signing anything." },
+    { "h": "Can we see complete galleries, not just highlights?" },
+    { "p": "Ask for two or three full weddings, ideally ones that look like yours in size, venue type and time of year. A highlight page shows the best frames from many weddings. A full gallery shows what one couple actually received, including the dim reception hall, the crowded family photos and the hour when the timeline slipped. That is the closest preview you will get of your own photographs." },
+    { "link": { "lead": "If you are still comparing photographers, this guide covers what to look for in their work:", "label": "How to choose a wedding photographer in Toronto", "href": "/journal/how-to-choose-a-wedding-photographer-in-toronto" } },
+    { "h": "Who will actually be there on the day?" },
+    { "p": "Some studios send an associate photographer rather than the person you met. That can work well, but you should know in advance and see that person's work. Ask whether there will be a second photographer, and if so, what they will be covering. Also ask how many weddings the photographer takes on the same day, since that affects how flexible they can be if things run long." },
+    { "h": "How do you plan the timeline and family photos?" },
+    { "p": "This is where experience shows. A photographer who has thought about your day will ask about the ceremony, the travel between locations, sunset and the families involved. Listen for practical answers rather than general reassurance." },
+    { "list": [
+      "How much time should we set aside for couple portraits, and when?",
+      "How do you organise family groups so they move quickly?",
+      "Do you help us build the photography timeline, or work from ours?",
+      "Have you photographed a ceremony like ours, and what should we know about it?",
+      "What do you need from us in the weeks before the wedding?"
+    ] },
+    { "link": { "lead": "Coverage length shapes the whole plan, so it helps to settle it early:", "label": "How many hours of wedding photography you need", "href": "/journal/how-many-hours-of-wedding-photography" } },
+    { "h": "What happens if something goes wrong?" },
+    { "p": "Nobody likes this question, but every professional should have a ready answer. Ask what backup equipment they bring, how they protect the files during and after the day, and what happens if they are ill or have an emergency. Ask about weather too. A calm, specific plan for rain or a delayed ceremony tells you more than any portfolio image." },
+    { "h": "How and when will we receive our photographs?" },
+    { "p": "Ask how the photographs are delivered, how long you can access them and whether family members can view and download them. Ask roughly how long editing takes and whether you will see a preview sooner. If prints or albums matter to you, ask whether they are offered and how they are designed. Clear answers here prevent most of the disappointment couples feel after a wedding." },
+    { "h": "What exactly does the contract include?" },
+    { "p": "Read the contract before you pay a deposit, and ask about anything that is unclear. Check the hours of coverage, what happens if you run over, the payment schedule, the cancellation and rescheduling terms, and how your photographs can be used. A photographer who explains these openly is usually just as clear and organised on the day itself." },
+    { "p": "Finally, notice how the conversation feels. Your photographer is close to you for most of the day, often in quiet and emotional moments. If you feel relaxed talking to them now, that ease tends to show up in the photographs." },
+    { "link": { "lead": "Here is how I approach a wedding day from first call to delivery:", "label": "Wedding photography", "href": "/weddings" } },
+    { "link": { "lead": "If you have a date in mind, send me your questions and I will answer them honestly:", "label": "Get in touch", "href": "/contact" } }
+  ],
+  "faqs": [
+    { "q": "When should we start meeting wedding photographers?", "a": "Start once you have a date and a venue, since those decide whether a photographer is available and suited to your day. Popular weekends fill early, so it helps to shortlist a few photographers soon after the venue is confirmed and book a call with each." },
+    { "q": "Is it fine to meet a photographer by video call?", "a": "Yes. A video call works well for a first conversation and lets you ask questions and get a feel for the person. What matters is that you speak with the photographer who will be there on the day, not only with someone handling bookings." },
+    { "q": "What are warning signs during a consultation?", "a": "Be cautious if a photographer cannot show a full gallery, avoids questions about backups, pressures you to book on the spot, or is vague about who will photograph your wedding. Unclear contract terms are another reason to slow down and ask more questions." }
+  ]
+}
